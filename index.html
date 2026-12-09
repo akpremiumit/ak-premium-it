@@ -1,0 +1,1386 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="AK Premium IT — Graphic design, brand identity, digital marketing and WordPress websites by Md. Abdul Kader, Jhenaidah, Bangladesh. Premium Technology. Trusted Solutions." />
+    <link rel="icon" href="assets/ak-premium-it-logo.webp" />
+    <title>AK Premium IT — Graphic Design &amp; Digital Marketing | Jhenaidah, Bangladesh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #0a0a0c;
+        --bg-2: #101014;
+        --bg-3: #17171d;
+        --line: #26262e;
+        --ink: #f2f1ec;
+        --muted: #a7a5ad;
+        --silver: #c9ccd4;
+        --gold: #d9a92c;
+        --gold-2: #f3cd6b;
+        --gold-deep: #9a7414;
+        --gold-soft: rgba(217, 169, 44, 0.12);
+        --wa: #1faa55;
+        --radius: 16px;
+        --bottom-padding: 0px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      h1, h2, h3, h4 { font-family: "Sora", "Manrope", system-ui, sans-serif; line-height: 1.15; margin: 0; }
+      p { margin: 0; }
+      a { color: inherit; }
+      button { font: inherit; }
+      img { max-width: 100%; display: block; }
+      svg.ic { width: 20px; height: 20px; flex-shrink: 0; }
+      .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+      /* ---------- Buttons ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+        font-family: "Sora", "Manrope", system-ui, sans-serif; font-weight: 700; font-size: 0.95rem;
+        text-decoration: none; border: 0; cursor: pointer; border-radius: 12px;
+        padding: 12px 22px; min-height: 48px; text-align: center;
+        transition: transform 0.15s ease, filter 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn-gold { background: linear-gradient(135deg, var(--gold-2), var(--gold) 55%, var(--gold-deep)); color: #171204; }
+      .btn-gold:hover { filter: brightness(1.07); }
+      .btn-ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+      .btn-ghost:hover { border-color: var(--gold); color: var(--gold-2); }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { filter: brightness(1.08); }
+      .btn-sm { padding: 9px 16px; min-height: 42px; font-size: 0.88rem; border-radius: 10px; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 50;
+        background: rgba(10, 10, 12, 0.94);
+        border-bottom: 1px solid var(--line);
+      }
+      .header-in { display: flex; align-items: center; gap: 12px; min-height: 68px; }
+      .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; cursor: pointer; }
+      .brand img { width: 46px; height: 46px; border-radius: 50%; }
+      .brand-name { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.05rem; line-height: 1.1; display: block; }
+      .brand-name em { font-style: normal; color: var(--gold-2); }
+      .brand-tag { font-size: 0.66rem; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; display: block; }
+      nav.main-nav { margin-left: auto; display: flex; align-items: center; gap: 2px; }
+      nav.main-nav a {
+        text-decoration: none; font-weight: 600; font-size: 0.9rem; color: var(--silver);
+        padding: 10px 9px; border-radius: 9px; min-height: 40px; display: inline-flex; align-items: center; cursor: pointer;
+      }
+      nav.main-nav a:hover { color: var(--ink); background: var(--bg-3); }
+      nav.main-nav a.active { color: var(--gold-2); }
+      .header-cta { margin-left: 10px; padding: 10px 18px; min-height: 44px; }
+      .menu-btn {
+        margin-left: auto; display: none; background: var(--bg-3); border: 1px solid var(--line);
+        color: var(--ink); border-radius: 10px; width: 46px; height: 46px; cursor: pointer;
+        align-items: center; justify-content: center; padding: 0;
+      }
+      .menu-btn svg { width: 24px; height: 24px; }
+      .mobile-menu { display: none; border-top: 1px solid var(--line); padding: 10px 20px 16px; background: var(--bg); }
+      .mobile-menu.open { display: block; }
+      .mobile-menu a {
+        display: flex; align-items: center; min-height: 48px; padding: 6px 8px; cursor: pointer;
+        text-decoration: none; font-weight: 600; color: var(--silver); border-bottom: 1px solid var(--bg-3);
+      }
+      .mobile-menu a.active { color: var(--gold-2); }
+      .mobile-menu a:last-child { border-bottom: 0; }
+      .mobile-menu a.mm-cta { color: var(--gold-2); font-weight: 700; }
+
+      /* ---------- Pages & sections ---------- */
+      .page { display: none; }
+      .page.active { display: block; }
+      section { padding: 64px 0; }
+      .section-head { max-width: 700px; margin-bottom: 36px; }
+      .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+      .section-head h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 800; margin-bottom: 12px; }
+      .section-head p { color: var(--muted); font-size: 1.03rem; }
+      .rule { width: 56px; height: 3px; background: linear-gradient(90deg, var(--gold-2), var(--gold-deep)); border-radius: 2px; margin-bottom: 18px; }
+      .section-head.center .rule { margin-left: auto; margin-right: auto; }
+      .back-link { display: inline-flex; align-items: center; gap: 7px; color: var(--gold-2); font-weight: 700;
+        text-decoration: none; cursor: pointer; min-height: 44px; margin-bottom: 10px; background: none; border: 0; padding: 0; font-size: 0.95rem; }
+      .back-link:hover { text-decoration: underline; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 64px 0 76px; background:
+        radial-gradient(700px 420px at 85% -10%, rgba(217,169,44,0.13), transparent 60%),
+        linear-gradient(180deg, var(--bg-2), var(--bg)); border-bottom: 1px solid var(--line); overflow: hidden; }
+      .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 56px; align-items: center; }
+      .hero-badge {
+        display: inline-flex; align-items: center; gap: 8px; background: var(--gold-soft);
+        border: 1px solid rgba(217,169,44,0.35); color: var(--gold-2);
+        font-size: 0.82rem; font-weight: 700; padding: 7px 14px; border-radius: 999px; margin-bottom: 22px;
+      }
+      .hero-badge svg { width: 15px; height: 15px; }
+      .hero h1 { font-size: clamp(2.2rem, 5.4vw, 3.5rem); font-weight: 800; letter-spacing: -0.01em; margin-bottom: 18px; }
+      .gold-text { background: linear-gradient(120deg, var(--gold-2), var(--gold) 60%, #b98a1d);
+        -webkit-background-clip: text; background-clip: text; color: transparent; }
+      .hero-sub { color: var(--muted); font-size: 1.1rem; max-width: 540px; margin-bottom: 30px; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
+      .hero-points { display: flex; flex-wrap: wrap; gap: 10px 26px; color: var(--silver); font-size: 0.94rem; font-weight: 600; }
+      .hero-points span { display: inline-flex; align-items: center; gap: 7px; }
+      .hero-points svg { color: var(--gold); width: 17px; height: 17px; }
+
+      /* Hero portrait composition (duotone card, offset outline, rotating badge, tool chips) */
+      .hero-photo { display: flex; justify-content: center; padding: 30px 14px 14px 30px; }
+      .portrait-card { position: relative; width: min(430px, 100%); }
+      .portrait-card::before {
+        content: ""; position: absolute; inset: 0; transform: translate(16px, 16px);
+        border: 1.5px solid rgba(217,169,44,0.55); border-radius: 30px; pointer-events: none;
+      }
+      .pc-frame {
+        position: relative; border-radius: 30px; overflow: hidden; aspect-ratio: 0.94;
+        background: linear-gradient(155deg, #f6cf5e 0%, #dfa81f 42%, #b57f10 78%, #8a5f08 100%);
+        box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+      }
+      .pc-frame img.portrait {
+        position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0%;
+      }
+      .pc-shade { position: absolute; inset: 0; pointer-events: none;
+        background: linear-gradient(180deg, rgba(0,0,0,0) 52%, rgba(0,0,0,0.38) 80%, rgba(0,0,0,0.72) 100%); }
+      .pc-name { position: absolute; left: 24px; bottom: 20px; z-index: 3; }
+      .pc-name b { display: block; font-family: "Sora", sans-serif; font-weight: 800; font-size: clamp(1.45rem, 4.6vw, 1.9rem);
+        letter-spacing: 0.02em; color: #fff; line-height: 1.05; text-shadow: 0 2px 14px rgba(0,0,0,0.45); }
+      .pc-name small { display: block; margin-top: 7px; color: #ffe9ad; font-weight: 700; font-size: 0.68rem;
+        letter-spacing: 0.22em; text-transform: uppercase; }
+      .pc-badge { position: absolute; top: -34px; left: -30px; width: 128px; height: 128px; z-index: 4; }
+      .pc-badge .ring { position: absolute; inset: 0; animation: spin 16s linear infinite; }
+      .pc-badge .ring text { fill: #f3cd6b; font-family: "Sora", sans-serif; font-size: 10.2px; font-weight: 700; letter-spacing: 2.6px; }
+      .pc-badge .core { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+        width: 62px; height: 62px; border-radius: 50%; background: #0c0c0e; border: 1.5px solid rgba(217,169,44,0.6);
+        display: flex; align-items: center; justify-content: center; overflow: hidden; }
+      .pc-badge .core img { width: 54px; height: 54px; border-radius: 50%; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .tool-chip {
+        position: absolute; z-index: 4; display: flex; align-items: center; gap: 10px;
+        background: rgba(13,13,16,0.96); border: 1px solid #33333d; border-radius: 14px;
+        padding: 9px 15px 9px 9px; box-shadow: 0 14px 30px rgba(0,0,0,0.5); white-space: nowrap;
+      }
+      .tool-chip .app { width: 36px; height: 36px; border-radius: 9px; display: flex; align-items: center; justify-content: center;
+        font-family: "Sora", sans-serif; font-weight: 800; font-size: 0.95rem; }
+      .tool-chip .app-ps { background: #0b2a4a; color: #4db2ff; }
+      .tool-chip .app-ai { background: #3d2403; color: #ff9a3c; }
+      .tool-chip b { font-size: 0.88rem; font-weight: 700; color: var(--ink); }
+      .tool-chip b span { color: var(--muted); font-weight: 600; }
+      .chip-ps { top: 64px; right: -24px; }
+      .chip-ai { bottom: 118px; right: -18px; }
+
+      /* ---------- Cards & grids ---------- */
+      .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+      .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+      .card { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
+      .card .icon { width: 50px; height: 50px; border-radius: 13px; background: var(--gold-soft);
+        border: 1px solid rgba(217,169,44,0.3); display: flex; align-items: center; justify-content: center;
+        color: var(--gold-2); margin-bottom: 16px; }
+      .card .icon svg { width: 24px; height: 24px; }
+      .card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 8px; }
+      .card p { color: var(--muted); font-size: 0.95rem; }
+      .check-list { margin: 12px 0 0; padding: 0; list-style: none; }
+      .check-list li { color: var(--silver); font-size: 0.92rem; padding: 4px 0 4px 24px; position: relative; }
+      .check-list li::before { content: ""; position: absolute; left: 2px; top: 12px; width: 12px; height: 6px;
+        border-left: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(-45deg) translateY(-2px); }
+      .card-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 16px; color: var(--gold-2);
+        font-weight: 700; font-size: 0.92rem; text-decoration: none; min-height: 40px; cursor: pointer; background: none; border: 0; padding: 0; }
+      .card-link:hover { text-decoration: underline; }
+      .card-link svg { width: 16px; height: 16px; }
+
+      .strip { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+      .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 34px 0; text-align: center; }
+      .strip-grid b { font-family: "Sora", sans-serif; font-size: 1.35rem; display: block; color: var(--gold-2); }
+      .strip-grid span { color: var(--muted); font-size: 0.88rem; font-weight: 600; }
+
+      /* ---------- Services (detailed rows) ---------- */
+      .svc-row { display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: start;
+        background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; margin-bottom: 16px; }
+      .svc-row .icon { width: 54px; height: 54px; border-radius: 13px; background: var(--gold-soft);
+        border: 1px solid rgba(217,169,44,0.3); display: flex; align-items: center; justify-content: center; color: var(--gold-2); }
+      .svc-row .icon svg { width: 26px; height: 26px; }
+      .svc-row h3 { font-size: 1.12rem; margin-bottom: 7px; }
+      .svc-row p { color: var(--muted); font-size: 0.95rem; max-width: 640px; }
+      .svc-row .svc-actions { display: flex; flex-direction: column; gap: 8px; align-items: stretch; }
+
+      /* ---------- Work ---------- */
+      .filters { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 30px; }
+      .filter-btn { background: var(--bg-3); color: var(--silver); border: 1px solid var(--line); border-radius: 999px;
+        padding: 9px 18px; min-height: 42px; font-weight: 700; font-size: 0.88rem; cursor: pointer; }
+      .filter-btn:hover { color: var(--ink); border-color: var(--gold); }
+      .filter-btn.active { background: linear-gradient(135deg, var(--gold-2), var(--gold) 60%, var(--gold-deep)); color: #171204; border-color: transparent; }
+      .work-card { overflow: hidden; padding: 0; text-align: left; width: 100%; cursor: pointer; color: var(--ink); font: inherit; }
+      .work-card:hover { border-color: var(--gold); }
+      .work-thumb { height: 168px; display: flex; align-items: center; justify-content: center; position: relative;
+        background: linear-gradient(140deg, #1d1a10, #101014); border-bottom: 1px solid var(--line); }
+      .work-thumb svg { width: 54px; height: 54px; color: var(--gold); opacity: 0.92; }
+      .work-thumb .wm { position: absolute; right: 14px; bottom: 8px; font-family: "Sora", sans-serif;
+        font-weight: 800; font-size: 2rem; color: rgba(255,255,255,0.06); }
+      .work-body { padding: 22px 24px 26px; }
+      .work-body h3 { font-size: 1.05rem; }
+      .work-body p { color: var(--muted); font-size: 0.93rem; }
+      .tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase;
+        color: var(--gold-2); background: var(--gold-soft); border-radius: 999px; padding: 4px 11px; margin-bottom: 10px; }
+      .detail-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; align-items: start; }
+      .detail-visual { border-radius: 20px; border: 1px solid var(--line); min-height: 300px;
+        background: linear-gradient(140deg, #1d1a10, #101014); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+      .detail-visual svg { width: 110px; height: 110px; color: var(--gold); opacity: 0.9; }
+      .detail-visual .wm { position: absolute; right: 18px; bottom: 6px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 4rem; color: rgba(255,255,255,0.05); }
+
+      /* ---------- Pricing ---------- */
+      .price-card { display: flex; flex-direction: column; }
+      .price-card.featured { border-color: var(--gold); background: linear-gradient(180deg, rgba(217,169,44,0.08), var(--bg-2) 45%); }
+      .price-name { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.2rem; margin-bottom: 6px; }
+      .price-amount { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.6rem; color: var(--gold-2); margin: 10px 0 4px; }
+      .price-note { color: var(--muted); font-size: 0.88rem; margin-bottom: 8px; }
+      .price-card .btn { margin-top: auto; }
+      .price-card .check-list { margin-bottom: 22px; }
+      .svc-table { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+      .svc-table .trow { display: grid; grid-template-columns: 1.2fr 1.6fr auto auto; gap: 16px; align-items: center;
+        padding: 16px 20px; background: var(--bg-2); border-bottom: 1px solid var(--bg-3); }
+      .svc-table .trow:last-child { border-bottom: 0; }
+      .svc-table .thead { background: var(--bg-3); font-family: "Sora", sans-serif; font-size: 0.8rem;
+        text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+      .svc-table .tname { font-weight: 700; font-family: "Sora", sans-serif; font-size: 0.96rem; }
+      .svc-table .tdesc { color: var(--muted); font-size: 0.9rem; }
+      .svc-table .tprice { font-weight: 800; color: var(--gold-2); white-space: nowrap; font-family: "Sora", sans-serif; font-size: 0.92rem; }
+
+      /* ---------- Process ---------- */
+      .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+      .step { background: var(--bg-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 20px; }
+      .step .num { font-family: "Sora", sans-serif; font-weight: 800; font-size: 1.9rem; color: transparent;
+        -webkit-text-stroke: 1.4px var(--gold); margin-bottom: 12px; }
+      .step h3 { font-size: 1rem; margin-bottom: 7px; }
+      .step p { color: var(--muted); font-size: 0.9rem; }
+
+      /* ---------- Blog ---------- */
+      .post-card { display: flex; flex-direction: column; text-align: left; cursor: pointer; width: 100%; color: var(--ink); font: inherit; }
+      .post-card:hover { border-color: var(--gold); }
+      .post-card .pc-meta { color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 10px; }
+      .post-card p { flex: 1; }
+      .article-body { max-width: 760px; }
+      .article-body p { color: var(--silver); margin-bottom: 18px; font-size: 1.02rem; }
+      .article-body h3 { font-size: 1.25rem; margin: 30px 0 10px; }
+      .article-body ul { color: var(--silver); margin: 0 0 18px; padding-left: 22px; }
+      .article-body li { margin-bottom: 7px; }
+
+      /* ---------- About ---------- */
+      .about-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: center; }
+      .about-photo { background: radial-gradient(120% 90% at 50% 0%, #23232c, #121218);
+        border: 1px solid var(--line); border-radius: 24px; overflow: hidden; position: relative; }
+      .about-photo::after { content: ""; position: absolute; inset: auto 0 0 0; height: 5px;
+        background: linear-gradient(90deg, var(--gold-deep), var(--gold-2), var(--gold-deep)); }
+      .fact-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; }
+      .fact { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+      .fact small { color: var(--muted); display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.07em; font-weight: 700; }
+      .fact b { font-family: "Sora", sans-serif; font-size: 0.98rem; }
+      .tool-list { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px; }
+      .tool-list span { background: var(--bg-3); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px;
+        font-size: 0.86rem; font-weight: 700; color: var(--silver); }
+
+      /* ---------- FAQ ---------- */
+      .faq { max-width: 780px; margin: 0 auto; }
+      .faq details { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 12px; }
+      .faq summary { cursor: pointer; padding: 18px 20px; font-family: "Sora", sans-serif; font-weight: 600;
+        font-size: 1rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; }
+      .faq summary::-webkit-details-marker { display: none; }
+      .faq summary svg { color: var(--gold); width: 20px; height: 20px; transition: transform 0.2s ease; }
+      .faq details[open ] summary svg { transform: rotate(45deg); }
+      .faq .faq-body { padding: 0 20px 18px; color: var(--muted); font-size: 0.96rem; }
+
+      /* ---------- Contact / forms ---------- */
+      .contact-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 24px; align-items: start; }
+      .contact-row { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--bg-3); }
+      .contact-row:last-of-type { border-bottom: 0; }
+      .contact-row .icon { width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; background: var(--gold-soft);
+        border: 1px solid rgba(217,169,44,0.3); display: flex; align-items: center; justify-content: center; color: var(--gold-2); margin: 0; }
+      .contact-row .icon svg { width: 21px; height: 21px; }
+      .contact-row small { color: var(--muted); display: block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+      .contact-row a { font-weight: 700; text-decoration: none; word-break: break-all; }
+      .contact-row a:hover { color: var(--gold-2); }
+      .socials { display: flex; gap: 10px; margin-top: 20px; }
+      .socials a { width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-3);
+        display: flex; align-items: center; justify-content: center; color: var(--silver); }
+      .socials a:hover { color: var(--gold-2); border-color: var(--gold); }
+      .socials svg { width: 20px; height: 20px; }
+      form .field { margin-bottom: 16px; }
+      form label { display: block; font-weight: 700; font-size: 0.9rem; margin-bottom: 7px; }
+      form input, form select, form textarea {
+        width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 11px;
+        color: var(--ink); font: inherit; font-size: 0.97rem; padding: 12px 14px; min-height: 48px;
+      }
+      form textarea { min-height: 120px; resize: vertical; }
+      form input:focus, form select:focus, form textarea:focus { outline: 2px solid var(--gold); outline-offset: 0; border-color: var(--gold); }
+      .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .form-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+      .form-hint { color: var(--muted); font-size: 0.86rem; margin-top: 14px; }
+      .handoff { display: none; margin-top: 18px; background: rgba(31,170,85,0.1); border: 1px solid rgba(31,170,85,0.45);
+        border-radius: 12px; padding: 16px 18px; }
+      .handoff.show { display: block; }
+      .handoff b { display: block; margin-bottom: 6px; font-family: "Sora", sans-serif; }
+      .handoff p { color: var(--silver); font-size: 0.92rem; margin-bottom: 12px; }
+      .handoff .form-actions { margin-top: 0; }
+      .copy-note { color: var(--gold-2); font-size: 0.85rem; font-weight: 700; min-height: 20px; margin-top: 8px; }
+
+      /* ---------- CTA band & footer ---------- */
+      .cta-band { background: linear-gradient(135deg, #191408, #0e0d08 60%); border: 1px solid rgba(217,169,44,0.35);
+        border-radius: 22px; padding: 42px 36px; display: flex; flex-wrap: wrap; gap: 22px; align-items: center; justify-content: space-between; }
+      .cta-band h2 { font-size: clamp(1.5rem, 3.4vw, 2rem); max-width: 560px; }
+      .cta-band p { color: var(--muted); margin-top: 8px; max-width: 560px; }
+      footer { border-top: 1px solid var(--line); background: var(--bg-2); padding: 44px 0 30px; }
+      .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 32px; margin-bottom: 30px; }
+      footer h4 { font-size: 0.95rem; margin-bottom: 14px; }
+      footer a { color: var(--muted); text-decoration: none; display: block; padding: 4px 0; font-size: 0.94rem; min-height: 32px; cursor: pointer; }
+      footer a:hover { color: var(--gold-2); }
+      .footer-brand { display: flex; gap: 12px; align-items: flex-start; }
+      .footer-brand img { width: 52px; height: 52px; border-radius: 50%; }
+      .footer-bottom { border-top: 1px solid var(--bg-3); padding-top: 20px; color: var(--muted); font-size: 0.86rem;
+        display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+
+      .wa-float {
+        position: fixed; right: 18px; bottom: calc(18px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        width: 56px; height: 56px; border-radius: 50%; background: var(--wa); color: #fff; z-index: 60;
+        display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+        text-decoration: none;
+      }
+      .wa-float svg { width: 28px; height: 28px; }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 1120px) {
+        nav.main-nav a { padding: 10px 6px; font-size: 0.85rem; }
+        .steps { grid-template-columns: repeat(3, 1fr); }
+        .svc-table .trow { grid-template-columns: 1.1fr 1.4fr auto; }
+        .svc-table .tbtn { grid-column: 1 / -1; }
+        .svc-table .thead .tbtn { display: none; }
+      }
+      @media (max-width: 920px) {
+        nav.main-nav, .header-cta { display: none; }
+        .menu-btn { display: inline-flex; }
+        .hero-grid, .about-grid, .contact-grid, .detail-grid { grid-template-columns: 1fr; }
+        .hero { padding-top: 44px; }
+        .hero-photo { order: -1; padding: 26px 8px 8px 22px; }
+        .grid-3, .grid-2 { grid-template-columns: 1fr; }
+        .strip-grid { grid-template-columns: repeat(2, 1fr); }
+        .steps { grid-template-columns: 1fr; }
+        .footer-grid { grid-template-columns: 1fr; }
+        .form-2col { grid-template-columns: 1fr; }
+        .fact-list { grid-template-columns: 1fr; }
+        section { padding: 48px 0; }
+        .cta-band { padding: 30px 22px; }
+        .svc-row { grid-template-columns: auto 1fr; }
+        .svc-row .svc-actions { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
+        .svc-table .trow { grid-template-columns: 1fr auto; }
+        .svc-table .tdesc { grid-column: 1 / -1; order: 3; }
+        .svc-table .thead { display: none; }
+        .pc-frame { aspect-ratio: 0.88; }
+        .pc-frame img.portrait { object-position: 38% 0%; }
+        .chip-ps { top: 150px; right: -6px; }
+        .chip-ai { bottom: 118px; right: -4px; }
+        .pc-badge { width: 100px; height: 100px; top: -24px; left: -14px; }
+        .pc-badge .core { width: 48px; height: 48px; }
+        .pc-badge .core img { width: 42px; height: 42px; }
+        .pc-badge .ring text { font-size: 11.5px; }
+        .tool-chip { padding: 7px 12px 7px 7px; gap: 8px; border-radius: 12px; }
+        .tool-chip b { font-size: 0.78rem; }
+        .tool-chip .app { width: 30px; height: 30px; font-size: 0.8rem; border-radius: 8px; }
+        .hero-photo { padding-left: 26px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pc-badge .ring { animation: none; }
+        html { scroll-behavior: auto; }
+        .btn { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap header-in">
+        <a class="brand" href="#home" data-nav="home">
+          <img src="assets/ak-premium-it-logo.webp" alt="AK Premium IT logo" />
+          <span>
+            <span class="brand-name">AK <em>Premium</em> IT</span>
+            <span class="brand-tag">Premium Technology · Trusted Solutions</span>
+          </span>
+        </a>
+        <nav class="main-nav" aria-label="Main">
+          <a href="#home" data-nav="home">Home</a>
+          <a href="#services" data-nav="services">Services</a>
+          <a href="#work" data-nav="work">Work</a>
+          <a href="#pricing" data-nav="pricing">Pricing</a>
+          <a href="#process" data-nav="process">Process</a>
+          <a href="#blog" data-nav="blog">Blog</a>
+          <a href="#about" data-nav="about">About</a>
+          <a href="#faq" data-nav="faq">FAQ</a>
+          <a href="#contact" data-nav="contact">Contact</a>
+        </nav>
+        <a class="btn btn-gold header-cta" href="#order" data-nav="order">Start a Project</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#services" data-nav="services">Services</a>
+        <a href="#work" data-nav="work">Work</a>
+        <a href="#pricing" data-nav="pricing">Pricing</a>
+        <a href="#process" data-nav="process">Process</a>
+        <a href="#blog" data-nav="blog">Blog</a>
+        <a href="#about" data-nav="about">About</a>
+        <a href="#faq" data-nav="faq">FAQ</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+        <a href="#order" data-nav="order" class="mm-cta">Start a Project</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= HOME ================= -->
+      <div class="page" id="page-home">
+        <div class="hero">
+          <div class="wrap hero-grid">
+            <div>
+              <span class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Jhenaidah, Bangladesh · Working with clients online</span>
+              <h1>Design &amp; marketing that make your brand look <span class="gold-text">premium</span>.</h1>
+              <p class="hero-sub">AK Premium IT is the creative studio of Md. Abdul Kader — graphic design, brand identity, social media marketing and WordPress websites, built to help your business grow online.</p>
+              <div class="hero-actions">
+                <a class="btn btn-gold" href="#order" data-nav="order">Start a Project <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                <a class="btn btn-ghost" href="#services" data-nav="services">View Services</a>
+                <a class="btn btn-ghost" href="#work" data-nav="work">See the Work</a>
+              </div>
+              <div class="hero-points">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> Brand identity &amp; logo design</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> Ads, SEO &amp; social media</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> WordPress &amp; e-commerce sites</span>
+              </div>
+            </div>
+            <div class="hero-photo">
+              <div class="portrait-card">
+                <div class="pc-frame">
+                  <img class="portrait" src="assets/md-abdul-kader-laptop.webp" alt="Md. Abdul Kader, founder of AK Premium IT, seated in an armchair working on a laptop" />
+                  <div class="pc-shade"></div>
+                  <div class="pc-name">
+                    <b>MD. ABDUL KADER</b>
+                    <small>Graphic Designer &amp; Digital Marketing Specialist</small>
+                  </div>
+                </div>
+                <div class="pc-badge" aria-hidden="true">
+                  <svg class="ring" viewBox="0 0 100 100">
+                    <defs><path id="badgeCircle" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0" /></defs>
+                    <text><textPath href="#badgeCircle">AK PREMIUM IT • PREMIUM TECHNOLOGY • TRUSTED SOLUTIONS • </textPath></text>
+                  </svg>
+                  <span class="core"><img src="assets/ak-premium-it-logo.webp" alt="" /></span>
+                </div>
+                <div class="tool-chip chip-ps"><span class="app app-ps">Ps</span><b>Photoshop <span>— daily driver</span></b></div>
+                <div class="tool-chip chip-ai"><span class="app app-ai">Ai</span><b>Illustrator <span>— logos &amp; vectors</span></b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="strip">
+          <div class="wrap strip-grid">
+            <div><b>9</b><span>Services under one roof</span></div>
+            <div><b>6</b><span>Portfolio categories</span></div>
+            <div><b>5-Step</b><span>Clear work process</span></div>
+            <div><b>1</b><span>Point of contact — the owner</span></div>
+          </div>
+        </div>
+
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Everything your brand needs to grow online</h2>
+              <p>From a first logo to a full online store — design, marketing and web, handled by one specialist instead of three different freelancers.</p>
+            </div>
+            <div class="grid-3" id="homeServices"></div>
+            <p style="margin-top:26px"><a class="card-link" href="#services" data-nav="services" style="margin-top:0">See all 9 services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+          </div>
+        </section>
+
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Featured work</h2>
+              <p>The kinds of projects AK Premium IT delivers — open any category to see what a project includes.</p>
+            </div>
+            <div class="grid-3" id="homeWork"></div>
+            <p style="margin-top:26px"><a class="card-link" href="#work" data-nav="work" style="margin-top:0">Browse all work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+          </div>
+        </section>
+
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>How a project runs</h2>
+              <p>Five clear steps — you always know what happens next and when you will see your design.</p>
+            </div>
+            <div class="steps" id="homeSteps"></div>
+            <p style="margin-top:26px"><a class="card-link" href="#process" data-nav="process" style="margin-top:0">See the full process <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+          </div>
+        </section>
+
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Latest from the blog</h2>
+              <p>Practical notes on branding, social media and websites — written to help you brief better and spend smarter.</p>
+            </div>
+            <div class="grid-3" id="homePosts"></div>
+          </div>
+        </section>
+
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="cta-band">
+              <div>
+                <h2>Have a project in mind?</h2>
+                <p>Tell me what you need — a logo, a month of social media designs, ads, or a complete website. I will reply with a plan and a clear quote.</p>
+              </div>
+              <a class="btn btn-gold" href="#order" data-nav="order">Get a Free Quote</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= SERVICES ================= -->
+      <div class="page" id="page-services">
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Services</h2>
+              <p>Nine services covering the full journey of a brand online — identity, content, advertising and the website it all points to. Tap “Order this service” and the order form opens with that service already selected.</p>
+            </div>
+            <div id="allServices"></div>
+          </div>
+        </section>
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="cta-band">
+              <div>
+                <h2>Not sure which service you need?</h2>
+                <p>Book a digital marketing consultation — we will look at your current presence and decide the right next step together.</p>
+              </div>
+              <button class="btn btn-gold" type="button" data-order-service="Digital Marketing Consultation">Ask for Advice</button>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= WORK ================= -->
+      <div class="page" id="page-work">
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Work &amp; Portfolio</h2>
+              <p>Filter by category, then open any project type to see exactly what the work involves and what you receive. Want samples for your business? Ask on the contact page.</p>
+            </div>
+            <div class="filters" id="workFilters" role="group" aria-label="Filter work by category"></div>
+            <div class="grid-3" id="workGrid"></div>
+            <p class="form-hint" id="workEmpty" style="display:none">No projects in this category yet.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= WORK DETAIL ================= -->
+      <div class="page" id="page-work-detail">
+        <section>
+          <div class="wrap">
+            <button class="back-link" type="button" data-nav="work"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to all work</button>
+            <div id="workDetail"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= PRICING ================= -->
+      <div class="page" id="page-pricing">
+        <section>
+          <div class="wrap">
+            <div class="section-head center">
+              <div class="rule"></div>
+              <h2>Simple ways to work together</h2>
+              <p>Every project is quoted individually — the price depends on scope, quantity and deadline, so you never pay for things you do not need. Pick the package shape that fits, then ask for your exact quote.</p>
+            </div>
+            <div class="grid-3">
+              <div class="card price-card">
+                <div class="price-name">Essential Design</div>
+                <p>For a single, well-finished design job.</p>
+                <div class="price-amount">Custom quote</div>
+                <p class="price-note">Priced per project after a short brief</p>
+                <ul class="check-list">
+                  <li>Logo design or a single brand item</li>
+                  <li>Social media post designs</li>
+                  <li>YouTube thumbnail &amp; banner design</li>
+                  <li>Print-ready and web-ready files</li>
+                  <li>Revision rounds included in the quote</li>
+                </ul>
+                <a class="btn btn-ghost" href="#order" data-nav="order">Request a Quote</a>
+              </div>
+              <div class="card price-card featured">
+                <span class="tag">Most complete</span>
+                <div class="price-name">Brand &amp; Growth</div>
+                <p>For businesses building a full online presence.</p>
+                <div class="price-amount">Custom quote</div>
+                <p class="price-note">Bundle pricing for combined services</p>
+                <ul class="check-list">
+                  <li>Full brand identity &amp; logo package</li>
+                  <li>Social media design + marketing plan</li>
+                  <li>Facebook &amp; Instagram ad campaigns</li>
+                  <li>Google Ads &amp; SEO setup</li>
+                  <li>Priority communication on WhatsApp</li>
+                </ul>
+                <a class="btn btn-gold" href="#order" data-nav="order">Request a Quote</a>
+              </div>
+              <div class="card price-card">
+                <div class="price-name">Website Project</div>
+                <p>For a new website or online store.</p>
+                <div class="price-amount">Custom quote</div>
+                <p class="price-note">Quoted after a free consultation call</p>
+                <ul class="check-list">
+                  <li>WordPress website design</li>
+                  <li>E-commerce website development</li>
+                  <li>Mobile-friendly, fast-loading pages</li>
+                  <li>Basic SEO setup included</li>
+                  <li>Handover with guidance on updates</li>
+                </ul>
+                <a class="btn btn-ghost" href="#order" data-nav="order">Request a Quote</a>
+              </div>
+            </div>
+
+            <div class="section-head" style="margin-top:64px">
+              <div class="rule"></div>
+              <h2 style="font-size:clamp(1.4rem,3vw,1.9rem)">Every service, one table</h2>
+              <p>All nine services are quoted per project. Send a brief and your exact price comes back in writing — before any work starts.</p>
+            </div>
+            <div class="svc-table" id="priceTable"></div>
+            <p class="form-hint" style="text-align:center;margin-top:26px">Payment terms, delivery time and revision rounds are confirmed in writing before any work starts — no surprises later.</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= PROCESS ================= -->
+      <div class="page" id="page-process">
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>How a project runs</h2>
+              <p>A clear five-step process, so you always know what happens next and when you will see your design.</p>
+            </div>
+            <div class="steps" id="processSteps"></div>
+          </div>
+        </section>
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="grid-2">
+              <div class="card">
+                <h3>What I need from you</h3>
+                <ul class="check-list">
+                  <li>Your business name and what you sell</li>
+                  <li>Any existing logo, colors or examples you like</li>
+                  <li>Text and photos for the design, if you have them</li>
+                  <li>Your deadline, if the date matters</li>
+                </ul>
+              </div>
+              <div class="card">
+                <h3>What you always get</h3>
+                <ul class="check-list">
+                  <li>A written quote before work starts</li>
+                  <li>Previews to review at the design stage</li>
+                  <li>Agreed revision rounds</li>
+                  <li>Final files in print, web and social formats</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="cta-band">
+              <div>
+                <h2>Step one takes two minutes</h2>
+                <p>Fill in the order form and your brief lands directly in my WhatsApp or inbox.</p>
+              </div>
+              <a class="btn btn-gold" href="#order" data-nav="order">Start Step One</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= BLOG ================= -->
+      <div class="page" id="page-blog">
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Blog &amp; Insights</h2>
+              <p>Short, practical reads on branding, social media design and getting more from your website — no jargon, just what actually helps a small business.</p>
+            </div>
+            <div class="grid-3" id="blogGrid"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= ARTICLE ================= -->
+      <div class="page" id="page-article">
+        <section>
+          <div class="wrap">
+            <button class="back-link" type="button" data-nav="blog"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to the blog</button>
+            <div id="articleView"></div>
+          </div>
+        </section>
+        <section style="padding-top:0">
+          <div class="wrap">
+            <div class="cta-band">
+              <div>
+                <h2>Want this done for your brand?</h2>
+                <p>Send a short brief and get a written quote — price, delivery time and revisions confirmed before work starts.</p>
+              </div>
+              <a class="btn btn-gold" href="#order" data-nav="order">Start a Project</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= ABOUT ================= -->
+      <div class="page" id="page-about">
+        <section>
+          <div class="wrap about-grid">
+            <div class="about-photo">
+              <img src="assets/md-abdul-kader-portrait.webp" alt="Portrait of Md. Abdul Kader, owner of AK Premium IT" />
+            </div>
+            <div>
+              <div class="rule"></div>
+              <h2 style="font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;margin-bottom:14px">Meet Md. Abdul Kader</h2>
+              <p style="color:var(--muted);margin-bottom:14px">AK Premium IT is a creative digital service brand specializing in graphic design, digital marketing and WordPress website development — run personally by its owner, so the person you talk to is the person who does the work.</p>
+              <p style="color:var(--muted)">We help businesses build a strong digital presence through creative visual design, strategic marketing and professional web solutions — with a focus on creativity, quality and results that help businesses grow online.</p>
+              <div class="fact-list">
+                <div class="fact"><small>Owner</small><b>Md. Abdul Kader</b></div>
+                <div class="fact"><small>Role</small><b>Graphic Designer &amp; Digital Marketing Specialist</b></div>
+                <div class="fact"><small>Based in</small><b>Jhenaidah, Bangladesh</b></div>
+                <div class="fact"><small>Studio</small><b>Molla Super Market, Modern Mor</b></div>
+              </div>
+              <h3 style="font-size:1rem;margin-top:26px">Tools of the trade</h3>
+              <div class="tool-list">
+                <span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>WordPress</span>
+                <span>Meta Ads Manager</span><span>Google Ads</span><span>Canva</span>
+              </div>
+              <div class="hero-actions" style="margin-top:28px;margin-bottom:0">
+                <a class="btn btn-gold" href="#contact" data-nav="contact">Contact Me</a>
+                <a class="btn btn-ghost" href="#work" data-nav="work">See the Work</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= FAQ ================= -->
+      <div class="page" id="page-faq">
+        <section>
+          <div class="wrap">
+            <div class="section-head center">
+              <div class="rule"></div>
+              <h2>Frequently asked questions</h2>
+              <p>Tap a question to open the answer. Anything else — just ask on WhatsApp.</p>
+            </div>
+            <div class="faq" id="faqList"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= CONTACT ================= -->
+      <div class="page" id="page-contact">
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Contact</h2>
+              <p>Reach out on whichever channel suits you — WhatsApp is usually the fastest. Every button below opens the real app or copies the address.</p>
+            </div>
+            <div class="contact-grid">
+              <div class="card">
+                <div class="contact-row">
+                  <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg></span>
+                  <div><small>WhatsApp</small><a href="https://wa.me/8801883078094" target="_blank" rel="noopener">+880 1883-078094</a></div>
+                </div>
+                <div class="contact-row">
+                  <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+                  <div><small>Email</small><a href="mailto:infoarafat87@gmail.com">infoarafat87@gmail.com</a></div>
+                </div>
+                <div class="contact-row">
+                  <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                  <div><small>Studio address</small><b style="font-family:'Sora',sans-serif">Molla Super Market, Modern Mor, Jhenaidah, Bangladesh</b></div>
+                </div>
+                <div class="form-actions" style="margin-top:18px">
+                  <button class="btn btn-ghost btn-sm" type="button" id="copyEmailBtn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy Email Address</button>
+                  <a class="btn btn-wa btn-sm" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Chat on WhatsApp</a>
+                </div>
+                <p class="copy-note" id="copyNote" aria-live="polite"></p>
+                <div class="socials">
+                  <a href="https://www.facebook.com/arafat98islam" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                  <a href="https://www.instagram.com/the_real_arafat_official" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+                  <a href="https://x.com/MdAbdulKader_98" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+                </div>
+              </div>
+              <div class="card">
+                <h3 style="font-size:1.15rem;margin-bottom:8px">Send a quick message</h3>
+                <p style="color:var(--muted);font-size:0.95rem;margin-bottom:20px">Fill this in and press a button — WhatsApp or your email app opens with the message ready to send. Nothing is stored on this website.</p>
+                <form id="contactForm" novalidate>
+                  <div class="form-2col">
+                    <div class="field"><label for="cName">Your name *</label><input id="cName" required placeholder="e.g. Rahim Uddin" /></div>
+                    <div class="field"><label for="cService">Service needed</label>
+                      <select id="cService"></select>
+                    </div>
+                  </div>
+                  <div class="field"><label for="cMsg">Message *</label><textarea id="cMsg" required placeholder="Tell me briefly about your project…"></textarea></div>
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-wa">Send via WhatsApp</button>
+                    <button type="button" class="btn btn-ghost" id="contactEmailBtn">Send via Email</button>
+                  </div>
+                  <div class="handoff" id="contactHandoff">
+                    <b>Your message is ready</b>
+                    <p>If the app did not open automatically, tap one of these — the message is already written for you:</p>
+                    <div class="form-actions">
+                      <a class="btn btn-wa btn-sm" id="contactWaLink" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
+                      <a class="btn btn-ghost btn-sm" id="contactMailLink" href="#">Open in Email</a>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ================= ORDER ================= -->
+      <div class="page" id="page-order">
+        <section>
+          <div class="wrap">
+            <div class="section-head">
+              <div class="rule"></div>
+              <h2>Start your project</h2>
+              <p>Fill in the brief below and press send. WhatsApp or your email app opens with everything written out — just press send there to deliver it.</p>
+            </div>
+            <div class="contact-grid">
+              <div class="card">
+                <form id="orderForm" novalidate>
+                  <div class="form-2col">
+                    <div class="field"><label for="oName">Your name *</label><input id="oName" required placeholder="Your full name" /></div>
+                    <div class="field"><label for="oContact">Your email or phone</label><input id="oContact" placeholder="So I can reply to you" /></div>
+                  </div>
+                  <div class="form-2col">
+                    <div class="field"><label for="oService">Service *</label><select id="oService" required></select></div>
+                    <div class="field"><label for="oBudget">Budget range (optional)</label>
+                      <select id="oBudget">
+                        <option value="">Not sure yet</option>
+                        <option value="Under ৳5,000">Under ৳5,000</option>
+                        <option value="৳5,000 – ৳15,000">৳5,000 – ৳15,000</option>
+                        <option value="৳15,000 – ৳50,000">৳15,000 – ৳50,000</option>
+                        <option value="Above ৳50,000">Above ৳50,000</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="field"><label for="oDeadline">Deadline (optional)</label><input id="oDeadline" type="date" /></div>
+                  <div class="field"><label for="oDetails">Project details *</label><textarea id="oDetails" required placeholder="Describe your business, what you need designed or built, sizes/quantities if relevant, and any style or colors you like…"></textarea></div>
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-wa">Send Order via WhatsApp</button>
+                    <button type="button" class="btn btn-gold" id="orderEmailBtn">Send Order via Email</button>
+                  </div>
+                  <p class="form-hint">You will receive a written quote with price, delivery time and revision rounds before any work starts.</p>
+                  <div class="handoff" id="orderHandoff">
+                    <b>Your order brief is ready</b>
+                    <p>If the app did not open automatically, tap one of these — your full brief is already written in the message:</p>
+                    <div class="form-actions">
+                      <a class="btn btn-wa btn-sm" id="orderWaLink" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
+                      <a class="btn btn-ghost btn-sm" id="orderMailLink" href="#">Open in Email</a>
+                    </div>
+                  </div>
+                </form>
+              </div>
+              <div>
+                <div class="card" style="margin-bottom:20px">
+                  <h3 style="font-size:1.1rem;margin-bottom:10px">Prefer to talk first?</h3>
+                  <p style="color:var(--muted);font-size:0.95rem;margin-bottom:16px">Message me directly and we will shape the brief together.</p>
+                  <a class="btn btn-wa" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" style="width:100%">Chat on WhatsApp</a>
+                  <a class="btn btn-ghost" href="mailto:infoarafat87@gmail.com" style="width:100%;margin-top:10px">Email Instead</a>
+                </div>
+                <div class="card">
+                  <h3 style="font-size:1.1rem;margin-bottom:10px">What happens next?</h3>
+                  <ul style="margin:0;padding:0;list-style:none">
+                    <li style="padding:5px 0;color:var(--silver)">1. Your brief arrives in my WhatsApp / inbox</li>
+                    <li style="padding:5px 0;color:var(--silver)">2. You get a written quote — price, time, revisions</li>
+                    <li style="padding:5px 0;color:var(--silver)">3. You confirm, and design work begins</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <img src="assets/ak-premium-it-logo.webp" alt="AK Premium IT logo" />
+              <div>
+                <b style="font-family:'Sora',sans-serif">AK Premium IT</b>
+                <p style="color:var(--muted);font-size:0.9rem;margin-top:4px">Premium Technology. Trusted Solutions.<br />Creative • Digital • Professional</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <a href="#services" data-nav="services">Services</a>
+            <a href="#work" data-nav="work">Work</a>
+            <a href="#pricing" data-nav="pricing">Pricing</a>
+            <a href="#process" data-nav="process">Process</a>
+            <a href="#blog" data-nav="blog">Blog</a>
+            <a href="#faq" data-nav="faq">FAQ</a>
+            <a href="#order" data-nav="order">Start a Project</a>
+          </div>
+          <div>
+            <h4>Get in touch</h4>
+            <a href="https://wa.me/8801883078094" target="_blank" rel="noopener">WhatsApp: +880 1883-078094</a>
+            <a href="mailto:infoarafat87@gmail.com">infoarafat87@gmail.com</a>
+            <a href="https://www.facebook.com/arafat98islam" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/the_real_arafat_official" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://x.com/MdAbdulKader_98" target="_blank" rel="noopener">X (Twitter)</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 AK Premium IT · Md. Abdul Kader · Jhenaidah, Bangladesh</span>
+          <span>Graphic Design · Digital Marketing · WordPress</span>
+        </div>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01"/><path d="M12 12h.01"/><path d="M16 12h.01"/></svg>
+    </a>
+
+    <script>
+      "use strict";
+      /* =============== Inline SVG icon set (no external icon library) =============== */
+      function ic(paths, size) {
+        return '<svg viewBox="0 0 24 24" width="' + (size || 24) + '" height="' + (size || 24) + '" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + "</svg>";
+      }
+      var P = {
+        palette: '<circle cx="13.5" cy="6.5" r=".5"/><circle cx="17.5" cy="10.5" r=".5"/><circle cx="8.5" cy="7.5" r=".5"/><circle cx="6.5" cy="12.5" r=".5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>',
+        pen: '<path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-4.375-6.534a2 2 0 0 0-3.25 0L3 18"/><path d="M12.879 6.466 18 13"/><circle cx="11" cy="11" r="2"/>',
+        share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.59 13.51 6.83 3.98"/><path d="m15.41 6.51-6.82 3.98"/>',
+        mega: '<path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+        trend: '<path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/>',
+        layout: '<rect x="3" y="3" width="18" height="7" rx="1"/><rect x="3" y="14" width="9" height="7" rx="1"/><rect x="16" y="14" width="5" height="7" rx="1"/>',
+        bag: '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+        yt: '<path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/>',
+        msgs: '<path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/>',
+        shapes: '<path d="M8.3 10a.7.7 0 1 0 0-1.4.7.7 0 0 0 0 1.4Z"/><path d="M12 2v2.5"/><path d="M12 19.5V22"/><path d="m4.9 4.9 1.8 1.8"/><path d="m17.3 17.3 1.8 1.8"/><path d="M2 12h2.5"/><path d="M19.5 12H22"/><path d="m6.7 17.3-1.8 1.8"/><path d="m19.1 4.9-1.8 1.8"/><rect x="8" y="8" width="8" height="8" rx="1.5" transform="rotate(45 12 12)"/>',
+        image: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>',
+        arrow: '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+        plus: '<path d="M12 5v14"/><path d="M5 12h14"/>',
+        check: '<path d="M20 6 9 17l-5-5"/>'
+      };
+      function icon(name, size) { return ic(P[name] || P.check, size); }
+
+      /* =============== Data =============== */
+      var SERVICES = [
+        { icon: "palette", title: "Graphic Design & Brand Identity",
+          text: "Complete visual identities that make a business instantly recognizable — logo, colors, typography and brand guidelines that stay consistent everywhere.",
+          points: ["Logo & identity system", "Brand color & type palette", "Guidelines for consistent use"] },
+        { icon: "pen", title: "Logo Design & Business Branding",
+          text: "A memorable logo designed around your business story, delivered in every format you need for print, web and social media.",
+          points: ["Multiple initial concepts", "Vector source files", "Business card & stationery options"] },
+        { icon: "share", title: "Social Media Design & Marketing",
+          text: "Scroll-stopping post designs and a consistent content style that keeps your Facebook and Instagram pages looking professional every day.",
+          points: ["Post & cover designs", "Campaign creatives", "Monthly design support"] },
+        { icon: "mega", title: "Facebook & Instagram Ads",
+          text: "Targeted ad campaigns with creatives designed to convert — set up, launched and refined for your audience and budget.",
+          points: ["Ad creative design", "Audience targeting setup", "Campaign management"] },
+        { icon: "trend", title: "Google Ads & SEO",
+          text: "Get found when customers search. Search ads and on-page SEO that bring the right visitors to your website.",
+          points: ["Google Search ads", "Keyword research", "On-page SEO basics"] },
+        { icon: "layout", title: "WordPress Website Design",
+          text: "Fast, mobile-friendly WordPress websites that present your business professionally and are easy for you to update.",
+          points: ["Custom page design", "Mobile-friendly build", "Contact & order forms"] },
+        { icon: "bag", title: "E-Commerce Website Development",
+          text: "Online stores with product pages, cart and checkout — everything needed to start selling online with confidence.",
+          points: ["Product catalog setup", "Cart & checkout", "Payment-ready structure"] },
+        { icon: "yt", title: "YouTube Thumbnail & Banner Design",
+          text: "Thumbnails that earn the click and channel art that makes your YouTube presence look established from day one.",
+          points: ["High-CTR thumbnails", "Channel banner & branding", "Series design templates"] },
+        { icon: "msgs", title: "Digital Marketing Consultation",
+          text: "Not sure where to start? A one-to-one consultation to review your current presence and plan the right design and marketing steps.",
+          points: ["Presence review", "Action plan", "Honest, practical advice"] }
+      ];
+
+      var WORK = [
+        { icon: "pen", cat: "Branding", title: "Brand Identity & Logo Design",
+          text: "Logos and full identity systems — the foundation every other design builds on.",
+          about: "A brand identity project starts from your business story: what you sell, who you serve and how you want to be remembered. From there come logo concepts, a color and type palette, and simple rules so every future design looks like it belongs to the same business.",
+          includes: ["Logo concepts and refinement rounds", "Color palette and typography selection", "Logo files for print, web and social media", "A short brand guide for consistent use"],
+          service: "Graphic Design & Brand Identity" },
+        { icon: "share", cat: "Social Media", title: "Social Media Design",
+          text: "Post designs, covers and campaign visuals for Facebook and Instagram pages.",
+          about: "Consistent, on-brand social media design that makes a page look active and trustworthy. Posts are designed in your brand colors with a repeatable style, so your feed looks planned — not random — whether it is a product post, an offer or a festival greeting.",
+          includes: ["Post designs in your brand style", "Profile and cover design", "Offer and campaign post sets", "Monthly design support if you need it"],
+          service: "Social Media Design & Marketing" },
+        { icon: "mega", cat: "Advertising", title: "Digital Marketing Creatives",
+          text: "Ad banners and campaign graphics designed to stop the scroll and drive enquiries.",
+          about: "Ad creatives built for one job: getting the right person to stop, understand the offer in seconds and message you. Each campaign gets visuals matched to its audience, with the ad account setup and targeting handled alongside the design.",
+          includes: ["Ad creative design for Facebook & Instagram", "Audience targeting setup", "Campaign launch and management", "Creative refreshes for running campaigns"],
+          service: "Facebook & Instagram Ads" },
+        { icon: "shapes", cat: "Illustration", title: "Illustration & Vector Artwork",
+          text: "Custom vector artwork and illustrations for brands, products and campaigns.",
+          about: "Original vector illustrations drawn for your brand — mascots, product artwork, icons and decorative elements that stock images cannot give you. Because everything is vector, the artwork scales from a business card to a billboard without losing quality.",
+          includes: ["Custom vector illustration", "Icons and spot artwork", "Print-ready and web-ready files", "Source files included where agreed"],
+          service: "Logo Design & Business Branding" },
+        { icon: "image", cat: "Digital Assets", title: "Backgrounds & Textures",
+          text: "Digital assets, backgrounds and textures that give designs a polished, premium finish.",
+          about: "The finishing layer of premium design: custom backgrounds, textures and digital assets that make posters, posts and packaging look rich instead of flat. Assets are prepared in the sizes and formats your project needs.",
+          includes: ["Custom background designs", "Texture and pattern sets", "Social and print sizes prepared", "Files organized and ready to reuse"],
+          service: "Graphic Design & Brand Identity" },
+        { icon: "layout", cat: "Web", title: "WordPress Website Design",
+          text: "Business websites and online stores designed and built on WordPress.",
+          about: "A complete business website on WordPress: designed around your brand, fast on mobile, and structured so visitors find your services and contact you in seconds. Online stores add product pages, cart and checkout so you can sell from day one.",
+          includes: ["Custom page design in your brand style", "Mobile-friendly, fast-loading build", "Contact and order forms connected to you", "Basic SEO setup and update guidance"],
+          service: "WordPress Website Design" }
+      ];
+
+      var STEPS = [
+        { n: "01", t: "Brief", p: "You describe your business, your goal and what you need — through the order form or a WhatsApp chat." },
+        { n: "02", t: "Quote & Plan", p: "You receive a written quote with price, delivery time and what is included. Work starts once you confirm." },
+        { n: "03", t: "Design", p: "Concepts are created and shared with you as previews, in your brand colors and style." },
+        { n: "04", t: "Revisions", p: "You give feedback and the design is refined until it matches what you had in mind." },
+        { n: "05", t: "Delivery", p: "Final files are delivered in the formats you need — print, web and social media ready." }
+      ];
+
+      var FAQS = [
+        { q: "How do I start a project?", a: "Fill in the order form on this site or message me on WhatsApp. Tell me what you need, and you will get a written quote with price and delivery time before any work begins." },
+        { q: "How much does a logo or website cost?", a: "Prices depend on the scope of the project — a single logo, a full brand identity and a complete e-commerce website are very different jobs. Every quote is custom and free, with no obligation to proceed." },
+        { q: "Can I ask for changes after seeing a design?", a: "Yes. Revision rounds are agreed in the quote before work starts, and designs are refined based on your feedback until they fit your brand." },
+        { q: "What file formats will I receive?", a: "You receive the formats your project needs — for example print-ready files for branding and print work, and web-ready files (PNG, JPG and source formats where agreed) for digital use." },
+        { q: "Do you work with clients outside Jhenaidah?", a: "Yes — everything is handled online through WhatsApp and email, so you can order from anywhere in Bangladesh or abroad." },
+        { q: "Can you manage my social media and ads regularly?", a: "Yes. Social media design and marketing, Facebook and Instagram ads, and Google Ads with SEO can be arranged as ongoing work — ask for a monthly plan in your message." }
+      ];
+
+      var POSTS = [
+        { id: "logo-mistakes", cat: "Branding", mins: "4 min read",
+          title: "5 logo mistakes that make a business look small",
+          excerpt: "Your logo is often the first thing a customer judges. These five common mistakes quietly make a business look amateur — and every one of them is fixable.",
+          body: [
+            { h: "1. Too many ideas in one mark", p: "A logo that tries to show your product, your initials, a slogan and a symbol at once ends up saying nothing. The logos people remember are simple: one clear idea, drawn cleanly. If your logo cannot be recognized at the size of a Facebook profile photo, it is carrying too much." },
+            { h: "2. Colors chosen by taste, not by job", p: "Brand colors are not decoration — they set the feeling of the business before a single word is read. Pick two or three colors with a reason behind them, then use them everywhere: shop sign, page, packaging, invoices. Consistency is what turns colors into a brand." },
+            { h: "3. A font that fights the business", p: "Playful fonts on a serious service, or thin elegant fonts on a bold street-food brand, create confusion customers feel but cannot name. Choose typography that matches the personality you sell, and stick to one or two typefaces across everything." },
+            { h: "4. No usable file versions", p: "A logo that only exists as one JPG on a white background will fail you — on a dark banner, a shop sign or a product label. A proper logo delivery includes vector source files plus versions for light and dark backgrounds, so it works everywhere without being redrawn." },
+            { h: "5. Copying a famous brand's style", p: "Borrowing the look of a big brand might feel safe, but customers spot it, and it makes your business look like a copy instead of a choice. Your logo should be built from your own story — that is what makes it ownable and memorable." },
+            { p: "Fixing even two of these five puts a business ahead of most of its competitors. If you are planning a new logo or a refresh, start with a short brief: what you sell, who buys it, and how you want to be remembered. The design gets much easier from there." }
+          ] },
+        { id: "social-design-system", cat: "Social Media", mins: "5 min read",
+          title: "Why your Facebook page needs a design system, not random posts",
+          excerpt: "Posting every day is not a strategy if every post looks different. Here is how a simple design system makes a small page look like a serious brand.",
+          body: [
+            { p: "Scroll through the page of any business you trust and you will notice something: the posts look like family. Same colors, same type style, same layout habits. That is not an accident — it is a design system, and it is the cheapest trust-builder a small business can have." },
+            { h: "What a design system actually is", p: "For a Facebook page it is a small set of decisions made once: your brand colors, one or two fonts, a layout pattern for product posts, another for offers, another for announcements. After that, every post is assembled from the system instead of invented from zero." },
+            { h: "Why it works", p: "People decide in seconds whether a page looks professional. When posts share a visual language, the page reads as one business with a plan. When every post uses different colors and fonts, the page reads as improvisation — and customers hesitate to order from improvisation." },
+            { h: "You do not need fifty templates", p: "Three to five well-made templates cover almost everything a small business posts: a product template, an offer template, a testimonial or information template, and a festival or greeting template. Rotate them, keep the colors strict, and your feed will look designed within a week." },
+            { p: "If your page currently mixes styles from different apps and designers, the fix is not more posts — it is one consistent system. Start there, and every future post gets faster and better looking at the same time." }
+          ] },
+        { id: "website-before-ads", cat: "Websites", mins: "4 min read",
+          title: "Before you spend on ads, fix these 4 things on your website",
+          excerpt: "Ads send people to a page — if that page is slow, unclear or hard to contact, the budget leaks. Four fixes that pay for themselves.",
+          body: [
+            { p: "Running ads to a weak website is like inviting guests to a shop with the lights off. The click is only the beginning; what the visitor finds in the next ten seconds decides whether your money worked. Before increasing any ad budget, check these four things." },
+            { h: "1. The first screen must say what you do", p: "A visitor should understand your offer, who it is for and what to do next — without scrolling. One clear headline, one short supporting line and one obvious contact or order button. If a stranger cannot explain your business after five seconds, the page is not ready for ads." },
+            { h: "2. It has to load fast on a phone", p: "Most of your ad traffic is mobile, often on slow connections. Heavy images and cluttered pages make people leave before they see anything. Compress images, keep the design clean, and test the page on a real phone — not just your computer." },
+            { h: "3. Contact must be one tap away", p: "A WhatsApp button that is always visible converts better than a contact page nobody visits. Make sure the button works, the number is correct, and the message the visitor sends is pre-written so they do not have to think." },
+            { h: "4. The design must match the ad", p: "If the ad promises a premium product and the website looks dated, trust breaks instantly. Your website, your page and your ads should look like one brand — same colors, same logo, same tone. That consistency is what turns a click into a customer." },
+            { p: "None of these need a big budget. They need a page that is designed as carefully as the ads pointing to it. Fix the destination first, then scale the traffic." }
+          ] }
+      ];
+
+      /* =============== Rendering =============== */
+      function pointsList(points) {
+        return '<ul class="check-list">' + points.map(function (p) { return "<li>" + p + "</li>"; }).join("") + "</ul>";
+      }
+      function serviceCard(s) {
+        return '<div class="card"><div class="icon">' + icon(s.icon) + "</div><h3>" + s.title + "</h3><p>" + s.text + "</p>" +
+          pointsList(s.points) +
+          '<button class="card-link" type="button" data-order-service="' + s.title + '">Order this service ' + icon("arrow", 16) + "</button></div>";
+      }
+      function workCard(w, i) {
+        return '<button class="card work-card" type="button" data-work="' + i + '" data-cat="' + w.cat + '">' +
+          '<span class="work-thumb">' + icon(w.icon, 54) + '<span class="wm">AK</span></span>' +
+          '<span class="work-body" style="display:block"><span class="tag">' + w.cat + '</span><h3>' + w.title + "</h3><p>" + w.text + "</p>" +
+          '<span class="card-link" style="pointer-events:none">View details ' + icon("arrow", 16) + "</span></span></button>";
+      }
+      function postCard(post) {
+        return '<button class="card post-card" type="button" data-article="' + post.id + '">' +
+          '<span class="pc-meta">' + post.cat + " · " + post.mins + "</span><h3>" + post.title + "</h3><p>" + post.excerpt + "</p>" +
+          '<span class="card-link" style="pointer-events:none">Read article ' + icon("arrow", 16) + "</span></button>";
+      }
+      function stepCard(s) {
+        return '<div class="step"><div class="num">' + s.n + "</div><h3>" + s.t + "</h3><p>" + s.p + "</p></div>";
+      }
+
+      document.getElementById("homeServices").innerHTML = [SERVICES[0], SERVICES[2], SERVICES[5]].map(serviceCard).join("");
+      document.getElementById("allServices").innerHTML = SERVICES.map(function (s) {
+        return '<div class="svc-row"><div class="icon">' + icon(s.icon, 26) + '</div><div><h3>' + s.title + "</h3><p>" + s.text + "</p>" +
+          pointsList(s.points) + '</div><div class="svc-actions">' +
+          '<button class="btn btn-gold btn-sm" type="button" data-order-service="' + s.title + '">Order This Service</button>' +
+          '<a class="btn btn-ghost btn-sm" href="#pricing" data-nav="pricing">See Pricing</a></div></div>';
+      }).join("");
+      document.getElementById("workGrid").innerHTML = WORK.map(workCard).join("");
+      document.getElementById("homeWork").innerHTML = [WORK[0], WORK[1], WORK[5]].map(function (w) { return workCard(w, WORK.indexOf(w)); }).join("");
+      document.getElementById("homeSteps").innerHTML = STEPS.map(stepCard).join("");
+      document.getElementById("processSteps").innerHTML = STEPS.map(stepCard).join("");
+      document.getElementById("blogGrid").innerHTML = POSTS.map(postCard).join("");
+      document.getElementById("homePosts").innerHTML = POSTS.map(postCard).join("");
+      document.getElementById("faqList").innerHTML = FAQS.map(function (f) {
+        return "<details><summary>" + f.q + " " + icon("plus") + '</summary><div class="faq-body">' + f.a + "</div></details>";
+      }).join("");
+      document.getElementById("priceTable").innerHTML =
+        '<div class="trow thead"><span>Service</span><span>What it covers</span><span>Price</span><span class="tbtn"></span></div>' +
+        SERVICES.map(function (s) {
+          return '<div class="trow"><span class="tname">' + s.title + '</span><span class="tdesc">' + s.points.join(" · ") +
+            '</span><span class="tprice">Custom quote</span><span class="tbtn"><button class="btn btn-ghost btn-sm" type="button" data-order-service="' + s.title + '">Get Quote</button></span></div>';
+        }).join("");
+
+      var FILTERS = ["All"].concat(WORK.map(function (w) { return w.cat; }));
+      document.getElementById("workFilters").innerHTML = FILTERS.map(function (f, i) {
+        return '<button class="filter-btn' + (i === 0 ? " active" : "") + '" type="button" data-filter="' + f + '">' + f + "</button>";
+      }).join("");
+
+      var serviceOptions = SERVICES.map(function (s) { return '<option value="' + s.title + '">' + s.title + "</option>"; }).join("") +
+        '<option value="Something else">Something else / not sure yet</option>';
+      document.getElementById("cService").innerHTML = serviceOptions;
+      document.getElementById("oService").innerHTML = serviceOptions;
+
+      /* =============== Page routing (delegated, no dependency on hashchange) =============== */
+      var PAGES = ["home", "services", "work", "work-detail", "pricing", "process", "blog", "article", "about", "faq", "contact", "order"];
+      var NAV_OF = { "work-detail": "work", "article": "blog" };
+      var currentPage = "home";
+
+      function closeMenu() {
+        document.getElementById("mobileMenu").classList.remove("open");
+        var btn = document.getElementById("menuBtn");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Open menu");
+      }
+      function showPage(name) {
+        if (PAGES.indexOf(name) === -1) name = "home";
+        currentPage = name;
+        for (var i = 0; i < PAGES.length; i++) {
+          document.getElementById("page-" + PAGES[i]).classList.toggle("active", PAGES[i] === name);
+        }
+        var navName = NAV_OF[name] || name;
+        var links = document.querySelectorAll("[data-nav]");
+        for (var j = 0; j < links.length; j++) {
+          if (links[j].tagName === "A") links[j].classList.toggle("active", links[j].getAttribute("data-nav") === navName);
+        }
+        closeMenu();
+        window.scrollTo(0, 0);
+        var target = "#" + name;
+        if (window.location.hash !== target) {
+          try { window.history.pushState(null, "", target); } catch (e) { window.location.hash = target; }
+        }
+      }
+      function pageFromHash() {
+        var h = (window.location.hash || "#home").slice(1);
+        return PAGES.indexOf(h) !== -1 ? h : "home";
+      }
+      window.addEventListener("hashchange", function () {
+        var p = pageFromHash();
+        if (p !== currentPage) showPage(p);
+      });
+      window.addEventListener("popstate", function () {
+        var p = pageFromHash();
+        if (p !== currentPage) showPage(p);
+      });
+
+      /* =============== Detail views =============== */
+      function openWork(i) {
+        var w = WORK[i];
+        if (!w) return;
+        document.getElementById("workDetail").innerHTML =
+          '<div class="detail-grid"><div class="detail-visual">' + icon(w.icon, 110) + '<span class="wm">AK</span></div>' +
+          '<div><span class="tag">' + w.cat + '</span><h2 style="font-size:clamp(1.6rem,3.6vw,2.2rem);font-weight:800;margin-bottom:14px">' + w.title + "</h2>" +
+          '<p style="color:var(--muted);margin-bottom:20px">' + w.about + "</p><h3 style=\"font-size:1.05rem;margin-bottom:6px\">What a project includes</h3>" +
+          pointsList(w.includes) +
+          '<div class="form-actions" style="margin-top:24px"><button class="btn btn-gold" type="button" data-order-service="' + w.service + '">Start a Project Like This</button>' +
+          '<a class="btn btn-ghost" href="#contact" data-nav="contact">Ask for Samples</a></div></div></div>';
+        showPage("work-detail");
+      }
+      function openArticle(id) {
+        var post = null;
+        for (var i = 0; i < POSTS.length; i++) if (POSTS[i].id === id) post = POSTS[i];
+        if (!post) return;
+        var body = post.body.map(function (b) {
+          var out = "";
+          if (b.h) out += "<h3>" + b.h + "</h3>";
+          if (b.p) out += "<p>" + b.p + "</p>";
+          return out;
+        }).join("");
+        document.getElementById("articleView").innerHTML =
+          '<div class="article-body"><span class="tag">' + post.cat + '</span>' +
+          '<h2 style="font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;margin-bottom:12px">' + post.title + "</h2>" +
+          '<p style="color:var(--muted);margin-bottom:26px">By Md. Abdul Kader · AK Premium IT · ' + post.mins + "</p>" + body + "</div>";
+        showPage("article");
+      }
+      function goOrder(service) {
+        if (service) {
+          var sel = document.getElementById("oService");
+          for (var i = 0; i < sel.options.length; i++) {
+            if (sel.options[i].value === service) { sel.selectedIndex = i; break; }
+          }
+        }
+        showPage("order");
+      }
+      function setFilter(cat) {
+        var btns = document.querySelectorAll("[data-filter]");
+        for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("active", btns[i].getAttribute("data-filter") === cat);
+        var cards = document.querySelectorAll("#workGrid [data-cat]");
+        var visible = 0;
+        for (var j = 0; j < cards.length; j++) {
+          var show = cat === "All" || cards[j].getAttribute("data-cat") === cat;
+          cards[j].style.display = show ? "" : "none";
+          if (show) visible++;
+        }
+        document.getElementById("workEmpty").style.display = visible ? "none" : "block";
+      }
+
+      /* =============== Global click delegation — every control works from one place =============== */
+      document.addEventListener("click", function (e) {
+        var t = e.target;
+        function closest(sel) { return t && t.closest ? t.closest(sel) : null; }
+
+        var orderBtn = closest("[data-order-service]");
+        if (orderBtn) { e.preventDefault(); goOrder(orderBtn.getAttribute("data-order-service")); return; }
+
+        var workBtn = closest("[data-work]");
+        if (workBtn) { e.preventDefault(); openWork(parseInt(workBtn.getAttribute("data-work"), 10)); return; }
+
+        var artBtn = closest("[data-article]");
+        if (artBtn) { e.preventDefault(); openArticle(artBtn.getAttribute("data-article")); return; }
+
+        var filterBtn = closest("[data-filter]");
+        if (filterBtn) { e.preventDefault(); setFilter(filterBtn.getAttribute("data-filter")); return; }
+
+        var navLink = closest("[data-nav]");
+        if (navLink) { e.preventDefault(); showPage(navLink.getAttribute("data-nav")); return; }
+      });
+
+      document.getElementById("menuBtn").addEventListener("click", function () {
+        var m = document.getElementById("mobileMenu");
+        var open = m.classList.toggle("open");
+        this.setAttribute("aria-expanded", open ? "true" : "false");
+        this.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      });
+
+      /* =============== Copy email =============== */
+      document.getElementById("copyEmailBtn").addEventListener("click", function () {
+        var email = "infoarafat87@gmail.com";
+        var note = document.getElementById("copyNote");
+        function done() { note.textContent = "Email address copied: " + email; }
+        function fallback() {
+          var ta = document.createElement("textarea");
+          ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand("copy"); done(); }
+          catch (err) { note.textContent = "Email: " + email; }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done, fallback);
+        } else { fallback(); }
+      });
+
+      /* =============== Forms → WhatsApp / Email handoff =============== */
+      var WA_NUMBER = "8801883078094";
+      var EMAIL = "infoarafat87@gmail.com";
+      function waURL(text) { return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text); }
+      function mailURL(subject, body) { return "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body); }
+      function tryOpen(url) {
+        var a = document.createElement("a");
+        a.href = url; a.target = "_blank"; a.rel = "noopener";
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+      function showHandoff(boxId, waLinkId, mailLinkId, wa, mail) {
+        document.getElementById(waLinkId).href = wa;
+        document.getElementById(mailLinkId).href = mail;
+        document.getElementById(boxId).classList.add("show");
+      }
+      function contactText() {
+        return "Hello AK Premium IT,\n\nName: " + document.getElementById("cName").value +
+          "\nService: " + document.getElementById("cService").value +
+          "\n\n" + document.getElementById("cMsg").value;
+      }
+      document.getElementById("contactForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var form = document.getElementById("contactForm");
+        if (!form.reportValidity()) return;
+        var text = contactText();
+        var wa = waURL(text), mail = mailURL("Enquiry — " + document.getElementById("cService").value, text);
+        showHandoff("contactHandoff", "contactWaLink", "contactMailLink", wa, mail);
+        tryOpen(wa);
+      });
+      document.getElementById("contactEmailBtn").addEventListener("click", function () {
+        var form = document.getElementById("contactForm");
+        if (!form.reportValidity()) return;
+        var text = contactText();
+        var wa = waURL(text), mail = mailURL("Enquiry — " + document.getElementById("cService").value, text);
+        showHandoff("contactHandoff", "contactWaLink", "contactMailLink", wa, mail);
+        tryOpen(mail);
+      });
+      function orderText() {
+        var d = document.getElementById("oDeadline").value;
+        var b = document.getElementById("oBudget").value;
+        return "Hello AK Premium IT, I want to start a project.\n\nName: " + document.getElementById("oName").value +
+          "\nContact: " + (document.getElementById("oContact").value || "—") +
+          "\nService: " + document.getElementById("oService").value +
+          "\nBudget: " + (b || "Not sure yet") +
+          "\nDeadline: " + (d || "Flexible") +
+          "\n\nProject details:\n" + document.getElementById("oDetails").value;
+      }
+      function orderLinks() {
+        var text = orderText();
+        return { wa: waURL(text), mail: mailURL("New project order — " + document.getElementById("oService").value, text) };
+      }
+      document.getElementById("orderForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var form = document.getElementById("orderForm");
+        if (!form.reportValidity()) return;
+        var links = orderLinks();
+        showHandoff("orderHandoff", "orderWaLink", "orderMailLink", links.wa, links.mail);
+        tryOpen(links.wa);
+      });
+      document.getElementById("orderEmailBtn").addEventListener("click", function () {
+        var form = document.getElementById("orderForm");
+        if (!form.reportValidity()) return;
+        var links = orderLinks();
+        showHandoff("orderHandoff", "orderWaLink", "orderMailLink", links.wa, links.mail);
+        tryOpen(links.mail);
+      });
+
+      /* =============== Init =============== */
+      showPage(pageFromHash());
+    </script>
+  </body>
+</html>
