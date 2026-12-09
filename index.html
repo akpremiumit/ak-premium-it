@@ -195,6 +195,8 @@
         font-weight: 700; font-size: 0.92rem; text-decoration: none; min-height: 40px; cursor: pointer; background: none; border: 0; padding: 0; }
       .card-link:hover { text-decoration: underline; }
       .card-link svg { width: 16px; height: 16px; }
+      .svc-price { font-family: "Sora", sans-serif; font-weight: 700; font-size: 0.98rem; color: var(--gold-2); margin-top: 14px; }
+      .svc-price small { display: block; font-family: "Manrope", sans-serif; font-weight: 600; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
 
       .strip { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
       .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 34px 0; text-align: center; }
@@ -251,7 +253,7 @@
         text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
       .svc-table .tname { font-weight: 700; font-family: "Sora", sans-serif; font-size: 0.96rem; }
       .svc-table .tdesc { color: var(--muted); font-size: 0.9rem; }
-      .svc-table .tprice { font-weight: 800; color: var(--gold-2); white-space: nowrap; font-family: "Sora", sans-serif; font-size: 0.92rem; }
+      .svc-table .tprice { font-weight: 800; color: var(--gold-2); font-family: "Sora", sans-serif; font-size: 0.92rem; }
 
       /* ---------- Process ---------- */
       .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
@@ -611,18 +613,19 @@
             <div class="section-head center">
               <div class="rule"></div>
               <h2>Simple ways to work together</h2>
-              <p>Every project is quoted individually — the price depends on scope, quantity and deadline, so you never pay for things you do not need. Pick the package shape that fits, then ask for your exact quote.</p>
+              <p>Clear starting prices for every service — no guessing. The final quote depends on your project's scope, quantity and deadline, and is always confirmed in writing before work starts, so you never pay for things you do not need.</p>
             </div>
             <div class="grid-3">
               <div class="card price-card">
                 <div class="price-name">Essential Design</div>
                 <p>For a single, well-finished design job.</p>
-                <div class="price-amount">Custom quote</div>
-                <p class="price-note">Priced per project after a short brief</p>
+                <div class="price-amount">From ৳300</div>
+                <p class="price-note">Starting price — final quote depends on scope</p>
                 <ul class="check-list">
-                  <li>Logo design or a single brand item</li>
-                  <li>Social media post designs</li>
-                  <li>YouTube thumbnail &amp; banner design</li>
+                  <li>YouTube thumbnail — from ৳300</li>
+                  <li>YouTube channel banner — from ৳1,000</li>
+                  <li>Logo design — from ৳1,500</li>
+                  <li>Social media post design — ৳500 per design</li>
                   <li>Print-ready and web-ready files</li>
                   <li>Revision rounds included in the quote</li>
                 </ul>
@@ -632,13 +635,14 @@
                 <span class="tag">Most complete</span>
                 <div class="price-name">Brand &amp; Growth</div>
                 <p>For businesses building a full online presence.</p>
-                <div class="price-amount">Custom quote</div>
-                <p class="price-note">Bundle pricing for combined services</p>
+                <div class="price-amount">From ৳5,000</div>
+                <p class="price-note">Starting price — bundle pricing for combined services</p>
                 <ul class="check-list">
-                  <li>Full brand identity &amp; logo package</li>
-                  <li>Social media design + marketing plan</li>
-                  <li>Facebook &amp; Instagram ad campaigns</li>
-                  <li>Google Ads &amp; SEO setup</li>
+                  <li>Full brand identity package — from ৳5,000</li>
+                  <li>Monthly social media design — from ৳5,000</li>
+                  <li>Facebook &amp; Instagram ads — from ৳5,000/month</li>
+                  <li>Google Ads &amp; SEO — from ৳8,000/month</li>
+                  <li>Ad spend is separate — paid directly to Meta / Google</li>
                   <li>Priority communication on WhatsApp</li>
                 </ul>
                 <a class="btn btn-gold" href="#order" data-nav="order">Request a Quote</a>
@@ -646,11 +650,11 @@
               <div class="card price-card">
                 <div class="price-name">Website Project</div>
                 <p>For a new website or online store.</p>
-                <div class="price-amount">Custom quote</div>
-                <p class="price-note">Quoted after a free consultation call</p>
+                <div class="price-amount">From ৳15,000</div>
+                <p class="price-note">Starting price — quoted after a free consultation call</p>
                 <ul class="check-list">
-                  <li>WordPress website design</li>
-                  <li>E-commerce website development</li>
+                  <li>WordPress website design — from ৳15,000</li>
+                  <li>E-commerce website — from ৳30,000</li>
                   <li>Mobile-friendly, fast-loading pages</li>
                   <li>Basic SEO setup included</li>
                   <li>Handover with guidance on updates</li>
@@ -662,10 +666,10 @@
             <div class="section-head" style="margin-top:64px">
               <div class="rule"></div>
               <h2 style="font-size:clamp(1.4rem,3vw,1.9rem)">Every service, one table</h2>
-              <p>All nine services are quoted per project. Send a brief and your exact price comes back in writing — before any work starts.</p>
+              <p>Starting prices for all nine services. Send a brief and your exact price comes back in writing — confirmed before any work starts. A digital marketing consultation starts from ৳1,000.</p>
             </div>
             <div class="svc-table" id="priceTable"></div>
-            <p class="form-hint" style="text-align:center;margin-top:26px">Payment terms, delivery time and revision rounds are confirmed in writing before any work starts — no surprises later.</p>
+            <p class="form-hint" style="text-align:center;margin-top:26px">All prices above are starting prices — the final quote depends on your project's scope, quantity and deadline. For ad campaigns, the management fee is listed here; your ad spend (ad budget) is separate and paid directly to Meta or Google. Payment terms, delivery time and revision rounds are confirmed in writing before any work starts — no surprises later.</p>
           </div>
         </section>
       </div>
@@ -1001,31 +1005,40 @@
       var SERVICES = [
         { icon: "palette", title: "Graphic Design & Brand Identity",
           text: "Complete visual identities that make a business instantly recognizable — logo, colors, typography and brand guidelines that stay consistent everywhere.",
-          points: ["Logo & identity system", "Brand color & type palette", "Guidelines for consistent use"] },
+          points: ["Logo & identity system", "Brand color & type palette", "Guidelines for consistent use"],
+          price: "From ৳5,000", priceNote: "Brand identity package · Logo design alone from ৳1,500" },
         { icon: "pen", title: "Logo Design & Business Branding",
           text: "A memorable logo designed around your business story, delivered in every format you need for print, web and social media.",
-          points: ["Multiple initial concepts", "Vector source files", "Business card & stationery options"] },
+          points: ["Multiple initial concepts", "Vector source files", "Business card & stationery options"],
+          price: "From ৳1,500", priceNote: "Logo design · Full brand identity from ৳5,000" },
         { icon: "share", title: "Social Media Design & Marketing",
           text: "Scroll-stopping post designs and a consistent content style that keeps your Facebook and Instagram pages looking professional every day.",
-          points: ["Post & cover designs", "Campaign creatives", "Monthly design support"] },
+          points: ["Post & cover designs", "Campaign creatives", "Monthly design support"],
+          price: "৳500 per design", priceNote: "Single post design · Monthly design packages from ৳5,000" },
         { icon: "mega", title: "Facebook & Instagram Ads",
           text: "Targeted ad campaigns with creatives designed to convert — set up, launched and refined for your audience and budget.",
-          points: ["Ad creative design", "Audience targeting setup", "Campaign management"] },
+          points: ["Ad creative design", "Audience targeting setup", "Campaign management"],
+          price: "From ৳5,000 / month", priceNote: "Management fee · Ad spend is paid separately to Meta" },
         { icon: "trend", title: "Google Ads & SEO",
           text: "Get found when customers search. Search ads and on-page SEO that bring the right visitors to your website.",
-          points: ["Google Search ads", "Keyword research", "On-page SEO basics"] },
+          points: ["Google Search ads", "Keyword research", "On-page SEO basics"],
+          price: "From ৳8,000 / month", priceNote: "Management & setup · Ad spend is paid separately to Google" },
         { icon: "layout", title: "WordPress Website Design",
           text: "Fast, mobile-friendly WordPress websites that present your business professionally and are easy for you to update.",
-          points: ["Custom page design", "Mobile-friendly build", "Contact & order forms"] },
+          points: ["Custom page design", "Mobile-friendly build", "Contact & order forms"],
+          price: "From ৳15,000", priceNote: "Business website · Final quote depends on pages & features" },
         { icon: "bag", title: "E-Commerce Website Development",
           text: "Online stores with product pages, cart and checkout — everything needed to start selling online with confidence.",
-          points: ["Product catalog setup", "Cart & checkout", "Payment-ready structure"] },
+          points: ["Product catalog setup", "Cart & checkout", "Payment-ready structure"],
+          price: "From ৳30,000", priceNote: "Online store · Final quote depends on products & features" },
         { icon: "yt", title: "YouTube Thumbnail & Banner Design",
           text: "Thumbnails that earn the click and channel art that makes your YouTube presence look established from day one.",
-          points: ["High-CTR thumbnails", "Channel banner & branding", "Series design templates"] },
+          points: ["High-CTR thumbnails", "Channel banner & branding", "Series design templates"],
+          price: "From ৳300", priceNote: "Per thumbnail · Channel banner from ৳1,000" },
         { icon: "msgs", title: "Digital Marketing Consultation",
           text: "Not sure where to start? A one-to-one consultation to review your current presence and plan the right design and marketing steps.",
-          points: ["Presence review", "Action plan", "Honest, practical advice"] }
+          points: ["Presence review", "Action plan", "Honest, practical advice"],
+          price: "From ৳1,000", priceNote: "Per consultation session" }
       ];
 
       var WORK = [
@@ -1071,7 +1084,7 @@
 
       var FAQS = [
         { q: "How do I start a project?", a: "Fill in the order form on this site or message me on WhatsApp. Tell me what you need, and you will get a written quote with price and delivery time before any work begins." },
-        { q: "How much does a logo or website cost?", a: "Prices depend on the scope of the project — a single logo, a full brand identity and a complete e-commerce website are very different jobs. Every quote is custom and free, with no obligation to proceed." },
+        { q: "How much does a logo or website cost?", a: "Starting prices are listed on the Pricing page: logo design from ৳1,500, brand identity from ৳5,000, WordPress websites from ৳15,000 and e-commerce websites from ৳30,000. The final price depends on the scope of your project, and every quote is free, confirmed in writing, with no obligation to proceed." },
         { q: "Can I ask for changes after seeing a design?", a: "Yes. Revision rounds are agreed in the quote before work starts, and designs are refined based on your feedback until they fit your brand." },
         { q: "What file formats will I receive?", a: "You receive the formats your project needs — for example print-ready files for branding and print work, and web-ready files (PNG, JPG and source formats where agreed) for digital use." },
         { q: "Do you work with clients outside Jhenaidah?", a: "Yes — everything is handled online through WhatsApp and email, so you can order from anywhere in Bangladesh or abroad." },
@@ -1120,6 +1133,7 @@
       function serviceCard(s) {
         return '<div class="card"><div class="icon">' + icon(s.icon) + "</div><h3>" + s.title + "</h3><p>" + s.text + "</p>" +
           pointsList(s.points) +
+          '<div class="svc-price">' + s.price + "<small>" + s.priceNote + "</small></div>" +
           '<button class="card-link" type="button" data-order-service="' + s.title + '">Order this service ' + icon("arrow", 16) + "</button></div>";
       }
       function workCard(w, i) {
@@ -1140,7 +1154,8 @@
       document.getElementById("homeServices").innerHTML = [SERVICES[0], SERVICES[2], SERVICES[5]].map(serviceCard).join("");
       document.getElementById("allServices").innerHTML = SERVICES.map(function (s) {
         return '<div class="svc-row"><div class="icon">' + icon(s.icon, 26) + '</div><div><h3>' + s.title + "</h3><p>" + s.text + "</p>" +
-          pointsList(s.points) + '</div><div class="svc-actions">' +
+          pointsList(s.points) +
+          '<div class="svc-price">' + s.price + "<small>" + s.priceNote + "</small></div>" + '</div><div class="svc-actions">' +
           '<button class="btn btn-gold btn-sm" type="button" data-order-service="' + s.title + '">Order This Service</button>' +
           '<a class="btn btn-ghost btn-sm" href="#pricing" data-nav="pricing">See Pricing</a></div></div>';
       }).join("");
@@ -1157,7 +1172,7 @@
         '<div class="trow thead"><span>Service</span><span>What it covers</span><span>Price</span><span class="tbtn"></span></div>' +
         SERVICES.map(function (s) {
           return '<div class="trow"><span class="tname">' + s.title + '</span><span class="tdesc">' + s.points.join(" · ") +
-            '</span><span class="tprice">Custom quote</span><span class="tbtn"><button class="btn btn-ghost btn-sm" type="button" data-order-service="' + s.title + '">Get Quote</button></span></div>';
+            '</span><span class="tprice">' + s.price + '</span><span class="tbtn"><button class="btn btn-ghost btn-sm" type="button" data-order-service="' + s.title + '">Get Quote</button></span></div>';
         }).join("");
 
       var FILTERS = ["All"].concat(WORK.map(function (w) { return w.cat; }));
