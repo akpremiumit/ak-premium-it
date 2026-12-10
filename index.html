@@ -9,7 +9,7 @@
     <title>AK Premium IT — Graphic Design &amp; Digital Marketing | Jhenaidah, Bangladesh</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       :root {
         --bg: #0a0a0c;
@@ -45,6 +45,20 @@
       img { max-width: 100%; display: block; }
       svg.ic { width: 20px; height: 20px; flex-shrink: 0; }
       .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+      /* Bangla typography */
+      html[lang="bn"] body,
+      html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3, html[lang="bn"] h4,
+      html[lang="bn"] .brand-name, html[lang="bn"] .btn, html[lang="bn"] .price-name,
+      html[lang="bn"] .price-amount, html[lang="bn"] .svc-price, html[lang="bn"] .fact b,
+      html[lang="bn"] .faq summary, html[lang="bn"] .pc-name b, html[lang="bn"] .strip-grid b,
+      html[lang="bn"] .step .num, html[lang="bn"] .svc-table .tname, html[lang="bn"] .svc-table .tprice,
+      html[lang="bn"] .svc-table .thead, html[lang="bn"] .handoff b, html[lang="bn"] .tool-chip .app,
+      html[lang="bn"] .work-thumb .wm, html[lang="bn"] .detail-visual .wm {
+        font-family: "Hind Siliguri", "Manrope", system-ui, sans-serif;
+      }
+      html[lang="bn"] body { line-height: 1.7; }
+      html[lang="bn"] .brand-tag, html[lang="bn"] .tag, html[lang="bn"] .pc-name small { letter-spacing: 0.02em; }
 
       /* ---------- Buttons ---------- */
       .btn {
@@ -83,6 +97,18 @@
       nav.main-nav a:hover { color: var(--ink); background: var(--bg-3); }
       nav.main-nav a.active { color: var(--gold-2); }
       .header-cta { margin-left: 10px; padding: 10px 18px; min-height: 44px; }
+      .lang-switch {
+        display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px;
+        overflow: hidden; margin-left: 12px; flex-shrink: 0; background: var(--bg-3);
+      }
+      .lang-switch button {
+        background: transparent; border: 0; color: var(--muted); font-weight: 700; font-size: 0.82rem;
+        padding: 8px 13px; min-height: 38px; cursor: pointer; line-height: 1.2;
+      }
+      .lang-switch button.active {
+        background: linear-gradient(135deg, var(--gold-2), var(--gold) 60%, var(--gold-deep)); color: #171204;
+      }
+      .lang-switch button:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
       .menu-btn {
         margin-left: auto; display: none; background: var(--bg-3); border: 1px solid var(--line);
         color: var(--ink); border-radius: 10px; width: 46px; height: 46px; cursor: pointer;
@@ -98,6 +124,7 @@
       .mobile-menu a.active { color: var(--gold-2); }
       .mobile-menu a:last-child { border-bottom: 0; }
       .mobile-menu a.mm-cta { color: var(--gold-2); font-weight: 700; }
+      .mobile-menu .lang-switch { margin: 12px 0 4px; }
 
       /* ---------- Pages & sections ---------- */
       .page { display: none; }
@@ -197,6 +224,7 @@
       .card-link svg { width: 16px; height: 16px; }
       .svc-price { font-family: "Sora", sans-serif; font-weight: 700; font-size: 0.98rem; color: var(--gold-2); margin-top: 14px; }
       .svc-price small { display: block; font-family: "Manrope", sans-serif; font-weight: 600; font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+      html[lang="bn"] .svc-price small { font-family: "Hind Siliguri", "Manrope", sans-serif; }
 
       .strip { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
       .strip-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 34px 0; text-align: center; }
@@ -221,21 +249,21 @@
       .filter-btn.active { background: linear-gradient(135deg, var(--gold-2), var(--gold) 60%, var(--gold-deep)); color: #171204; border-color: transparent; }
       .work-card { overflow: hidden; padding: 0; text-align: left; width: 100%; cursor: pointer; color: var(--ink); font: inherit; }
       .work-card:hover { border-color: var(--gold); }
-      .work-thumb { height: 168px; display: flex; align-items: center; justify-content: center; position: relative;
+      .work-thumb { height: 190px; position: relative; overflow: hidden;
         background: linear-gradient(140deg, #1d1a10, #101014); border-bottom: 1px solid var(--line); }
-      .work-thumb svg { width: 54px; height: 54px; color: var(--gold); opacity: 0.92; }
-      .work-thumb .wm { position: absolute; right: 14px; bottom: 8px; font-family: "Sora", sans-serif;
-        font-weight: 800; font-size: 2rem; color: rgba(255,255,255,0.06); }
+      .work-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+      .work-thumb .wm { position: absolute; right: 14px; bottom: 8px; z-index: 2; font-family: "Sora", sans-serif;
+        font-weight: 800; font-size: 2rem; color: rgba(255,255,255,0.16); text-shadow: 0 1px 8px rgba(0,0,0,0.6); }
       .work-body { padding: 22px 24px 26px; }
       .work-body h3 { font-size: 1.05rem; }
       .work-body p { color: var(--muted); font-size: 0.93rem; }
       .tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase;
         color: var(--gold-2); background: var(--gold-soft); border-radius: 999px; padding: 4px 11px; margin-bottom: 10px; }
       .detail-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; align-items: start; }
-      .detail-visual { border-radius: 20px; border: 1px solid var(--line); min-height: 300px;
-        background: linear-gradient(140deg, #1d1a10, #101014); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
-      .detail-visual svg { width: 110px; height: 110px; color: var(--gold); opacity: 0.9; }
-      .detail-visual .wm { position: absolute; right: 18px; bottom: 6px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 4rem; color: rgba(255,255,255,0.05); }
+      .detail-visual { border-radius: 20px; border: 1px solid var(--line); min-height: 340px;
+        background: linear-gradient(140deg, #1d1a10, #101014); position: relative; overflow: hidden; }
+      .detail-visual img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+      .detail-visual .wm { position: absolute; right: 18px; bottom: 6px; z-index: 2; font-family: "Sora", sans-serif; font-weight: 800; font-size: 4rem; color: rgba(255,255,255,0.14); text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
 
       /* ---------- Pricing ---------- */
       .price-card { display: flex; flex-direction: column; }
@@ -253,7 +281,7 @@
         text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
       .svc-table .tname { font-weight: 700; font-family: "Sora", sans-serif; font-size: 0.96rem; }
       .svc-table .tdesc { color: var(--muted); font-size: 0.9rem; }
-      .svc-table .tprice { font-weight: 800; color: var(--gold-2); font-family: "Sora", sans-serif; font-size: 0.92rem; }
+      .svc-table .tprice { font-weight: 800; color: var(--gold-2); font-family: "Sora", sans-serif; font-size: 0.92rem; white-space: nowrap; }
 
       /* ---------- Process ---------- */
       .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
@@ -294,7 +322,7 @@
       .faq summary { cursor: pointer; padding: 18px 20px; font-family: "Sora", sans-serif; font-weight: 600;
         font-size: 1rem; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 52px; }
       .faq summary::-webkit-details-marker { display: none; }
-      .faq summary svg { color: var(--gold); width: 20px; height: 20px; transition: transform 0.2s ease; }
+      .faq summary svg { color: var(--gold); width: 20px; height: 20px; transition: transform 0.2s ease; flex-shrink: 0; }
       .faq details[open ] summary svg { transform: rotate(45deg); }
       .faq .faq-body { padding: 0 20px 18px; color: var(--muted); font-size: 0.96rem; }
 
@@ -362,11 +390,21 @@
         .svc-table .trow { grid-template-columns: 1.1fr 1.4fr auto; }
         .svc-table .tbtn { grid-column: 1 / -1; }
         .svc-table .thead .tbtn { display: none; }
+        .header-cta { display: none; }
       }
       @media (max-width: 920px) {
         nav.main-nav, .header-cta { display: none; }
-        .menu-btn { display: inline-flex; }
+        .menu-btn { display: inline-flex; margin-left: 8px; width: 44px; height: 44px; }
+        .header-in { gap: 8px; }
+        .brand { gap: 9px; min-width: 0; }
+        .brand img { width: 40px; height: 40px; }
+        .brand-name { font-size: 0.92rem; white-space: nowrap; }
+        .brand-tag { display: none; }
+        .lang-switch { margin-left: auto; }
+        .lang-switch button { padding: 7px 10px; min-height: 36px; font-size: 0.78rem; }
+        .mobile-menu .lang-switch { margin-left: 0; }
         .hero-grid, .about-grid, .contact-grid, .detail-grid { grid-template-columns: 1fr; }
+        .detail-visual { min-height: 260px; }
         .hero { padding-top: 44px; }
         .hero-photo { order: -1; padding: 26px 8px 8px 22px; }
         .grid-3, .grid-2 { grid-template-columns: 1fr; }
@@ -409,36 +447,44 @@
           <img src="assets/ak-premium-it-logo.webp" alt="AK Premium IT logo" />
           <span>
             <span class="brand-name">AK <em>Premium</em> IT</span>
-            <span class="brand-tag">Premium Technology · Trusted Solutions</span>
+            <span class="brand-tag" data-i18n="brand.tag">Premium Technology · Trusted Solutions</span>
           </span>
         </a>
         <nav class="main-nav" aria-label="Main">
-          <a href="#home" data-nav="home">Home</a>
-          <a href="#services" data-nav="services">Services</a>
-          <a href="#work" data-nav="work">Work</a>
-          <a href="#pricing" data-nav="pricing">Pricing</a>
-          <a href="#process" data-nav="process">Process</a>
-          <a href="#blog" data-nav="blog">Blog</a>
-          <a href="#about" data-nav="about">About</a>
-          <a href="#faq" data-nav="faq">FAQ</a>
-          <a href="#contact" data-nav="contact">Contact</a>
+          <a href="#home" data-nav="home" data-i18n="nav.home">Home</a>
+          <a href="#services" data-nav="services" data-i18n="nav.services">Services</a>
+          <a href="#work" data-nav="work" data-i18n="nav.work">Work</a>
+          <a href="#pricing" data-nav="pricing" data-i18n="nav.pricing">Pricing</a>
+          <a href="#process" data-nav="process" data-i18n="nav.process">Process</a>
+          <a href="#blog" data-nav="blog" data-i18n="nav.blog">Blog</a>
+          <a href="#about" data-nav="about" data-i18n="nav.about">About</a>
+          <a href="#faq" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+          <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
         </nav>
-        <a class="btn btn-gold header-cta" href="#order" data-nav="order">Start a Project</a>
+        <div class="lang-switch" role="group" aria-label="Language / ভাষা">
+          <button type="button" data-lang-btn="en" class="active">EN</button>
+          <button type="button" data-lang-btn="bn">বাংলা</button>
+        </div>
+        <a class="btn btn-gold header-cta" href="#order" data-nav="order" data-i18n="nav.start">Start a Project</a>
         <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
         </button>
       </div>
       <div class="mobile-menu" id="mobileMenu">
-        <a href="#home" data-nav="home">Home</a>
-        <a href="#services" data-nav="services">Services</a>
-        <a href="#work" data-nav="work">Work</a>
-        <a href="#pricing" data-nav="pricing">Pricing</a>
-        <a href="#process" data-nav="process">Process</a>
-        <a href="#blog" data-nav="blog">Blog</a>
-        <a href="#about" data-nav="about">About</a>
-        <a href="#faq" data-nav="faq">FAQ</a>
-        <a href="#contact" data-nav="contact">Contact</a>
-        <a href="#order" data-nav="order" class="mm-cta">Start a Project</a>
+        <a href="#home" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="#services" data-nav="services" data-i18n="nav.services">Services</a>
+        <a href="#work" data-nav="work" data-i18n="nav.work">Work</a>
+        <a href="#pricing" data-nav="pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#process" data-nav="process" data-i18n="nav.process">Process</a>
+        <a href="#blog" data-nav="blog" data-i18n="nav.blog">Blog</a>
+        <a href="#about" data-nav="about" data-i18n="nav.about">About</a>
+        <a href="#faq" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        <a href="#order" data-nav="order" class="mm-cta" data-i18n="nav.start">Start a Project</a>
+        <div class="lang-switch" role="group" aria-label="Language / ভাষা">
+          <button type="button" data-lang-btn="en" class="active">EN</button>
+          <button type="button" data-lang-btn="bn">বাংলা</button>
+        </div>
       </div>
     </header>
 
@@ -448,18 +494,18 @@
         <div class="hero">
           <div class="wrap hero-grid">
             <div>
-              <span class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Jhenaidah, Bangladesh · Working with clients online</span>
-              <h1>Design &amp; marketing that make your brand look <span class="gold-text">premium</span>.</h1>
-              <p class="hero-sub">AK Premium IT is the creative studio of Md. Abdul Kader — graphic design, brand identity, social media marketing and WordPress websites, built to help your business grow online.</p>
+              <span class="hero-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> <span data-i18n="hero.badge">Jhenaidah, Bangladesh · Working with clients online</span></span>
+              <h1 data-i18n-html="hero.title">Design &amp; marketing that make your brand look <span class="gold-text">premium</span>.</h1>
+              <p class="hero-sub" data-i18n="hero.sub">AK Premium IT is the creative studio of Md. Abdul Kader — graphic design, brand identity, social media marketing and WordPress websites, built to help your business grow online.</p>
               <div class="hero-actions">
-                <a class="btn btn-gold" href="#order" data-nav="order">Start a Project <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-                <a class="btn btn-ghost" href="#services" data-nav="services">View Services</a>
-                <a class="btn btn-ghost" href="#work" data-nav="work">See the Work</a>
+                <a class="btn btn-gold" href="#order" data-nav="order"><span data-i18n="hero.cta1">Start a Project</span> <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                <a class="btn btn-ghost" href="#services" data-nav="services" data-i18n="hero.cta2">View Services</a>
+                <a class="btn btn-ghost" href="#work" data-nav="work" data-i18n="hero.cta3">See the Work</a>
               </div>
               <div class="hero-points">
-                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> Brand identity &amp; logo design</span>
-                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> Ads, SEO &amp; social media</span>
-                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> WordPress &amp; e-commerce sites</span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> <span data-i18n="hero.p1">Brand identity &amp; logo design</span></span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> <span data-i18n="hero.p2">Ads, SEO &amp; social media</span></span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg> <span data-i18n="hero.p3">WordPress &amp; e-commerce sites</span></span>
               </div>
             </div>
             <div class="hero-photo">
@@ -469,7 +515,7 @@
                   <div class="pc-shade"></div>
                   <div class="pc-name">
                     <b>MD. ABDUL KADER</b>
-                    <small>Graphic Designer &amp; Digital Marketing Specialist</small>
+                    <small data-i18n="pc.role">Graphic Designer &amp; Digital Marketing Specialist</small>
                   </div>
                 </div>
                 <div class="pc-badge" aria-hidden="true">
@@ -479,8 +525,8 @@
                   </svg>
                   <span class="core"><img src="assets/ak-premium-it-logo.webp" alt="" /></span>
                 </div>
-                <div class="tool-chip chip-ps"><span class="app app-ps">Ps</span><b>Photoshop <span>— daily driver</span></b></div>
-                <div class="tool-chip chip-ai"><span class="app app-ai">Ai</span><b>Illustrator <span>— logos &amp; vectors</span></b></div>
+                <div class="tool-chip chip-ps"><span class="app app-ps">Ps</span><b data-i18n-html="chip.ps">Photoshop <span>— daily driver</span></b></div>
+                <div class="tool-chip chip-ai"><span class="app app-ai">Ai</span><b data-i18n-html="chip.ai">Illustrator <span>— logos &amp; vectors</span></b></div>
               </div>
             </div>
           </div>
@@ -488,10 +534,10 @@
 
         <div class="strip">
           <div class="wrap strip-grid">
-            <div><b>9</b><span>Services under one roof</span></div>
-            <div><b>6</b><span>Portfolio categories</span></div>
-            <div><b>5-Step</b><span>Clear work process</span></div>
-            <div><b>1</b><span>Point of contact — the owner</span></div>
+            <div><b data-i18n="strip.n1">9</b><span data-i18n="strip.1">Services under one roof</span></div>
+            <div><b data-i18n="strip.n2">6</b><span data-i18n="strip.2">Portfolio categories</span></div>
+            <div><b data-i18n="strip.b3">5-Step</b><span data-i18n="strip.3">Clear work process</span></div>
+            <div><b data-i18n="strip.n4">1</b><span data-i18n="strip.4">Point of contact — the owner</span></div>
           </div>
         </div>
 
@@ -499,11 +545,11 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Everything your brand needs to grow online</h2>
-              <p>From a first logo to a full online store — design, marketing and web, handled by one specialist instead of three different freelancers.</p>
+              <h2 data-i18n="home.svcT">Everything your brand needs to grow online</h2>
+              <p data-i18n="home.svcS">From a first logo to a full online store — design, marketing and web, handled by one specialist instead of three different freelancers.</p>
             </div>
             <div class="grid-3" id="homeServices"></div>
-            <p style="margin-top:26px"><a class="card-link" href="#services" data-nav="services" style="margin-top:0">See all 9 services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+            <p style="margin-top:26px"><a class="card-link" href="#services" data-nav="services" style="margin-top:0"><span data-i18n="home.svcLink">See all 9 services</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
           </div>
         </section>
 
@@ -511,11 +557,12 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Featured work</h2>
-              <p>The kinds of projects AK Premium IT delivers — open any category to see what a project includes.</p>
+              <h2 data-i18n="home.workT">Featured work</h2>
+              <p data-i18n="home.workS">The kinds of projects AK Premium IT delivers — open any category to see what a project includes.</p>
             </div>
             <div class="grid-3" id="homeWork"></div>
-            <p style="margin-top:26px"><a class="card-link" href="#work" data-nav="work" style="margin-top:0">Browse all work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+            <p class="form-hint" data-i18n="work.note">Project images are sample design concepts in the studio's black-and-gold style, showing the kind of work delivered.</p>
+            <p style="margin-top:14px"><a class="card-link" href="#work" data-nav="work" style="margin-top:0"><span data-i18n="home.workLink">Browse all work</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
           </div>
         </section>
 
@@ -523,11 +570,11 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>How a project runs</h2>
-              <p>Five clear steps — you always know what happens next and when you will see your design.</p>
+              <h2 data-i18n="home.procT">How a project runs</h2>
+              <p data-i18n="home.procS">Five clear steps — you always know what happens next and when you will see your design.</p>
             </div>
             <div class="steps" id="homeSteps"></div>
-            <p style="margin-top:26px"><a class="card-link" href="#process" data-nav="process" style="margin-top:0">See the full process <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+            <p style="margin-top:26px"><a class="card-link" href="#process" data-nav="process" style="margin-top:0"><span data-i18n="home.procLink">See the full process</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
           </div>
         </section>
 
@@ -535,8 +582,8 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Latest from the blog</h2>
-              <p>Practical notes on branding, social media and websites — written to help you brief better and spend smarter.</p>
+              <h2 data-i18n="home.blogT">Latest from the blog</h2>
+              <p data-i18n="home.blogS">Practical notes on branding, social media and websites — written to help you brief better and spend smarter.</p>
             </div>
             <div class="grid-3" id="homePosts"></div>
           </div>
@@ -546,10 +593,10 @@
           <div class="wrap">
             <div class="cta-band">
               <div>
-                <h2>Have a project in mind?</h2>
-                <p>Tell me what you need — a logo, a month of social media designs, ads, or a complete website. I will reply with a plan and a clear quote.</p>
+                <h2 data-i18n="cta.homeT">Have a project in mind?</h2>
+                <p data-i18n="cta.homeS">Tell me what you need — a logo, a month of social media designs, ads, or a complete website. I will reply with a plan and a clear quote.</p>
               </div>
-              <a class="btn btn-gold" href="#order" data-nav="order">Get a Free Quote</a>
+              <a class="btn btn-gold" href="#order" data-nav="order" data-i18n="cta.homeB">Get a Free Quote</a>
             </div>
           </div>
         </section>
@@ -561,8 +608,8 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Services</h2>
-              <p>Nine services covering the full journey of a brand online — identity, content, advertising and the website it all points to. Tap “Order this service” and the order form opens with that service already selected.</p>
+              <h2 data-i18n="svc.pageT">Services</h2>
+              <p data-i18n="svc.pageS">Nine services covering the full journey of a brand online — identity, content, advertising and the website it all points to. Tap “Order this service” and the order form opens with that service already selected.</p>
             </div>
             <div id="allServices"></div>
           </div>
@@ -571,10 +618,10 @@
           <div class="wrap">
             <div class="cta-band">
               <div>
-                <h2>Not sure which service you need?</h2>
-                <p>Book a digital marketing consultation — we will look at your current presence and decide the right next step together.</p>
+                <h2 data-i18n="cta.svcT">Not sure which service you need?</h2>
+                <p data-i18n="cta.svcS">Book a digital marketing consultation — we will look at your current presence and decide the right next step together.</p>
               </div>
-              <button class="btn btn-gold" type="button" data-order-service="Digital Marketing Consultation">Ask for Advice</button>
+              <button class="btn btn-gold" type="button" data-order-service="Digital Marketing Consultation" data-i18n="cta.svcB">Ask for Advice</button>
             </div>
           </div>
         </section>
@@ -586,12 +633,13 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Work &amp; Portfolio</h2>
-              <p>Filter by category, then open any project type to see exactly what the work involves and what you receive. Want samples for your business? Ask on the contact page.</p>
+              <h2 data-i18n="work.pageT">Work &amp; Portfolio</h2>
+              <p data-i18n="work.pageS">Filter by category, then open any project type to see exactly what the work involves and what you receive. Want samples for your business? Ask on the contact page.</p>
             </div>
             <div class="filters" id="workFilters" role="group" aria-label="Filter work by category"></div>
             <div class="grid-3" id="workGrid"></div>
-            <p class="form-hint" id="workEmpty" style="display:none">No projects in this category yet.</p>
+            <p class="form-hint" id="workEmpty" style="display:none" data-i18n="work.empty">No projects in this category yet.</p>
+            <p class="form-hint" data-i18n="work.note">Project images are sample design concepts in the studio's black-and-gold style, showing the kind of work delivered.</p>
           </div>
         </section>
       </div>
@@ -600,7 +648,7 @@
       <div class="page" id="page-work-detail">
         <section>
           <div class="wrap">
-            <button class="back-link" type="button" data-nav="work"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to all work</button>
+            <button class="back-link" type="button" data-nav="work"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> <span data-i18n="common.backWork">Back to all work</span></button>
             <div id="workDetail"></div>
           </div>
         </section>
@@ -612,64 +660,64 @@
           <div class="wrap">
             <div class="section-head center">
               <div class="rule"></div>
-              <h2>Simple ways to work together</h2>
-              <p>Clear starting prices for every service — no guessing. The final quote depends on your project's scope, quantity and deadline, and is always confirmed in writing before work starts, so you never pay for things you do not need.</p>
+              <h2 data-i18n="price.pageT">Simple ways to work together</h2>
+              <p data-i18n="price.pageS">Clear starting prices for every service — no guessing. The final quote depends on your project's scope, quantity and deadline, and is always confirmed in writing before work starts, so you never pay for things you do not need.</p>
             </div>
             <div class="grid-3">
               <div class="card price-card">
-                <div class="price-name">Essential Design</div>
-                <p>For a single, well-finished design job.</p>
-                <div class="price-amount">From ৳300</div>
-                <p class="price-note">Starting price — final quote depends on scope</p>
+                <div class="price-name" data-i18n="p1.name">Essential Design</div>
+                <p data-i18n="p1.desc">For a single, well-finished design job.</p>
+                <div class="price-amount" data-i18n="p1.amount">From ৳300 / $3</div>
+                <p class="price-note" data-i18n="p1.note">Starting price — final quote depends on scope</p>
                 <ul class="check-list">
-                  <li>YouTube thumbnail — from ৳300</li>
-                  <li>YouTube channel banner — from ৳1,000</li>
-                  <li>Logo design — from ৳1,500</li>
-                  <li>Social media post design — ৳500 per design</li>
-                  <li>Print-ready and web-ready files</li>
-                  <li>Revision rounds included in the quote</li>
+                  <li data-i18n="p1.i1">YouTube thumbnail — from ৳300 / $3</li>
+                  <li data-i18n="p1.i2">YouTube channel banner — from ৳1,000 / $10</li>
+                  <li data-i18n="p1.i3">Logo design — from ৳1,500 / $15</li>
+                  <li data-i18n="p1.i4">Social media post design — ৳500 / $5 per design</li>
+                  <li data-i18n="p1.i5">Print-ready and web-ready files</li>
+                  <li data-i18n="p1.i6">Revision rounds included in the quote</li>
                 </ul>
-                <a class="btn btn-ghost" href="#order" data-nav="order">Request a Quote</a>
+                <a class="btn btn-ghost" href="#order" data-nav="order" data-i18n="btn.quote">Request a Quote</a>
               </div>
               <div class="card price-card featured">
-                <span class="tag">Most complete</span>
-                <div class="price-name">Brand &amp; Growth</div>
-                <p>For businesses building a full online presence.</p>
-                <div class="price-amount">From ৳5,000</div>
-                <p class="price-note">Starting price — bundle pricing for combined services</p>
+                <span class="tag" data-i18n="p2.tag">Most complete</span>
+                <div class="price-name" data-i18n="p2.name">Brand &amp; Growth</div>
+                <p data-i18n="p2.desc">For businesses building a full online presence.</p>
+                <div class="price-amount" data-i18n="p2.amount">From ৳5,000 / $50</div>
+                <p class="price-note" data-i18n="p2.note">Starting price — bundle pricing for combined services</p>
                 <ul class="check-list">
-                  <li>Full brand identity package — from ৳5,000</li>
-                  <li>Monthly social media design — from ৳5,000</li>
-                  <li>Facebook &amp; Instagram ads — from ৳5,000/month</li>
-                  <li>Google Ads &amp; SEO — from ৳8,000/month</li>
-                  <li>Ad spend is separate — paid directly to Meta / Google</li>
-                  <li>Priority communication on WhatsApp</li>
+                  <li data-i18n="p2.i1">Full brand identity package — from ৳5,000 / $50</li>
+                  <li data-i18n="p2.i2">Monthly social media design — from ৳5,000 / $50</li>
+                  <li data-i18n="p2.i3">Facebook &amp; Instagram ads — from ৳5,000 / $50 per month</li>
+                  <li data-i18n="p2.i4">Google Ads &amp; SEO — from ৳8,000 / $80 per month</li>
+                  <li data-i18n="p2.i5">Ad spend is separate — paid directly to Meta / Google</li>
+                  <li data-i18n="p2.i6">Priority communication on WhatsApp</li>
                 </ul>
-                <a class="btn btn-gold" href="#order" data-nav="order">Request a Quote</a>
+                <a class="btn btn-gold" href="#order" data-nav="order" data-i18n="btn.quote">Request a Quote</a>
               </div>
               <div class="card price-card">
-                <div class="price-name">Website Project</div>
-                <p>For a new website or online store.</p>
-                <div class="price-amount">From ৳15,000</div>
-                <p class="price-note">Starting price — quoted after a free consultation call</p>
+                <div class="price-name" data-i18n="p3.name">Website Project</div>
+                <p data-i18n="p3.desc">For a new website or online store.</p>
+                <div class="price-amount" data-i18n="p3.amount">From ৳15,000 / $150</div>
+                <p class="price-note" data-i18n="p3.note">Starting price — quoted after a free consultation call</p>
                 <ul class="check-list">
-                  <li>WordPress website design — from ৳15,000</li>
-                  <li>E-commerce website — from ৳30,000</li>
-                  <li>Mobile-friendly, fast-loading pages</li>
-                  <li>Basic SEO setup included</li>
-                  <li>Handover with guidance on updates</li>
+                  <li data-i18n="p3.i1">WordPress website design — from ৳15,000 / $150</li>
+                  <li data-i18n="p3.i2">E-commerce website — from ৳30,000 / $300</li>
+                  <li data-i18n="p3.i3">Mobile-friendly, fast-loading pages</li>
+                  <li data-i18n="p3.i4">Basic SEO setup included</li>
+                  <li data-i18n="p3.i5">Handover with guidance on updates</li>
                 </ul>
-                <a class="btn btn-ghost" href="#order" data-nav="order">Request a Quote</a>
+                <a class="btn btn-ghost" href="#order" data-nav="order" data-i18n="btn.quote">Request a Quote</a>
               </div>
             </div>
 
             <div class="section-head" style="margin-top:64px">
               <div class="rule"></div>
-              <h2 style="font-size:clamp(1.4rem,3vw,1.9rem)">Every service, one table</h2>
-              <p>Starting prices for all nine services. Send a brief and your exact price comes back in writing — confirmed before any work starts. A digital marketing consultation starts from ৳1,000.</p>
+              <h2 style="font-size:clamp(1.4rem,3vw,1.9rem)" data-i18n="price.tableT">Every service, one table</h2>
+              <p data-i18n="price.tableS">Starting prices for all nine services. Send a brief and your exact price comes back in writing — confirmed before any work starts. A digital marketing consultation starts from ৳1,000 / $10.</p>
             </div>
             <div class="svc-table" id="priceTable"></div>
-            <p class="form-hint" style="text-align:center;margin-top:26px">All prices above are starting prices — the final quote depends on your project's scope, quantity and deadline. For ad campaigns, the management fee is listed here; your ad spend (ad budget) is separate and paid directly to Meta or Google. Payment terms, delivery time and revision rounds are confirmed in writing before any work starts — no surprises later.</p>
+            <p class="form-hint" style="text-align:center;margin-top:26px" data-i18n="price.footnote">All prices above are starting prices — the final quote depends on your project's scope, quantity and deadline. For ad campaigns, the management fee is listed here; your ad spend (ad budget) is separate and paid directly to Meta or Google. Payment terms, delivery time and revision rounds are confirmed in writing before any work starts — no surprises later.</p>
           </div>
         </section>
       </div>
@@ -680,8 +728,8 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>How a project runs</h2>
-              <p>A clear five-step process, so you always know what happens next and when you will see your design.</p>
+              <h2 data-i18n="proc.pageT">How a project runs</h2>
+              <p data-i18n="proc.pageS">A clear five-step process, so you always know what happens next and when you will see your design.</p>
             </div>
             <div class="steps" id="processSteps"></div>
           </div>
@@ -690,21 +738,21 @@
           <div class="wrap">
             <div class="grid-2">
               <div class="card">
-                <h3>What I need from you</h3>
+                <h3 data-i18n="proc.needT">What I need from you</h3>
                 <ul class="check-list">
-                  <li>Your business name and what you sell</li>
-                  <li>Any existing logo, colors or examples you like</li>
-                  <li>Text and photos for the design, if you have them</li>
-                  <li>Your deadline, if the date matters</li>
+                  <li data-i18n="proc.need1">Your business name and what you sell</li>
+                  <li data-i18n="proc.need2">Any existing logo, colors or examples you like</li>
+                  <li data-i18n="proc.need3">Text and photos for the design, if you have them</li>
+                  <li data-i18n="proc.need4">Your deadline, if the date matters</li>
                 </ul>
               </div>
               <div class="card">
-                <h3>What you always get</h3>
+                <h3 data-i18n="proc.getT">What you always get</h3>
                 <ul class="check-list">
-                  <li>A written quote before work starts</li>
-                  <li>Previews to review at the design stage</li>
-                  <li>Agreed revision rounds</li>
-                  <li>Final files in print, web and social formats</li>
+                  <li data-i18n="proc.get1">A written quote before work starts</li>
+                  <li data-i18n="proc.get2">Previews to review at the design stage</li>
+                  <li data-i18n="proc.get3">Agreed revision rounds</li>
+                  <li data-i18n="proc.get4">Final files in print, web and social formats</li>
                 </ul>
               </div>
             </div>
@@ -714,10 +762,10 @@
           <div class="wrap">
             <div class="cta-band">
               <div>
-                <h2>Step one takes two minutes</h2>
-                <p>Fill in the order form and your brief lands directly in my WhatsApp or inbox.</p>
+                <h2 data-i18n="cta.procT">Step one takes two minutes</h2>
+                <p data-i18n="cta.procS">Fill in the order form and your brief lands directly in my WhatsApp or inbox.</p>
               </div>
-              <a class="btn btn-gold" href="#order" data-nav="order">Start Step One</a>
+              <a class="btn btn-gold" href="#order" data-nav="order" data-i18n="cta.procB">Start Step One</a>
             </div>
           </div>
         </section>
@@ -729,8 +777,8 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Blog &amp; Insights</h2>
-              <p>Short, practical reads on branding, social media design and getting more from your website — no jargon, just what actually helps a small business.</p>
+              <h2 data-i18n="blog.pageT">Blog &amp; Insights</h2>
+              <p data-i18n="blog.pageS">Short, practical reads on branding, social media design and getting more from your website — no jargon, just what actually helps a small business.</p>
             </div>
             <div class="grid-3" id="blogGrid"></div>
           </div>
@@ -741,7 +789,7 @@
       <div class="page" id="page-article">
         <section>
           <div class="wrap">
-            <button class="back-link" type="button" data-nav="blog"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to the blog</button>
+            <button class="back-link" type="button" data-nav="blog"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> <span data-i18n="common.backBlog">Back to the blog</span></button>
             <div id="articleView"></div>
           </div>
         </section>
@@ -749,10 +797,10 @@
           <div class="wrap">
             <div class="cta-band">
               <div>
-                <h2>Want this done for your brand?</h2>
-                <p>Send a short brief and get a written quote — price, delivery time and revisions confirmed before work starts.</p>
+                <h2 data-i18n="cta.artT">Want this done for your brand?</h2>
+                <p data-i18n="cta.artS">Send a short brief and get a written quote — price, delivery time and revisions confirmed before work starts.</p>
               </div>
-              <a class="btn btn-gold" href="#order" data-nav="order">Start a Project</a>
+              <a class="btn btn-gold" href="#order" data-nav="order" data-i18n="nav.start">Start a Project</a>
             </div>
           </div>
         </section>
@@ -767,23 +815,23 @@
             </div>
             <div>
               <div class="rule"></div>
-              <h2 style="font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;margin-bottom:14px">Meet Md. Abdul Kader</h2>
-              <p style="color:var(--muted);margin-bottom:14px">AK Premium IT is a creative digital service brand specializing in graphic design, digital marketing and WordPress website development — run personally by its owner, so the person you talk to is the person who does the work.</p>
-              <p style="color:var(--muted)">We help businesses build a strong digital presence through creative visual design, strategic marketing and professional web solutions — with a focus on creativity, quality and results that help businesses grow online.</p>
+              <h2 style="font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800;margin-bottom:14px" data-i18n="about.title">Meet Md. Abdul Kader</h2>
+              <p style="color:var(--muted);margin-bottom:14px" data-i18n="about.p1">AK Premium IT is a creative digital service brand specializing in graphic design, digital marketing and WordPress website development — run personally by its owner, so the person you talk to is the person who does the work.</p>
+              <p style="color:var(--muted)" data-i18n="about.p2">We help businesses build a strong digital presence through creative visual design, strategic marketing and professional web solutions — with a focus on creativity, quality and results that help businesses grow online.</p>
               <div class="fact-list">
-                <div class="fact"><small>Owner</small><b>Md. Abdul Kader</b></div>
-                <div class="fact"><small>Role</small><b>Graphic Designer &amp; Digital Marketing Specialist</b></div>
-                <div class="fact"><small>Based in</small><b>Jhenaidah, Bangladesh</b></div>
-                <div class="fact"><small>Studio</small><b>Molla Super Market, Modern Mor</b></div>
+                <div class="fact"><small data-i18n="fact.owner">Owner</small><b>Md. Abdul Kader</b></div>
+                <div class="fact"><small data-i18n="fact.role">Role</small><b data-i18n="fact.roleV">Graphic Designer &amp; Digital Marketing Specialist</b></div>
+                <div class="fact"><small data-i18n="fact.based">Based in</small><b data-i18n="fact.basedV">Jhenaidah, Bangladesh</b></div>
+                <div class="fact"><small data-i18n="fact.studio">Studio</small><b>Molla Super Market, Modern Mor</b></div>
               </div>
-              <h3 style="font-size:1rem;margin-top:26px">Tools of the trade</h3>
+              <h3 style="font-size:1rem;margin-top:26px" data-i18n="about.tools">Tools of the trade</h3>
               <div class="tool-list">
                 <span>Adobe Photoshop</span><span>Adobe Illustrator</span><span>WordPress</span>
                 <span>Meta Ads Manager</span><span>Google Ads</span><span>Canva</span>
               </div>
               <div class="hero-actions" style="margin-top:28px;margin-bottom:0">
-                <a class="btn btn-gold" href="#contact" data-nav="contact">Contact Me</a>
-                <a class="btn btn-ghost" href="#work" data-nav="work">See the Work</a>
+                <a class="btn btn-gold" href="#contact" data-nav="contact" data-i18n="about.contactB">Contact Me</a>
+                <a class="btn btn-ghost" href="#work" data-nav="work" data-i18n="hero.cta3">See the Work</a>
               </div>
             </div>
           </div>
@@ -796,8 +844,8 @@
           <div class="wrap">
             <div class="section-head center">
               <div class="rule"></div>
-              <h2>Frequently asked questions</h2>
-              <p>Tap a question to open the answer. Anything else — just ask on WhatsApp.</p>
+              <h2 data-i18n="faq.pageT">Frequently asked questions</h2>
+              <p data-i18n="faq.pageS">Tap a question to open the answer. Anything else — just ask on WhatsApp.</p>
             </div>
             <div class="faq" id="faqList"></div>
           </div>
@@ -810,8 +858,8 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Contact</h2>
-              <p>Reach out on whichever channel suits you — WhatsApp is usually the fastest. Every button below opens the real app or copies the address.</p>
+              <h2 data-i18n="contact.pageT">Contact</h2>
+              <p data-i18n="contact.pageS">Reach out on whichever channel suits you — WhatsApp is usually the fastest. Every button below opens the real app or copies the address.</p>
             </div>
             <div class="contact-grid">
               <div class="card">
@@ -825,11 +873,11 @@
                 </div>
                 <div class="contact-row">
                   <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-                  <div><small>Studio address</small><b style="font-family:'Sora',sans-serif">Molla Super Market, Modern Mor, Jhenaidah, Bangladesh</b></div>
+                  <div><small data-i18n="contact.addr">Studio address</small><b style="font-family:'Sora',sans-serif">Molla Super Market, Modern Mor, Jhenaidah, Bangladesh</b></div>
                 </div>
                 <div class="form-actions" style="margin-top:18px">
-                  <button class="btn btn-ghost btn-sm" type="button" id="copyEmailBtn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> Copy Email Address</button>
-                  <a class="btn btn-wa btn-sm" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Chat on WhatsApp</a>
+                  <button class="btn btn-ghost btn-sm" type="button" id="copyEmailBtn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg> <span data-i18n="contact.copyB">Copy Email Address</span></button>
+                  <a class="btn btn-wa btn-sm" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20have%20a%20question." target="_blank" rel="noopener" data-i18n="contact.chatB">Chat on WhatsApp</a>
                 </div>
                 <p class="copy-note" id="copyNote" aria-live="polite"></p>
                 <div class="socials">
@@ -839,26 +887,26 @@
                 </div>
               </div>
               <div class="card">
-                <h3 style="font-size:1.15rem;margin-bottom:8px">Send a quick message</h3>
-                <p style="color:var(--muted);font-size:0.95rem;margin-bottom:20px">Fill this in and press a button — WhatsApp or your email app opens with the message ready to send. Nothing is stored on this website.</p>
+                <h3 style="font-size:1.15rem;margin-bottom:8px" data-i18n="form.title">Send a quick message</h3>
+                <p style="color:var(--muted);font-size:0.95rem;margin-bottom:20px" data-i18n="form.sub">Fill this in and press a button — WhatsApp or your email app opens with the message ready to send. Nothing is stored on this website.</p>
                 <form id="contactForm" novalidate>
                   <div class="form-2col">
-                    <div class="field"><label for="cName">Your name *</label><input id="cName" required placeholder="e.g. Rahim Uddin" /></div>
-                    <div class="field"><label for="cService">Service needed</label>
+                    <div class="field"><label for="cName" data-i18n="form.name">Your name *</label><input id="cName" required data-i18n-ph="ph.nameEx" placeholder="e.g. Rahim Uddin" /></div>
+                    <div class="field"><label for="cService" data-i18n="form.service">Service needed</label>
                       <select id="cService"></select>
                     </div>
                   </div>
-                  <div class="field"><label for="cMsg">Message *</label><textarea id="cMsg" required placeholder="Tell me briefly about your project…"></textarea></div>
+                  <div class="field"><label for="cMsg" data-i18n="form.message">Message *</label><textarea id="cMsg" required data-i18n-ph="ph.message" placeholder="Tell me briefly about your project…"></textarea></div>
                   <div class="form-actions">
-                    <button type="submit" class="btn btn-wa">Send via WhatsApp</button>
-                    <button type="button" class="btn btn-ghost" id="contactEmailBtn">Send via Email</button>
+                    <button type="submit" class="btn btn-wa" data-i18n="btn.sendWa">Send via WhatsApp</button>
+                    <button type="button" class="btn btn-ghost" id="contactEmailBtn" data-i18n="btn.sendEmail">Send via Email</button>
                   </div>
                   <div class="handoff" id="contactHandoff">
-                    <b>Your message is ready</b>
-                    <p>If the app did not open automatically, tap one of these — the message is already written for you:</p>
+                    <b data-i18n="hand.readyT">Your message is ready</b>
+                    <p data-i18n="hand.readyS">If the app did not open automatically, tap one of these — the message is already written for you:</p>
                     <div class="form-actions">
-                      <a class="btn btn-wa btn-sm" id="contactWaLink" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
-                      <a class="btn btn-ghost btn-sm" id="contactMailLink" href="#">Open in Email</a>
+                      <a class="btn btn-wa btn-sm" id="contactWaLink" href="#" target="_blank" rel="noopener" data-i18n="hand.wa">Open in WhatsApp</a>
+                      <a class="btn btn-ghost btn-sm" id="contactMailLink" href="#" data-i18n="hand.mail">Open in Email</a>
                     </div>
                   </div>
                 </form>
@@ -874,58 +922,58 @@
           <div class="wrap">
             <div class="section-head">
               <div class="rule"></div>
-              <h2>Start your project</h2>
-              <p>Fill in the brief below and press send. WhatsApp or your email app opens with everything written out — just press send there to deliver it.</p>
+              <h2 data-i18n="order.pageT">Start your project</h2>
+              <p data-i18n="order.pageS">Fill in the brief below and press send. WhatsApp or your email app opens with everything written out — just press send there to deliver it.</p>
             </div>
             <div class="contact-grid">
               <div class="card">
                 <form id="orderForm" novalidate>
                   <div class="form-2col">
-                    <div class="field"><label for="oName">Your name *</label><input id="oName" required placeholder="Your full name" /></div>
-                    <div class="field"><label for="oContact">Your email or phone</label><input id="oContact" placeholder="So I can reply to you" /></div>
+                    <div class="field"><label for="oName" data-i18n="o.name">Your name *</label><input id="oName" required data-i18n-ph="ph.fullName" placeholder="Your full name" /></div>
+                    <div class="field"><label for="oContact" data-i18n="o.contact">Your email or phone</label><input id="oContact" data-i18n-ph="ph.reply" placeholder="So I can reply to you" /></div>
                   </div>
                   <div class="form-2col">
-                    <div class="field"><label for="oService">Service *</label><select id="oService" required></select></div>
-                    <div class="field"><label for="oBudget">Budget range (optional)</label>
+                    <div class="field"><label for="oService" data-i18n="o.service">Service *</label><select id="oService" required></select></div>
+                    <div class="field"><label for="oBudget" data-i18n="o.budget">Budget range (optional)</label>
                       <select id="oBudget">
-                        <option value="">Not sure yet</option>
-                        <option value="Under ৳5,000">Under ৳5,000</option>
-                        <option value="৳5,000 – ৳15,000">৳5,000 – ৳15,000</option>
-                        <option value="৳15,000 – ৳50,000">৳15,000 – ৳50,000</option>
-                        <option value="Above ৳50,000">Above ৳50,000</option>
+                        <option value="" data-i18n="bud.none">Not sure yet</option>
+                        <option value="Under ৳5,000" data-i18n="bud.1">Under ৳5,000 / $50</option>
+                        <option value="৳5,000 – ৳15,000" data-i18n="bud.2">৳5,000 – ৳15,000 / $50 – $150</option>
+                        <option value="৳15,000 – ৳50,000" data-i18n="bud.3">৳15,000 – ৳50,000 / $150 – $500</option>
+                        <option value="Above ৳50,000" data-i18n="bud.4">Above ৳50,000 / $500</option>
                       </select>
                     </div>
                   </div>
-                  <div class="field"><label for="oDeadline">Deadline (optional)</label><input id="oDeadline" type="date" /></div>
-                  <div class="field"><label for="oDetails">Project details *</label><textarea id="oDetails" required placeholder="Describe your business, what you need designed or built, sizes/quantities if relevant, and any style or colors you like…"></textarea></div>
+                  <div class="field"><label for="oDeadline" data-i18n="o.deadline">Deadline (optional)</label><input id="oDeadline" type="date" /></div>
+                  <div class="field"><label for="oDetails" data-i18n="o.details">Project details *</label><textarea id="oDetails" required data-i18n-ph="ph.details" placeholder="Describe your business, what you need designed or built, sizes/quantities if relevant, and any style or colors you like…"></textarea></div>
                   <div class="form-actions">
-                    <button type="submit" class="btn btn-wa">Send Order via WhatsApp</button>
-                    <button type="button" class="btn btn-gold" id="orderEmailBtn">Send Order via Email</button>
+                    <button type="submit" class="btn btn-wa" data-i18n="btn.orderWa">Send Order via WhatsApp</button>
+                    <button type="button" class="btn btn-gold" id="orderEmailBtn" data-i18n="btn.orderEmail">Send Order via Email</button>
                   </div>
-                  <p class="form-hint">You will receive a written quote with price, delivery time and revision rounds before any work starts.</p>
+                  <p class="form-hint" data-i18n="order.hint">You will receive a written quote with price, delivery time and revision rounds before any work starts.</p>
                   <div class="handoff" id="orderHandoff">
-                    <b>Your order brief is ready</b>
-                    <p>If the app did not open automatically, tap one of these — your full brief is already written in the message:</p>
+                    <b data-i18n="order.handT">Your order brief is ready</b>
+                    <p data-i18n="order.handS">If the app did not open automatically, tap one of these — your full brief is already written in the message:</p>
                     <div class="form-actions">
-                      <a class="btn btn-wa btn-sm" id="orderWaLink" href="#" target="_blank" rel="noopener">Open in WhatsApp</a>
-                      <a class="btn btn-ghost btn-sm" id="orderMailLink" href="#">Open in Email</a>
+                      <a class="btn btn-wa btn-sm" id="orderWaLink" href="#" target="_blank" rel="noopener" data-i18n="hand.wa">Open in WhatsApp</a>
+                      <a class="btn btn-ghost btn-sm" id="orderMailLink" href="#" data-i18n="hand.mail">Open in Email</a>
                     </div>
                   </div>
                 </form>
               </div>
               <div>
                 <div class="card" style="margin-bottom:20px">
-                  <h3 style="font-size:1.1rem;margin-bottom:10px">Prefer to talk first?</h3>
-                  <p style="color:var(--muted);font-size:0.95rem;margin-bottom:16px">Message me directly and we will shape the brief together.</p>
-                  <a class="btn btn-wa" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" style="width:100%">Chat on WhatsApp</a>
-                  <a class="btn btn-ghost" href="mailto:infoarafat87@gmail.com" style="width:100%;margin-top:10px">Email Instead</a>
+                  <h3 style="font-size:1.1rem;margin-bottom:10px" data-i18n="order.talkT">Prefer to talk first?</h3>
+                  <p style="color:var(--muted);font-size:0.95rem;margin-bottom:16px" data-i18n="order.talkS">Message me directly and we will shape the brief together.</p>
+                  <a class="btn btn-wa" href="https://wa.me/8801883078094?text=Hello%20AK%20Premium%20IT%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" style="width:100%" data-i18n="contact.chatB">Chat on WhatsApp</a>
+                  <a class="btn btn-ghost" href="mailto:infoarafat87@gmail.com" style="width:100%;margin-top:10px" data-i18n="order.emailB">Email Instead</a>
                 </div>
                 <div class="card">
-                  <h3 style="font-size:1.1rem;margin-bottom:10px">What happens next?</h3>
+                  <h3 style="font-size:1.1rem;margin-bottom:10px" data-i18n="order.nextT">What happens next?</h3>
                   <ul style="margin:0;padding:0;list-style:none">
-                    <li style="padding:5px 0;color:var(--silver)">1. Your brief arrives in my WhatsApp / inbox</li>
-                    <li style="padding:5px 0;color:var(--silver)">2. You get a written quote — price, time, revisions</li>
-                    <li style="padding:5px 0;color:var(--silver)">3. You confirm, and design work begins</li>
+                    <li style="padding:5px 0;color:var(--silver)" data-i18n="order.next1">1. Your brief arrives in my WhatsApp / inbox</li>
+                    <li style="padding:5px 0;color:var(--silver)" data-i18n="order.next2">2. You get a written quote — price, time, revisions</li>
+                    <li style="padding:5px 0;color:var(--silver)" data-i18n="order.next3">3. You confirm, and design work begins</li>
                   </ul>
                 </div>
               </div>
@@ -943,22 +991,22 @@
               <img src="assets/ak-premium-it-logo.webp" alt="AK Premium IT logo" />
               <div>
                 <b style="font-family:'Sora',sans-serif">AK Premium IT</b>
-                <p style="color:var(--muted);font-size:0.9rem;margin-top:4px">Premium Technology. Trusted Solutions.<br />Creative • Digital • Professional</p>
+                <p style="color:var(--muted);font-size:0.9rem;margin-top:4px" data-i18n-html="footer.tag">Premium Technology. Trusted Solutions.<br />Creative • Digital • Professional</p>
               </div>
             </div>
           </div>
           <div>
-            <h4>Explore</h4>
-            <a href="#services" data-nav="services">Services</a>
-            <a href="#work" data-nav="work">Work</a>
-            <a href="#pricing" data-nav="pricing">Pricing</a>
-            <a href="#process" data-nav="process">Process</a>
-            <a href="#blog" data-nav="blog">Blog</a>
-            <a href="#faq" data-nav="faq">FAQ</a>
-            <a href="#order" data-nav="order">Start a Project</a>
+            <h4 data-i18n="footer.explore">Explore</h4>
+            <a href="#services" data-nav="services" data-i18n="nav.services">Services</a>
+            <a href="#work" data-nav="work" data-i18n="nav.work">Work</a>
+            <a href="#pricing" data-nav="pricing" data-i18n="nav.pricing">Pricing</a>
+            <a href="#process" data-nav="process" data-i18n="nav.process">Process</a>
+            <a href="#blog" data-nav="blog" data-i18n="nav.blog">Blog</a>
+            <a href="#faq" data-nav="faq" data-i18n="nav.faq">FAQ</a>
+            <a href="#order" data-nav="order" data-i18n="nav.start">Start a Project</a>
           </div>
           <div>
-            <h4>Get in touch</h4>
+            <h4 data-i18n="footer.touch">Get in touch</h4>
             <a href="https://wa.me/8801883078094" target="_blank" rel="noopener">WhatsApp: +880 1883-078094</a>
             <a href="mailto:infoarafat87@gmail.com">infoarafat87@gmail.com</a>
             <a href="https://www.facebook.com/arafat98islam" target="_blank" rel="noopener">Facebook</a>
@@ -967,8 +1015,8 @@
           </div>
         </div>
         <div class="footer-bottom">
-          <span>© 2026 AK Premium IT · Md. Abdul Kader · Jhenaidah, Bangladesh</span>
-          <span>Graphic Design · Digital Marketing · WordPress</span>
+          <span data-i18n="footer.bottom1">© 2026 AK Premium IT · Md. Abdul Kader · Jhenaidah, Bangladesh</span>
+          <span data-i18n="footer.bottom2">Graphic Design · Digital Marketing · WordPress</span>
         </div>
       </div>
     </footer>
@@ -1001,189 +1049,707 @@
       };
       function icon(name, size) { return ic(P[name] || P.check, size); }
 
-      /* =============== Data =============== */
+      /* =============== Language state & static-string dictionary =============== */
+      var lang = "en";
+      var STR = {
+        en: {
+          "brand.tag": "Premium Technology · Trusted Solutions",
+          "nav.home": "Home", "nav.services": "Services", "nav.work": "Work", "nav.pricing": "Pricing",
+          "nav.process": "Process", "nav.blog": "Blog", "nav.about": "About", "nav.faq": "FAQ",
+          "nav.contact": "Contact", "nav.start": "Start a Project",
+          "hero.badge": "Jhenaidah, Bangladesh · Working with clients online",
+          "hero.title": "Design & marketing that make your brand look <span class=\"gold-text\">premium</span>.",
+          "hero.sub": "AK Premium IT is the creative studio of Md. Abdul Kader — graphic design, brand identity, social media marketing and WordPress websites, built to help your business grow online.",
+          "hero.cta1": "Start a Project", "hero.cta2": "View Services", "hero.cta3": "See the Work",
+          "hero.p1": "Brand identity & logo design", "hero.p2": "Ads, SEO & social media", "hero.p3": "WordPress & e-commerce sites",
+          "pc.role": "Graphic Designer & Digital Marketing Specialist",
+          "chip.ps": "Photoshop <span>— daily driver</span>",
+          "chip.ai": "Illustrator <span>— logos & vectors</span>",
+          "strip.n1": "9", "strip.1": "Services under one roof",
+          "strip.n2": "6", "strip.2": "Portfolio categories",
+          "strip.b3": "5-Step", "strip.3": "Clear work process",
+          "strip.n4": "1", "strip.4": "Point of contact — the owner",
+          "home.svcT": "Everything your brand needs to grow online",
+          "home.svcS": "From a first logo to a full online store — design, marketing and web, handled by one specialist instead of three different freelancers.",
+          "home.svcLink": "See all 9 services",
+          "home.workT": "Featured work",
+          "home.workS": "The kinds of projects AK Premium IT delivers — open any category to see what a project includes.",
+          "home.workLink": "Browse all work",
+          "home.procT": "How a project runs",
+          "home.procS": "Five clear steps — you always know what happens next and when you will see your design.",
+          "home.procLink": "See the full process",
+          "home.blogT": "Latest from the blog",
+          "home.blogS": "Practical notes on branding, social media and websites — written to help you brief better and spend smarter.",
+          "cta.homeT": "Have a project in mind?",
+          "cta.homeS": "Tell me what you need — a logo, a month of social media designs, ads, or a complete website. I will reply with a plan and a clear quote.",
+          "cta.homeB": "Get a Free Quote",
+          "svc.pageT": "Services",
+          "svc.pageS": "Nine services covering the full journey of a brand online — identity, content, advertising and the website it all points to. Tap “Order this service” and the order form opens with that service already selected.",
+          "cta.svcT": "Not sure which service you need?",
+          "cta.svcS": "Book a digital marketing consultation — we will look at your current presence and decide the right next step together.",
+          "cta.svcB": "Ask for Advice",
+          "work.pageT": "Work & Portfolio",
+          "work.pageS": "Filter by category, then open any project type to see exactly what the work involves and what you receive. Want samples for your business? Ask on the contact page.",
+          "work.note": "Project images are sample design concepts in the studio's black-and-gold style, showing the kind of work delivered.",
+          "work.empty": "No projects in this category yet.",
+          "common.backWork": "Back to all work", "common.backBlog": "Back to the blog",
+          "price.pageT": "Simple ways to work together",
+          "price.pageS": "Clear starting prices for every service — no guessing. The final quote depends on your project's scope, quantity and deadline, and is always confirmed in writing before work starts, so you never pay for things you do not need.",
+          "btn.quote": "Request a Quote",
+          "p1.name": "Essential Design", "p1.desc": "For a single, well-finished design job.",
+          "p1.amount": "From ৳300 / $3", "p1.note": "Starting price — final quote depends on scope",
+          "p1.i1": "YouTube thumbnail — from ৳300 / $3",
+          "p1.i2": "YouTube channel banner — from ৳1,000 / $10",
+          "p1.i3": "Logo design — from ৳1,500 / $15",
+          "p1.i4": "Social media post design — ৳500 / $5 per design",
+          "p1.i5": "Print-ready and web-ready files",
+          "p1.i6": "Revision rounds included in the quote",
+          "p2.tag": "Most complete",
+          "p2.name": "Brand & Growth", "p2.desc": "For businesses building a full online presence.",
+          "p2.amount": "From ৳5,000 / $50", "p2.note": "Starting price — bundle pricing for combined services",
+          "p2.i1": "Full brand identity package — from ৳5,000 / $50",
+          "p2.i2": "Monthly social media design — from ৳5,000 / $50",
+          "p2.i3": "Facebook & Instagram ads — from ৳5,000 / $50 per month",
+          "p2.i4": "Google Ads & SEO — from ৳8,000 / $80 per month",
+          "p2.i5": "Ad spend is separate — paid directly to Meta / Google",
+          "p2.i6": "Priority communication on WhatsApp",
+          "p3.name": "Website Project", "p3.desc": "For a new website or online store.",
+          "p3.amount": "From ৳15,000 / $150", "p3.note": "Starting price — quoted after a free consultation call",
+          "p3.i1": "WordPress website design — from ৳15,000 / $150",
+          "p3.i2": "E-commerce website — from ৳30,000 / $300",
+          "p3.i3": "Mobile-friendly, fast-loading pages",
+          "p3.i4": "Basic SEO setup included",
+          "p3.i5": "Handover with guidance on updates",
+          "price.tableT": "Every service, one table",
+          "price.tableS": "Starting prices for all nine services. Send a brief and your exact price comes back in writing — confirmed before any work starts. A digital marketing consultation starts from ৳1,000 / $10.",
+          "price.footnote": "All prices above are starting prices — the final quote depends on your project's scope, quantity and deadline. For ad campaigns, the management fee is listed here; your ad spend (ad budget) is separate and paid directly to Meta or Google. Payment terms, delivery time and revision rounds are confirmed in writing before any work starts — no surprises later.",
+          "proc.pageT": "How a project runs",
+          "proc.pageS": "A clear five-step process, so you always know what happens next and when you will see your design.",
+          "proc.needT": "What I need from you",
+          "proc.need1": "Your business name and what you sell",
+          "proc.need2": "Any existing logo, colors or examples you like",
+          "proc.need3": "Text and photos for the design, if you have them",
+          "proc.need4": "Your deadline, if the date matters",
+          "proc.getT": "What you always get",
+          "proc.get1": "A written quote before work starts",
+          "proc.get2": "Previews to review at the design stage",
+          "proc.get3": "Agreed revision rounds",
+          "proc.get4": "Final files in print, web and social formats",
+          "cta.procT": "Step one takes two minutes",
+          "cta.procS": "Fill in the order form and your brief lands directly in my WhatsApp or inbox.",
+          "cta.procB": "Start Step One",
+          "blog.pageT": "Blog & Insights",
+          "blog.pageS": "Short, practical reads on branding, social media design and getting more from your website — no jargon, just what actually helps a small business.",
+          "cta.artT": "Want this done for your brand?",
+          "cta.artS": "Send a short brief and get a written quote — price, delivery time and revisions confirmed before work starts.",
+          "about.title": "Meet Md. Abdul Kader",
+          "about.p1": "AK Premium IT is a creative digital service brand specializing in graphic design, digital marketing and WordPress website development — run personally by its owner, so the person you talk to is the person who does the work.",
+          "about.p2": "We help businesses build a strong digital presence through creative visual design, strategic marketing and professional web solutions — with a focus on creativity, quality and results that help businesses grow online.",
+          "fact.owner": "Owner", "fact.role": "Role", "fact.roleV": "Graphic Designer & Digital Marketing Specialist",
+          "fact.based": "Based in", "fact.basedV": "Jhenaidah, Bangladesh", "fact.studio": "Studio",
+          "about.tools": "Tools of the trade", "about.contactB": "Contact Me",
+          "faq.pageT": "Frequently asked questions",
+          "faq.pageS": "Tap a question to open the answer. Anything else — just ask on WhatsApp.",
+          "contact.pageT": "Contact",
+          "contact.pageS": "Reach out on whichever channel suits you — WhatsApp is usually the fastest. Every button below opens the real app or copies the address.",
+          "contact.addr": "Studio address", "contact.copyB": "Copy Email Address", "contact.chatB": "Chat on WhatsApp",
+          "form.title": "Send a quick message",
+          "form.sub": "Fill this in and press a button — WhatsApp or your email app opens with the message ready to send. Nothing is stored on this website.",
+          "form.name": "Your name *", "form.service": "Service needed", "form.message": "Message *",
+          "ph.nameEx": "e.g. Rahim Uddin", "ph.message": "Tell me briefly about your project…",
+          "btn.sendWa": "Send via WhatsApp", "btn.sendEmail": "Send via Email",
+          "hand.readyT": "Your message is ready",
+          "hand.readyS": "If the app did not open automatically, tap one of these — the message is already written for you:",
+          "hand.wa": "Open in WhatsApp", "hand.mail": "Open in Email",
+          "order.pageT": "Start your project",
+          "order.pageS": "Fill in the brief below and press send. WhatsApp or your email app opens with everything written out — just press send there to deliver it.",
+          "o.name": "Your name *", "o.contact": "Your email or phone", "o.service": "Service *",
+          "o.budget": "Budget range (optional)", "o.deadline": "Deadline (optional)", "o.details": "Project details *",
+          "ph.fullName": "Your full name", "ph.reply": "So I can reply to you",
+          "ph.details": "Describe your business, what you need designed or built, sizes/quantities if relevant, and any style or colors you like…",
+          "bud.none": "Not sure yet", "bud.1": "Under ৳5,000 / $50", "bud.2": "৳5,000 – ৳15,000 / $50 – $150",
+          "bud.3": "৳15,000 – ৳50,000 / $150 – $500", "bud.4": "Above ৳50,000 / $500",
+          "btn.orderWa": "Send Order via WhatsApp", "btn.orderEmail": "Send Order via Email",
+          "order.hint": "You will receive a written quote with price, delivery time and revision rounds before any work starts.",
+          "order.handT": "Your order brief is ready",
+          "order.handS": "If the app did not open automatically, tap one of these — your full brief is already written in the message:",
+          "order.talkT": "Prefer to talk first?", "order.talkS": "Message me directly and we will shape the brief together.",
+          "order.emailB": "Email Instead",
+          "order.nextT": "What happens next?",
+          "order.next1": "1. Your brief arrives in my WhatsApp / inbox",
+          "order.next2": "2. You get a written quote — price, time, revisions",
+          "order.next3": "3. You confirm, and design work begins",
+          "footer.tag": "Premium Technology. Trusted Solutions.<br />Creative • Digital • Professional",
+          "footer.explore": "Explore", "footer.touch": "Get in touch",
+          "footer.bottom1": "© 2026 AK Premium IT · Md. Abdul Kader · Jhenaidah, Bangladesh",
+          "footer.bottom2": "Graphic Design · Digital Marketing · WordPress",
+          "js.orderService": "Order this service", "js.orderThis": "Order This Service",
+          "js.seePricing": "See Pricing", "js.getQuote": "Get Quote",
+          "js.viewDetails": "View details", "js.readArticle": "Read article",
+          "js.all": "All", "js.includes": "What a project includes",
+          "js.startLike": "Start a Project Like This", "js.samples": "Ask for Samples",
+          "js.byline": "By Md. Abdul Kader · AK Premium IT · ",
+          "js.thService": "Service", "js.thCovers": "What it covers", "js.thPrice": "Price",
+          "js.copyDone": "Email address copied: ", "js.copyEmail": "Email: ",
+          "js.somethingElse": "Something else / not sure yet",
+          "js.menuOpen": "Open menu", "js.menuClose": "Close menu"
+        },
+        bn: {
+          "brand.tag": "প্রিমিয়াম প্রযুক্তি · বিশ্বস্ত সমাধান",
+          "nav.home": "হোম", "nav.services": "সার্ভিস", "nav.work": "কাজ", "nav.pricing": "মূল্য",
+          "nav.process": "প্রক্রিয়া", "nav.blog": "ব্লগ", "nav.about": "পরিচিতি", "nav.faq": "জিজ্ঞাসা",
+          "nav.contact": "যোগাযোগ", "nav.start": "প্রজেক্ট শুরু করুন",
+          "hero.badge": "ঝিনাইদহ, বাংলাদেশ · অনলাইনে ক্লায়েন্টদের সাথে কাজ করি",
+          "hero.title": "ডিজাইন ও মার্কেটিং যা আপনার ব্র্যান্ডকে করে তোলে <span class=\"gold-text\">প্রিমিয়াম</span>।",
+          "hero.sub": "AK Premium IT হলো মো. আব্দুল কাদেরের ক্রিয়েটিভ স্টুডিও — গ্রাফিক ডিজাইন, ব্র্যান্ড আইডেন্টিটি, সোশ্যাল মিডিয়া মার্কেটিং এবং ওয়ার্ডপ্রেস ওয়েবসাইট, যা আপনার ব্যবসাকে অনলাইনে বাড়তে সাহায্য করার জন্য তৈরি।",
+          "hero.cta1": "প্রজেক্ট শুরু করুন", "hero.cta2": "সার্ভিস দেখুন", "hero.cta3": "কাজ দেখুন",
+          "hero.p1": "ব্র্যান্ড আইডেন্টিটি ও লোগো ডিজাইন", "hero.p2": "বিজ্ঞাপন, SEO ও সোশ্যাল মিডিয়া", "hero.p3": "ওয়ার্ডপ্রেস ও ই-কমার্স সাইট",
+          "pc.role": "গ্রাফিক ডিজাইনার ও ডিজিটাল মার্কেটিং বিশেষজ্ঞ",
+          "chip.ps": "Photoshop <span>— প্রতিদিনের কাজের টুল</span>",
+          "chip.ai": "Illustrator <span>— লোগো ও ভেক্টরের জন্য</span>",
+          "strip.n1": "৯", "strip.1": "সব সার্ভিস এক ছাদের নিচে",
+          "strip.n2": "৬", "strip.2": "পোর্টফোলিও ক্যাটাগরি",
+          "strip.b3": "৫-ধাপের", "strip.3": "স্পষ্ট কাজের প্রক্রিয়া",
+          "strip.n4": "১", "strip.4": "যোগাযোগের ব্যক্তি — মালিক নিজে",
+          "home.svcT": "অনলাইনে বাড়ার জন্য আপনার ব্র্যান্ডের যা যা দরকার",
+          "home.svcS": "প্রথম লোগো থেকে সম্পূর্ণ অনলাইন স্টোর পর্যন্ত — তিনজন আলাদা ফ্রিল্যান্সারের বদলে একজন বিশেষজ্ঞের হাতে ডিজাইন, মার্কেটিং ও ওয়েব।",
+          "home.svcLink": "সব ৯টি সার্ভিস দেখুন",
+          "home.workT": "নির্বাচিত কাজ",
+          "home.workS": "AK Premium IT যে ধরনের প্রজেক্ট ডেলিভারি দেয় — যেকোনো ক্যাটাগরি খুলে দেখুন একটি প্রজেক্টে কী কী থাকে।",
+          "home.workLink": "সব কাজ দেখুন",
+          "home.procT": "একটি প্রজেক্ট কীভাবে চলে",
+          "home.procS": "পাঁচটি স্পষ্ট ধাপ — আপনি সবসময় জানেন এরপর কী হবে এবং কখন আপনার ডিজাইন দেখতে পাবেন।",
+          "home.procLink": "সম্পূর্ণ প্রক্রিয়া দেখুন",
+          "home.blogT": "ব্লগের সর্বশেষ লেখা",
+          "home.blogS": "ব্র্যান্ডিং, সোশ্যাল মিডিয়া ও ওয়েবসাইট নিয়ে ব্যবহারিক নোট — যা আপনাকে ভালোভাবে ব্রিফ করতে এবং বুদ্ধিমানের মতো খরচ করতে সাহায্য করবে।",
+          "cta.homeT": "মনে কোনো প্রজেক্ট আছে?",
+          "cta.homeS": "আপনার কী প্রয়োজন বলুন — একটি লোগো, এক মাসের সোশ্যাল মিডিয়া ডিজাইন, বিজ্ঞাপন, অথবা একটি সম্পূর্ণ ওয়েবসাইট। আমি একটি পরিকল্পনা ও স্পষ্ট কোটসহ উত্তর দেব।",
+          "cta.homeB": "বিনামূল্যে কোট নিন",
+          "svc.pageT": "সার্ভিসসমূহ",
+          "svc.pageS": "একটি ব্র্যান্ডের অনলাইন যাত্রার সবকিছু জুড়ে নয়টি সার্ভিস — আইডেন্টিটি, কনটেন্ট, বিজ্ঞাপন এবং যে ওয়েবসাইটের দিকে সবকিছু নির্দেশ করে। “এই সার্ভিসটি অর্ডার করুন” চাপলেই সেই সার্ভিস নির্বাচিত অবস্থায় অর্ডার ফর্ম খুলবে।",
+          "cta.svcT": "কোন সার্ভিসটি দরকার বুঝতে পারছেন না?",
+          "cta.svcS": "একটি ডিজিটাল মার্কেটিং পরামর্শ বুক করুন — আমরা আপনার বর্তমান উপস্থিতি দেখে একসাথে সঠিক পরবর্তী পদক্ষেপ ঠিক করব।",
+          "cta.svcB": "পরামর্শ চান",
+          "work.pageT": "কাজ ও পোর্টফোলিও",
+          "work.pageS": "ক্যাটাগরি অনুযায়ী ফিল্টার করুন, তারপর যেকোনো প্রজেক্ট টাইপ খুলে দেখুন কাজটিতে ঠিক কী কী থাকে এবং আপনি কী পাবেন। আপনার ব্যবসার জন্য নমুনা চান? যোগাযোগ পেজে জিজ্ঞাসা করুন।",
+          "work.note": "প্রজেক্টের ছবিগুলো স্টুডিওর কালো-সোনালি স্টাইলে তৈরি নমুনা ডিজাইন কনসেপ্ট, যা ডেলিভারি দেওয়া কাজের ধরন দেখায়।",
+          "work.empty": "এই ক্যাটাগরিতে এখনো কোনো প্রজেক্ট নেই।",
+          "common.backWork": "সব কাজে ফিরে যান", "common.backBlog": "ব্লগে ফিরে যান",
+          "price.pageT": "একসাথে কাজ করার সহজ উপায়",
+          "price.pageS": "প্রতিটি সার্ভিসের জন্য স্পষ্ট শুরুর মূল্য — অনুমান করার দরকার নেই। চূড়ান্ত কোট আপনার প্রজেক্টের পরিধি, পরিমাণ ও সময়সীমার উপর নির্ভর করে, এবং কাজ শুরুর আগে সবসময় লিখিতভাবে নিশ্চিত করা হয়, যাতে আপনার প্রয়োজন নেই এমন জিনিসের জন্য কখনো অর্থ দিতে না হয়।",
+          "btn.quote": "কোট চান",
+          "p1.name": "এসেনশিয়াল ডিজাইন", "p1.desc": "একটি একক, ভালোভাবে শেষ করা ডিজাইনের কাজের জন্য।",
+          "p1.amount": "৳300 / $3 থেকে", "p1.note": "শুরুর মূল্য — চূড়ান্ত কোট পরিধির উপর নির্ভর করে",
+          "p1.i1": "ইউটিউব থাম্বনেইল — ৳300 / $3 থেকে",
+          "p1.i2": "ইউটিউব চ্যানেল ব্যানার — ৳1,000 / $10 থেকে",
+          "p1.i3": "লোগো ডিজাইন — ৳1,500 / $15 থেকে",
+          "p1.i4": "সোশ্যাল মিডিয়া পোস্ট ডিজাইন — প্রতি ডিজাইন ৳500 / $5",
+          "p1.i5": "প্রিন্ট ও ওয়েবের জন্য প্রস্তুত ফাইল",
+          "p1.i6": "কোটে সংশোধন রাউন্ড অন্তর্ভুক্ত",
+          "p2.tag": "সবচেয়ে সম্পূর্ণ",
+          "p2.name": "ব্র্যান্ড ও গ্রোথ", "p2.desc": "সম্পূর্ণ অনলাইন উপস্থিতি গড়তে থাকা ব্যবসার জন্য।",
+          "p2.amount": "৳5,000 / $50 থেকে", "p2.note": "শুরুর মূল্য — সম্মিলিত সার্ভিসে বান্ডেল মূল্য",
+          "p2.i1": "সম্পূর্ণ ব্র্যান্ড আইডেন্টিটি প্যাকেজ — ৳5,000 / $50 থেকে",
+          "p2.i2": "মাসিক সোশ্যাল মিডিয়া ডিজাইন — ৳5,000 / $50 থেকে",
+          "p2.i3": "ফেসবুক ও ইনস্টাগ্রাম বিজ্ঞাপন — প্রতি মাসে ৳5,000 / $50 থেকে",
+          "p2.i4": "গুগল বিজ্ঞাপন ও SEO — প্রতি মাসে ৳8,000 / $80 থেকে",
+          "p2.i5": "বিজ্ঞাপনের খরচ আলাদা — সরাসরি Meta / Google-কে দিতে হয়",
+          "p2.i6": "WhatsApp-এ অগ্রাধিকার যোগাযোগ",
+          "p3.name": "ওয়েবসাইট প্রজেক্ট", "p3.desc": "নতুন ওয়েবসাইট বা অনলাইন স্টোরের জন্য।",
+          "p3.amount": "৳15,000 / $150 থেকে", "p3.note": "শুরুর মূল্য — বিনামূল্যে পরামর্শ কলের পর কোট দেওয়া হয়",
+          "p3.i1": "ওয়ার্ডপ্রেস ওয়েবসাইট ডিজাইন — ৳15,000 / $150 থেকে",
+          "p3.i2": "ই-কমার্স ওয়েবসাইট — ৳30,000 / $300 থেকে",
+          "p3.i3": "মোবাইল-বান্ধব, দ্রুত লোড হওয়া পেজ",
+          "p3.i4": "বেসিক SEO সেটআপ অন্তর্ভুক্ত",
+          "p3.i5": "আপডেটের নির্দেশনাসহ হস্তান্তর",
+          "price.tableT": "সব সার্ভিস, একটি টেবিলে",
+          "price.tableS": "সব নয়টি সার্ভিসের শুরুর মূল্য। একটি সংক্ষিপ্ত ব্রিফ পাঠান, আপনার সঠিক মূল্য লিখিতভাবে ফিরে আসবে — কোনো কাজ শুরুর আগে নিশ্চিত করা। ডিজিটাল মার্কেটিং পরামর্শ ৳1,000 / $10 থেকে শুরু।",
+          "price.footnote": "উপরের সব মূল্য শুরুর মূল্য — চূড়ান্ত কোট আপনার প্রজেক্টের পরিধি, পরিমাণ ও সময়সীমার উপর নির্ভর করে। বিজ্ঞাপন ক্যাম্পেইনের ক্ষেত্রে এখানে ম্যানেজমেন্ট ফি দেওয়া আছে; আপনার বিজ্ঞাপনের খরচ (বিজ্ঞাপন বাজেট) আলাদা এবং সরাসরি Meta বা Google-কে দিতে হয়। কোনো কাজ শুরুর আগে পেমেন্টের শর্ত, ডেলিভারির সময় ও সংশোধন রাউন্ড লিখিতভাবে নিশ্চিত করা হয় — পরে কোনো চমক নেই।",
+          "proc.pageT": "একটি প্রজেক্ট কীভাবে চলে",
+          "proc.pageS": "একটি স্পষ্ট পাঁচ-ধাপের প্রক্রিয়া, যাতে আপনি সবসময় জানেন এরপর কী হবে এবং কখন আপনার ডিজাইন দেখতে পাবেন।",
+          "proc.needT": "আপনার কাছ থেকে যা যা লাগবে",
+          "proc.need1": "আপনার ব্যবসার নাম এবং আপনি কী বিক্রি করেন",
+          "proc.need2": "আপনার পছন্দের যেকোনো বিদ্যমান লোগো, রঙ বা উদাহরণ",
+          "proc.need3": "ডিজাইনের জন্য লেখা ও ছবি, যদি থাকে",
+          "proc.need4": "আপনার সময়সীমা, যদি তারিখটি গুরুত্বপূর্ণ হয়",
+          "proc.getT": "আপনি যা সবসময় পাবেন",
+          "proc.get1": "কাজ শুরুর আগে একটি লিখিত কোট",
+          "proc.get2": "ডিজাইন পর্যায়ে পর্যালোচনার জন্য প্রিভিউ",
+          "proc.get3": "সম্মত সংশোধন রাউন্ড",
+          "proc.get4": "প্রিন্ট, ওয়েব ও সোশ্যাল ফরম্যাটে চূড়ান্ত ফাইল",
+          "cta.procT": "প্রথম ধাপে লাগে মাত্র দুই মিনিট",
+          "cta.procS": "অর্ডার ফর্মটি পূরণ করুন, আপনার ব্রিফ সরাসরি আমার WhatsApp বা ইনবক্সে পৌঁছে যাবে।",
+          "cta.procB": "প্রথম ধাপ শুরু করুন",
+          "blog.pageT": "ব্লগ ও অন্তর্দৃষ্টি",
+          "blog.pageS": "ব্র্যান্ডিং, সোশ্যাল মিডিয়া ডিজাইন এবং আপনার ওয়েবসাইট থেকে আরও বেশি পাওয়া নিয়ে সংক্ষিপ্ত, ব্যবহারিক লেখা — কোনো জটিল শব্দ নয়, শুধু যা একটি ছোট ব্যবসার সত্যিই কাজে লাগে।",
+          "cta.artT": "আপনার ব্র্যান্ডের জন্য এটি করাতে চান?",
+          "cta.artS": "একটি সংক্ষিপ্ত ব্রিফ পাঠান এবং একটি লিখিত কোট পান — কাজ শুরুর আগে মূল্য, ডেলিভারির সময় ও সংশোধন নিশ্চিত করা হয়।",
+          "about.title": "মো. আব্দুল কাদেরের সাথে পরিচিত হোন",
+          "about.p1": "AK Premium IT একটি ক্রিয়েটিভ ডিজিটাল সার্ভিস ব্র্যান্ড যা গ্রাফিক ডিজাইন, ডিজিটাল মার্কেটিং এবং ওয়ার্ডপ্রেস ওয়েবসাইট ডেভেলপমেন্টে বিশেষজ্ঞ — এটি এর মালিক নিজে পরিচালনা করেন, তাই যার সাথে কথা বলেন, কাজটিও তিনিই করেন।",
+          "about.p2": "আমরা সৃজনশীল ভিজ্যুয়াল ডিজাইন, কৌশলগত মার্কেটিং এবং পেশাদার ওয়েব সমাধানের মাধ্যমে ব্যবসাগুলোকে একটি শক্তিশালী ডিজিটাল উপস্থিতি গড়তে সাহায্য করি — সৃজনশীলতা, মান এবং ব্যবসাকে অনলাইনে বাড়তে সাহায্য করে এমন ফলাফলের উপর জোর দিয়ে।",
+          "fact.owner": "মালিক", "fact.role": "ভূমিকা", "fact.roleV": "গ্রাফিক ডিজাইনার ও ডিজিটাল মার্কেটিং বিশেষজ্ঞ",
+          "fact.based": "অবস্থান", "fact.basedV": "ঝিনাইদহ, বাংলাদেশ", "fact.studio": "স্টুডিও",
+          "about.tools": "কাজের টুলসমূহ", "about.contactB": "যোগাযোগ করুন",
+          "faq.pageT": "সাধারণ জিজ্ঞাসা",
+          "faq.pageS": "উত্তর খুলতে একটি প্রশ্নে চাপ দিন। আর কিছু জানার থাকলে — WhatsApp-এ জিজ্ঞাসা করুন।",
+          "contact.pageT": "যোগাযোগ",
+          "contact.pageS": "আপনার সুবিধামতো যেকোনো মাধ্যমে যোগাযোগ করুন — WhatsApp সাধারণত সবচেয়ে দ্রুত। নিচের প্রতিটি বোতাম আসল অ্যাপটি খোলে অথবা ঠিকানাটি কপি করে।",
+          "contact.addr": "স্টুডিওর ঠিকানা", "contact.copyB": "ইমেইল ঠিকানা কপি করুন", "contact.chatB": "WhatsApp-এ চ্যাট করুন",
+          "form.title": "একটি দ্রুত বার্তা পাঠান",
+          "form.sub": "এটি পূরণ করে একটি বোতাম চাপুন — পাঠানোর জন্য প্রস্তুত বার্তাসহ WhatsApp বা আপনার ইমেইল অ্যাপ খুলবে। এই ওয়েবসাইটে কিছুই সংরক্ষণ করা হয় না।",
+          "form.name": "আপনার নাম *", "form.service": "প্রয়োজনীয় সার্ভিস", "form.message": "বার্তা *",
+          "ph.nameEx": "যেমন: রহিম উদ্দিন", "ph.message": "আপনার প্রজেক্ট সম্পর্কে সংক্ষেপে বলুন…",
+          "btn.sendWa": "WhatsApp দিয়ে পাঠান", "btn.sendEmail": "ইমেইল দিয়ে পাঠান",
+          "hand.readyT": "আপনার বার্তা প্রস্তুত",
+          "hand.readyS": "অ্যাপটি স্বয়ংক্রিয়ভাবে না খুললে এগুলোর একটিতে চাপ দিন — বার্তাটি আপনার জন্য আগেই লেখা আছে:",
+          "hand.wa": "WhatsApp-এ খুলুন", "hand.mail": "ইমেইলে খুলুন",
+          "order.pageT": "আপনার প্রজেক্ট শুরু করুন",
+          "order.pageS": "নিচের ব্রিফটি পূরণ করে পাঠান চাপুন। সবকিছু লেখা অবস্থায় WhatsApp বা আপনার ইমেইল অ্যাপ খুলবে — পৌঁছে দিতে সেখানে শুধু পাঠান চাপুন।",
+          "o.name": "আপনার নাম *", "o.contact": "আপনার ইমেইল বা ফোন", "o.service": "সার্ভিস *",
+          "o.budget": "বাজেটের পরিসর (ঐচ্ছিক)", "o.deadline": "সময়সীমা (ঐচ্ছিক)", "o.details": "প্রজেক্টের বিবরণ *",
+          "ph.fullName": "আপনার পুরো নাম", "ph.reply": "যাতে আমি আপনাকে উত্তর দিতে পারি",
+          "ph.details": "আপনার ব্যবসা, কী ডিজাইন বা তৈরি করা দরকার, প্রাসঙ্গিক হলে সাইজ/পরিমাণ, এবং আপনার পছন্দের যেকোনো স্টাইল বা রঙ বর্ণনা করুন…",
+          "bud.none": "এখনো নিশ্চিত নই", "bud.1": "৳5,000 / $50-এর নিচে", "bud.2": "৳5,000 – ৳15,000 / $50 – $150",
+          "bud.3": "৳15,000 – ৳50,000 / $150 – $500", "bud.4": "৳50,000 / $500-এর উপরে",
+          "btn.orderWa": "WhatsApp দিয়ে অর্ডার পাঠান", "btn.orderEmail": "ইমেইল দিয়ে অর্ডার পাঠান",
+          "order.hint": "কোনো কাজ শুরুর আগে আপনি মূল্য, ডেলিভারির সময় ও সংশোধন রাউন্ডসহ একটি লিখিত কোট পাবেন।",
+          "order.handT": "আপনার অর্ডার ব্রিফ প্রস্তুত",
+          "order.handS": "অ্যাপটি স্বয়ংক্রিয়ভাবে না খুললে এগুলোর একটিতে চাপ দিন — বার্তায় আপনার সম্পূর্ণ ব্রিফ আগেই লেখা আছে:",
+          "order.talkT": "আগে কথা বলতে চান?", "order.talkS": "সরাসরি আমাকে মেসেজ করুন, আমরা একসাথে ব্রিফটি সাজিয়ে নেব।",
+          "order.emailB": "বরং ইমেইল করুন",
+          "order.nextT": "এরপর কী হবে?",
+          "order.next1": "১. আপনার ব্রিফ আমার WhatsApp / ইনবক্সে পৌঁছায়",
+          "order.next2": "২. আপনি একটি লিখিত কোট পান — মূল্য, সময়, সংশোধন",
+          "order.next3": "৩. আপনি নিশ্চিত করেন, এবং ডিজাইনের কাজ শুরু হয়",
+          "footer.tag": "প্রিমিয়াম প্রযুক্তি। বিশ্বস্ত সমাধান।<br />সৃজনশীল • ডিজিটাল • পেশাদার",
+          "footer.explore": "ঘুরে দেখুন", "footer.touch": "যোগাযোগ করুন",
+          "footer.bottom1": "© 2026 AK Premium IT · মো. আব্দুল কাদের · ঝিনাইদহ, বাংলাদেশ",
+          "footer.bottom2": "গ্রাফিক ডিজাইন · ডিজিটাল মার্কেটিং · ওয়ার্ডপ্রেস",
+          "js.orderService": "এই সার্ভিসটি অর্ডার করুন", "js.orderThis": "এই সার্ভিসটি অর্ডার করুন",
+          "js.seePricing": "মূল্য দেখুন", "js.getQuote": "কোট নিন",
+          "js.viewDetails": "বিস্তারিত দেখুন", "js.readArticle": "লেখাটি পড়ুন",
+          "js.all": "সব", "js.includes": "একটি প্রজেক্টে যা যা থাকে",
+          "js.startLike": "এরকম একটি প্রজেক্ট শুরু করুন", "js.samples": "নমুনা চান",
+          "js.byline": "লিখেছেন মো. আব্দুল কাদের · AK Premium IT · ",
+          "js.thService": "সার্ভিস", "js.thCovers": "যা যা অন্তর্ভুক্ত", "js.thPrice": "মূল্য",
+          "js.copyDone": "ইমেইল ঠিকানা কপি হয়েছে: ", "js.copyEmail": "ইমেইল: ",
+          "js.somethingElse": "অন্য কিছু / এখনো নিশ্চিত নই",
+          "js.menuOpen": "মেনু খুলুন", "js.menuClose": "মেনু বন্ধ করুন"
+        }
+      };
+      function S(key) { return (STR[lang] && STR[lang][key]) || STR.en[key] || key; }
+      function t(x) { return (x && typeof x === "object") ? (x[lang] || x.en) : x; }
+
+      /* =============== Bilingual content data =============== */
       var SERVICES = [
-        { icon: "palette", title: "Graphic Design & Brand Identity",
-          text: "Complete visual identities that make a business instantly recognizable — logo, colors, typography and brand guidelines that stay consistent everywhere.",
-          points: ["Logo & identity system", "Brand color & type palette", "Guidelines for consistent use"],
-          price: "From ৳5,000", priceNote: "Brand identity package · Logo design alone from ৳1,500" },
-        { icon: "pen", title: "Logo Design & Business Branding",
-          text: "A memorable logo designed around your business story, delivered in every format you need for print, web and social media.",
-          points: ["Multiple initial concepts", "Vector source files", "Business card & stationery options"],
-          price: "From ৳1,500", priceNote: "Logo design · Full brand identity from ৳5,000" },
-        { icon: "share", title: "Social Media Design & Marketing",
-          text: "Scroll-stopping post designs and a consistent content style that keeps your Facebook and Instagram pages looking professional every day.",
-          points: ["Post & cover designs", "Campaign creatives", "Monthly design support"],
-          price: "৳500 per design", priceNote: "Single post design · Monthly design packages from ৳5,000" },
-        { icon: "mega", title: "Facebook & Instagram Ads",
-          text: "Targeted ad campaigns with creatives designed to convert — set up, launched and refined for your audience and budget.",
-          points: ["Ad creative design", "Audience targeting setup", "Campaign management"],
-          price: "From ৳5,000 / month", priceNote: "Management fee · Ad spend is paid separately to Meta" },
-        { icon: "trend", title: "Google Ads & SEO",
-          text: "Get found when customers search. Search ads and on-page SEO that bring the right visitors to your website.",
-          points: ["Google Search ads", "Keyword research", "On-page SEO basics"],
-          price: "From ৳8,000 / month", priceNote: "Management & setup · Ad spend is paid separately to Google" },
-        { icon: "layout", title: "WordPress Website Design",
-          text: "Fast, mobile-friendly WordPress websites that present your business professionally and are easy for you to update.",
-          points: ["Custom page design", "Mobile-friendly build", "Contact & order forms"],
-          price: "From ৳15,000", priceNote: "Business website · Final quote depends on pages & features" },
-        { icon: "bag", title: "E-Commerce Website Development",
-          text: "Online stores with product pages, cart and checkout — everything needed to start selling online with confidence.",
-          points: ["Product catalog setup", "Cart & checkout", "Payment-ready structure"],
-          price: "From ৳30,000", priceNote: "Online store · Final quote depends on products & features" },
-        { icon: "yt", title: "YouTube Thumbnail & Banner Design",
-          text: "Thumbnails that earn the click and channel art that makes your YouTube presence look established from day one.",
-          points: ["High-CTR thumbnails", "Channel banner & branding", "Series design templates"],
-          price: "From ৳300", priceNote: "Per thumbnail · Channel banner from ৳1,000" },
-        { icon: "msgs", title: "Digital Marketing Consultation",
-          text: "Not sure where to start? A one-to-one consultation to review your current presence and plan the right design and marketing steps.",
-          points: ["Presence review", "Action plan", "Honest, practical advice"],
-          price: "From ৳1,000", priceNote: "Per consultation session" }
+        { icon: "palette",
+          title: { en: "Graphic Design & Brand Identity", bn: "গ্রাফিক ডিজাইন ও ব্র্যান্ড আইডেন্টিটি" },
+          text: { en: "Complete visual identities that make a business instantly recognizable — logo, colors, typography and brand guidelines that stay consistent everywhere.",
+                  bn: "সম্পূর্ণ ভিজ্যুয়াল আইডেন্টিটি যা একটি ব্যবসাকে তাৎক্ষণিক চেনা যায় এমন করে তোলে — লোগো, রঙ, টাইপোগ্রাফি এবং ব্র্যান্ড গাইডলাইন যা সব জায়গায় সামঞ্জস্যপূর্ণ থাকে।" },
+          points: [
+            { en: "Logo & identity system", bn: "লোগো ও আইডেন্টিটি সিস্টেম" },
+            { en: "Brand color & type palette", bn: "ব্র্যান্ডের রঙ ও টাইপ প্যালেট" },
+            { en: "Guidelines for consistent use", bn: "সামঞ্জস্যপূর্ণ ব্যবহারের গাইডলাইন" } ],
+          price: { en: "From ৳5,000 / $50", bn: "৳5,000 / $50 থেকে শুরু" },
+          priceNote: { en: "Brand identity package · Logo design alone from ৳1,500 / $15", bn: "ব্র্যান্ড আইডেন্টিটি প্যাকেজ · শুধু লোগো ডিজাইন ৳1,500 / $15 থেকে শুরু" } },
+        { icon: "pen",
+          title: { en: "Logo Design & Business Branding", bn: "লোগো ডিজাইন ও বিজনেস ব্র্যান্ডিং" },
+          text: { en: "A memorable logo designed around your business story, delivered in every format you need for print, web and social media.",
+                  bn: "আপনার ব্যবসার গল্পকে ঘিরে ডিজাইন করা একটি স্মরণীয় লোগো, প্রিন্ট, ওয়েব ও সোশ্যাল মিডিয়ার জন্য প্রয়োজনীয় সব ফরম্যাটে ডেলিভারি।" },
+          points: [
+            { en: "Multiple initial concepts", bn: "একাধিক প্রাথমিক কনসেপ্ট" },
+            { en: "Vector source files", bn: "ভেক্টর সোর্স ফাইল" },
+            { en: "Business card & stationery options", bn: "বিজনেস কার্ড ও স্টেশনারি অপশন" } ],
+          price: { en: "From ৳1,500 / $15", bn: "৳1,500 / $15 থেকে শুরু" },
+          priceNote: { en: "Logo design · Full brand identity from ৳5,000 / $50", bn: "লোগো ডিজাইন · সম্পূর্ণ ব্র্যান্ড আইডেন্টিটি ৳5,000 / $50 থেকে শুরু" } },
+        { icon: "share",
+          title: { en: "Social Media Design & Marketing", bn: "সোশ্যাল মিডিয়া ডিজাইন ও মার্কেটিং" },
+          text: { en: "Scroll-stopping post designs and a consistent content style that keeps your Facebook and Instagram pages looking professional every day.",
+                  bn: "স্ক্রল থামিয়ে দেওয়ার মতো পোস্ট ডিজাইন এবং একটি সামঞ্জস্যপূর্ণ কনটেন্ট স্টাইল, যা আপনার ফেসবুক ও ইনস্টাগ্রাম পেজকে প্রতিদিন পেশাদার দেখায়।" },
+          points: [
+            { en: "Post & cover designs", bn: "পোস্ট ও কভার ডিজাইন" },
+            { en: "Campaign creatives", bn: "ক্যাম্পেইন ক্রিয়েটিভ" },
+            { en: "Monthly design support", bn: "মাসিক ডিজাইন সাপোর্ট" } ],
+          price: { en: "৳500 / $5 per design", bn: "প্রতি ডিজাইন ৳500 / $5" },
+          priceNote: { en: "Single post design · Monthly design packages from ৳5,000 / $50", bn: "একটি পোস্ট ডিজাইন · মাসিক ডিজাইন প্যাকেজ ৳5,000 / $50 থেকে শুরু" } },
+        { icon: "mega",
+          title: { en: "Facebook & Instagram Ads", bn: "ফেসবুক ও ইনস্টাগ্রাম বিজ্ঞাপন" },
+          text: { en: "Targeted ad campaigns with creatives designed to convert — set up, launched and refined for your audience and budget.",
+                  bn: "রূপান্তরের জন্য ডিজাইন করা ক্রিয়েটিভসহ টার্গেটেড বিজ্ঞাপন ক্যাম্পেইন — আপনার দর্শক ও বাজেট অনুযায়ী সেট আপ, চালু ও পরিমার্জন করা হয়।" },
+          points: [
+            { en: "Ad creative design", bn: "বিজ্ঞাপনের ক্রিয়েটিভ ডিজাইন" },
+            { en: "Audience targeting setup", bn: "অডিয়েন্স টার্গেটিং সেটআপ" },
+            { en: "Campaign management", bn: "ক্যাম্পেইন ম্যানেজমেন্ট" } ],
+          price: { en: "From ৳5,000 / $50 per month", bn: "প্রতি মাসে ৳5,000 / $50 থেকে শুরু" },
+          priceNote: { en: "Management fee · Ad spend is paid separately to Meta", bn: "ম্যানেজমেন্ট ফি · বিজ্ঞাপনের খরচ Meta-কে আলাদাভাবে দিতে হয়" } },
+        { icon: "trend",
+          title: { en: "Google Ads & SEO", bn: "গুগল বিজ্ঞাপন ও SEO" },
+          text: { en: "Get found when customers search. Search ads and on-page SEO that bring the right visitors to your website.",
+                  bn: "গ্রাহক যখন খোঁজে, তখনই আপনাকে খুঁজে পাক। সার্চ বিজ্ঞাপন ও অন-পেজ SEO যা সঠিক ভিজিটরকে আপনার ওয়েবসাইটে নিয়ে আসে।" },
+          points: [
+            { en: "Google Search ads", bn: "গুগল সার্চ বিজ্ঞাপন" },
+            { en: "Keyword research", bn: "কীওয়ার্ড রিসার্চ" },
+            { en: "On-page SEO basics", bn: "অন-পেজ SEO-এর মূল বিষয়" } ],
+          price: { en: "From ৳8,000 / $80 per month", bn: "প্রতি মাসে ৳8,000 / $80 থেকে শুরু" },
+          priceNote: { en: "Management & setup · Ad spend is paid separately to Google", bn: "ম্যানেজমেন্ট ও সেটআপ · বিজ্ঞাপনের খরচ Google-কে আলাদাভাবে দিতে হয়" } },
+        { icon: "layout",
+          title: { en: "WordPress Website Design", bn: "ওয়ার্ডপ্রেস ওয়েবসাইট ডিজাইন" },
+          text: { en: "Fast, mobile-friendly WordPress websites that present your business professionally and are easy for you to update.",
+                  bn: "দ্রুত, মোবাইল-বান্ধব ওয়ার্ডপ্রেস ওয়েবসাইট যা আপনার ব্যবসাকে পেশাদারভাবে উপস্থাপন করে এবং আপনি সহজে আপডেট করতে পারেন।" },
+          points: [
+            { en: "Custom page design", bn: "কাস্টম পেজ ডিজাইন" },
+            { en: "Mobile-friendly build", bn: "মোবাইল-বান্ধব বিল্ড" },
+            { en: "Contact & order forms", bn: "যোগাযোগ ও অর্ডার ফর্ম" } ],
+          price: { en: "From ৳15,000 / $150", bn: "৳15,000 / $150 থেকে শুরু" },
+          priceNote: { en: "Business website · Final quote depends on pages & features", bn: "বিজনেস ওয়েবসাইট · চূড়ান্ত মূল্য পেজ ও ফিচারের উপর নির্ভর করে" } },
+        { icon: "bag",
+          title: { en: "E-Commerce Website Development", bn: "ই-কমার্স ওয়েবসাইট ডেভেলপমেন্ট" },
+          text: { en: "Online stores with product pages, cart and checkout — everything needed to start selling online with confidence.",
+                  bn: "প্রোডাক্ট পেজ, কার্ট ও চেকআউটসহ অনলাইন স্টোর — আত্মবিশ্বাসের সাথে অনলাইনে বিক্রি শুরু করার জন্য যা যা দরকার।" },
+          points: [
+            { en: "Product catalog setup", bn: "প্রোডাক্ট ক্যাটালগ সেটআপ" },
+            { en: "Cart & checkout", bn: "কার্ট ও চেকআউট" },
+            { en: "Payment-ready structure", bn: "পেমেন্ট-প্রস্তুত কাঠামো" } ],
+          price: { en: "From ৳30,000 / $300", bn: "৳30,000 / $300 থেকে শুরু" },
+          priceNote: { en: "Online store · Final quote depends on products & features", bn: "অনলাইন স্টোর · চূড়ান্ত মূল্য প্রোডাক্ট ও ফিচারের উপর নির্ভর করে" } },
+        { icon: "yt",
+          title: { en: "YouTube Thumbnail & Banner Design", bn: "ইউটিউব থাম্বনেইল ও ব্যানার ডিজাইন" },
+          text: { en: "Thumbnails that earn the click and channel art that makes your YouTube presence look established from day one.",
+                  bn: "ক্লিক এনে দেওয়ার মতো থাম্বনেইল এবং চ্যানেল আর্ট যা প্রথম দিন থেকেই আপনার ইউটিউব উপস্থিতিকে প্রতিষ্ঠিত দেখায়।" },
+          points: [
+            { en: "High-CTR thumbnails", bn: "উচ্চ CTR থাম্বনেইল" },
+            { en: "Channel banner & branding", bn: "চ্যানেল ব্যানার ও ব্র্যান্ডিং" },
+            { en: "Series design templates", bn: "সিরিজ ডিজাইন টেমপ্লেট" } ],
+          price: { en: "From ৳300 / $3", bn: "৳300 / $3 থেকে শুরু" },
+          priceNote: { en: "Per thumbnail · Channel banner from ৳1,000 / $10", bn: "প্রতি থাম্বনেইল · চ্যানেল ব্যানার ৳1,000 / $10 থেকে শুরু" } },
+        { icon: "msgs",
+          title: { en: "Digital Marketing Consultation", bn: "ডিজিটাল মার্কেটিং পরামর্শ" },
+          text: { en: "Not sure where to start? A one-to-one consultation to review your current presence and plan the right design and marketing steps.",
+                  bn: "কোথা থেকে শুরু করবেন বুঝতে পারছেন না? আপনার বর্তমান উপস্থিতি পর্যালোচনা করে সঠিক ডিজাইন ও মার্কেটিং পদক্ষেপ পরিকল্পনার জন্য একান্ত পরামর্শ সেশন।" },
+          points: [
+            { en: "Presence review", bn: "উপস্থিতি পর্যালোচনা" },
+            { en: "Action plan", bn: "কর্মপরিকল্পনা" },
+            { en: "Honest, practical advice", bn: "সৎ, বাস্তবসম্মত পরামর্শ" } ],
+          price: { en: "From ৳1,000 / $10", bn: "৳1,000 / $10 থেকে শুরু" },
+          priceNote: { en: "Per consultation session", bn: "প্রতি পরামর্শ সেশন" } }
       ];
 
       var WORK = [
-        { icon: "pen", cat: "Branding", title: "Brand Identity & Logo Design",
-          text: "Logos and full identity systems — the foundation every other design builds on.",
-          about: "A brand identity project starts from your business story: what you sell, who you serve and how you want to be remembered. From there come logo concepts, a color and type palette, and simple rules so every future design looks like it belongs to the same business.",
-          includes: ["Logo concepts and refinement rounds", "Color palette and typography selection", "Logo files for print, web and social media", "A short brand guide for consistent use"],
+        { icon: "pen", img: "assets/work-branding.webp",
+          alt: { en: "Sample brand identity and logo design presentation in black and gold", bn: "কালো ও সোনালি রঙে নমুনা ব্র্যান্ড আইডেন্টিটি ও লোগো ডিজাইনের উপস্থাপনা" },
+          cat: { en: "Branding", bn: "ব্র্যান্ডিং" },
+          title: { en: "Brand Identity & Logo Design", bn: "ব্র্যান্ড আইডেন্টিটি ও লোগো ডিজাইন" },
+          text: { en: "Logos and full identity systems — the foundation every other design builds on.",
+                  bn: "লোগো এবং সম্পূর্ণ আইডেন্টিটি সিস্টেম — যার উপর ভিত্তি করে অন্য সব ডিজাইন গড়ে ওঠে।" },
+          about: { en: "A brand identity project starts from your business story: what you sell, who you serve and how you want to be remembered. From there come logo concepts, a color and type palette, and simple rules so every future design looks like it belongs to the same business.",
+                   bn: "একটি ব্র্যান্ড আইডেন্টিটি প্রজেক্ট শুরু হয় আপনার ব্যবসার গল্প থেকে: আপনি কী বিক্রি করেন, কাদের সেবা দেন এবং কীভাবে মনে রাখতে চান। সেখান থেকেই আসে লোগো কনসেপ্ট, রঙ ও টাইপ প্যালেট, এবং সহজ নিয়ম — যাতে ভবিষ্যতের প্রতিটি ডিজাইন একই ব্যবসার অংশ বলে মনে হয়।" },
+          includes: [
+            { en: "Logo concepts and refinement rounds", bn: "লোগো কনসেপ্ট ও পরিমার্জন রাউন্ড" },
+            { en: "Color palette and typography selection", bn: "রঙের প্যালেট ও টাইপোগ্রাফি নির্বাচন" },
+            { en: "Logo files for print, web and social media", bn: "প্রিন্ট, ওয়েব ও সোশ্যাল মিডিয়ার জন্য লোগো ফাইল" },
+            { en: "A short brand guide for consistent use", bn: "সামঞ্জস্যপূর্ণ ব্যবহারের সংক্ষিপ্ত ব্র্যান্ড গাইড" } ],
           service: "Graphic Design & Brand Identity" },
-        { icon: "share", cat: "Social Media", title: "Social Media Design",
-          text: "Post designs, covers and campaign visuals for Facebook and Instagram pages.",
-          about: "Consistent, on-brand social media design that makes a page look active and trustworthy. Posts are designed in your brand colors with a repeatable style, so your feed looks planned — not random — whether it is a product post, an offer or a festival greeting.",
-          includes: ["Post designs in your brand style", "Profile and cover design", "Offer and campaign post sets", "Monthly design support if you need it"],
+        { icon: "share", img: "assets/work-social-media.webp",
+          alt: { en: "Sample social media post designs in black and gold", bn: "কালো ও সোনালি রঙে নমুনা সোশ্যাল মিডিয়া পোস্ট ডিজাইন" },
+          cat: { en: "Social Media", bn: "সোশ্যাল মিডিয়া" },
+          title: { en: "Social Media Design", bn: "সোশ্যাল মিডিয়া ডিজাইন" },
+          text: { en: "Post designs, covers and campaign visuals for Facebook and Instagram pages.",
+                  bn: "ফেসবুক ও ইনস্টাগ্রাম পেজের জন্য পোস্ট ডিজাইন, কভার এবং ক্যাম্পেইন ভিজ্যুয়াল।" },
+          about: { en: "Consistent, on-brand social media design that makes a page look active and trustworthy. Posts are designed in your brand colors with a repeatable style, so your feed looks planned — not random — whether it is a product post, an offer or a festival greeting.",
+                   bn: "সামঞ্জস্যপূর্ণ, ব্র্যান্ড-অনুযায়ী সোশ্যাল মিডিয়া ডিজাইন যা একটি পেজকে সক্রিয় ও বিশ্বস্ত দেখায়। পোস্টগুলো আপনার ব্র্যান্ডের রঙে পুনরাবৃত্তিযোগ্য স্টাইলে ডিজাইন করা হয়, যাতে আপনার ফিড পরিকল্পিত দেখায় — এলোমেলো নয় — সেটা প্রোডাক্ট পোস্ট, অফার কিংবা উৎসবের শুভেচ্ছাই হোক।" },
+          includes: [
+            { en: "Post designs in your brand style", bn: "আপনার ব্র্যান্ড স্টাইলে পোস্ট ডিজাইন" },
+            { en: "Profile and cover design", bn: "প্রোফাইল ও কভার ডিজাইন" },
+            { en: "Offer and campaign post sets", bn: "অফার ও ক্যাম্পেইন পোস্ট সেট" },
+            { en: "Monthly design support if you need it", bn: "প্রয়োজনে মাসিক ডিজাইন সাপোর্ট" } ],
           service: "Social Media Design & Marketing" },
-        { icon: "mega", cat: "Advertising", title: "Digital Marketing Creatives",
-          text: "Ad banners and campaign graphics designed to stop the scroll and drive enquiries.",
-          about: "Ad creatives built for one job: getting the right person to stop, understand the offer in seconds and message you. Each campaign gets visuals matched to its audience, with the ad account setup and targeting handled alongside the design.",
-          includes: ["Ad creative design for Facebook & Instagram", "Audience targeting setup", "Campaign launch and management", "Creative refreshes for running campaigns"],
+        { icon: "mega", img: "assets/work-advertising.webp",
+          alt: { en: "Sample advertising campaign creative in black and gold", bn: "কালো ও সোনালি রঙে নমুনা বিজ্ঞাপন ক্যাম্পেইন ক্রিয়েটিভ" },
+          cat: { en: "Advertising", bn: "বিজ্ঞাপন" },
+          title: { en: "Digital Marketing Creatives", bn: "ডিজিটাল মার্কেটিং ক্রিয়েটিভ" },
+          text: { en: "Ad banners and campaign graphics designed to stop the scroll and drive enquiries.",
+                  bn: "স্ক্রল থামিয়ে অনুসন্ধান বাড়ানোর জন্য ডিজাইন করা বিজ্ঞাপন ব্যানার ও ক্যাম্পেইন গ্রাফিক্স।" },
+          about: { en: "Ad creatives built for one job: getting the right person to stop, understand the offer in seconds and message you. Each campaign gets visuals matched to its audience, with the ad account setup and targeting handled alongside the design.",
+                   bn: "একটি মাত্র কাজের জন্য তৈরি বিজ্ঞাপন ক্রিয়েটিভ: সঠিক মানুষটিকে থামানো, সেকেন্ডের মধ্যে অফারটি বোঝানো এবং আপনাকে মেসেজ করতে উদ্বুদ্ধ করা। প্রতিটি ক্যাম্পেইন তার দর্শক অনুযায়ী ভিজ্যুয়াল পায়, ডিজাইনের পাশাপাশি বিজ্ঞাপন অ্যাকাউন্ট সেটআপ ও টার্গেটিংও সামলানো হয়।" },
+          includes: [
+            { en: "Ad creative design for Facebook & Instagram", bn: "ফেসবুক ও ইনস্টাগ্রামের জন্য বিজ্ঞাপন ক্রিয়েটিভ ডিজাইন" },
+            { en: "Audience targeting setup", bn: "অডিয়েন্স টার্গেটিং সেটআপ" },
+            { en: "Campaign launch and management", bn: "ক্যাম্পেইন চালু ও ম্যানেজমেন্ট" },
+            { en: "Creative refreshes for running campaigns", bn: "চলমান ক্যাম্পেইনের জন্য ক্রিয়েটিভ রিফ্রেশ" } ],
           service: "Facebook & Instagram Ads" },
-        { icon: "shapes", cat: "Illustration", title: "Illustration & Vector Artwork",
-          text: "Custom vector artwork and illustrations for brands, products and campaigns.",
-          about: "Original vector illustrations drawn for your brand — mascots, product artwork, icons and decorative elements that stock images cannot give you. Because everything is vector, the artwork scales from a business card to a billboard without losing quality.",
-          includes: ["Custom vector illustration", "Icons and spot artwork", "Print-ready and web-ready files", "Source files included where agreed"],
+        { icon: "shapes", img: "assets/work-illustration.webp",
+          alt: { en: "Sample custom vector illustration artwork in black and gold", bn: "কালো ও সোনালি রঙে নমুনা কাস্টম ভেক্টর ইলাস্ট্রেশন" },
+          cat: { en: "Illustration", bn: "ইলাস্ট্রেশন" },
+          title: { en: "Illustration & Vector Artwork", bn: "ইলাস্ট্রেশন ও ভেক্টর আর্টওয়ার্ক" },
+          text: { en: "Custom vector artwork and illustrations for brands, products and campaigns.",
+                  bn: "ব্র্যান্ড, প্রোডাক্ট ও ক্যাম্পেইনের জন্য কাস্টম ভেক্টর আর্টওয়ার্ক ও ইলাস্ট্রেশন।" },
+          about: { en: "Original vector illustrations drawn for your brand — mascots, product artwork, icons and decorative elements that stock images cannot give you. Because everything is vector, the artwork scales from a business card to a billboard without losing quality.",
+                   bn: "আপনার ব্র্যান্ডের জন্য আঁকা মৌলিক ভেক্টর ইলাস্ট্রেশন — মাসকট, প্রোডাক্ট আর্টওয়ার্ক, আইকন ও আলংকারিক উপাদান যা স্টক ছবি দিতে পারে না। সবকিছু ভেক্টর হওয়ায় আর্টওয়ার্কটি বিজনেস কার্ড থেকে বিলবোর্ড পর্যন্ত মান না হারিয়ে বড় করা যায়।" },
+          includes: [
+            { en: "Custom vector illustration", bn: "কাস্টম ভেক্টর ইলাস্ট্রেশন" },
+            { en: "Icons and spot artwork", bn: "আইকন ও স্পট আর্টওয়ার্ক" },
+            { en: "Print-ready and web-ready files", bn: "প্রিন্ট ও ওয়েবের জন্য প্রস্তুত ফাইল" },
+            { en: "Source files included where agreed", bn: "চুক্তি অনুযায়ী সোর্স ফাইল অন্তর্ভুক্ত" } ],
           service: "Logo Design & Business Branding" },
-        { icon: "image", cat: "Digital Assets", title: "Backgrounds & Textures",
-          text: "Digital assets, backgrounds and textures that give designs a polished, premium finish.",
-          about: "The finishing layer of premium design: custom backgrounds, textures and digital assets that make posters, posts and packaging look rich instead of flat. Assets are prepared in the sizes and formats your project needs.",
-          includes: ["Custom background designs", "Texture and pattern sets", "Social and print sizes prepared", "Files organized and ready to reuse"],
+        { icon: "image", img: "assets/work-digital-assets.webp",
+          alt: { en: "Sample premium background and texture digital assets", bn: "নমুনা প্রিমিয়াম ব্যাকগ্রাউন্ড ও টেক্সচার ডিজিটাল অ্যাসেট" },
+          cat: { en: "Digital Assets", bn: "ডিজিটাল অ্যাসেট" },
+          title: { en: "Backgrounds & Textures", bn: "ব্যাকগ্রাউন্ড ও টেক্সচার" },
+          text: { en: "Digital assets, backgrounds and textures that give designs a polished, premium finish.",
+                  bn: "ডিজাইনকে মসৃণ, প্রিমিয়াম ফিনিশ দেওয়ার মতো ডিজিটাল অ্যাসেট, ব্যাকগ্রাউন্ড ও টেক্সচার।" },
+          about: { en: "The finishing layer of premium design: custom backgrounds, textures and digital assets that make posters, posts and packaging look rich instead of flat. Assets are prepared in the sizes and formats your project needs.",
+                   bn: "প্রিমিয়াম ডিজাইনের শেষ ছোঁয়া: কাস্টম ব্যাকগ্রাউন্ড, টেক্সচার ও ডিজিটাল অ্যাসেট যা পোস্টার, পোস্ট ও প্যাকেজিংকে সমতল না রেখে সমৃদ্ধ দেখায়। অ্যাসেটগুলো আপনার প্রজেক্টের প্রয়োজনীয় সাইজ ও ফরম্যাটে প্রস্তুত করা হয়।" },
+          includes: [
+            { en: "Custom background designs", bn: "কাস্টম ব্যাকগ্রাউন্ড ডিজাইন" },
+            { en: "Texture and pattern sets", bn: "টেক্সচার ও প্যাটার্ন সেট" },
+            { en: "Social and print sizes prepared", bn: "সোশ্যাল ও প্রিন্ট সাইজ প্রস্তুত" },
+            { en: "Files organized and ready to reuse", bn: "ফাইলগুলো সাজানো ও পুনঃব্যবহারের জন্য প্রস্তুত" } ],
           service: "Graphic Design & Brand Identity" },
-        { icon: "layout", cat: "Web", title: "WordPress Website Design",
-          text: "Business websites and online stores designed and built on WordPress.",
-          about: "A complete business website on WordPress: designed around your brand, fast on mobile, and structured so visitors find your services and contact you in seconds. Online stores add product pages, cart and checkout so you can sell from day one.",
-          includes: ["Custom page design in your brand style", "Mobile-friendly, fast-loading build", "Contact and order forms connected to you", "Basic SEO setup and update guidance"],
+        { icon: "layout", img: "assets/work-web.webp",
+          alt: { en: "Sample WordPress business website design shown on a laptop and phone", bn: "ল্যাপটপ ও ফোনে দেখানো নমুনা ওয়ার্ডপ্রেস বিজনেস ওয়েবসাইট ডিজাইন" },
+          cat: { en: "Web", bn: "ওয়েব" },
+          title: { en: "WordPress Website Design", bn: "ওয়ার্ডপ্রেস ওয়েবসাইট ডিজাইন" },
+          text: { en: "Business websites and online stores designed and built on WordPress.",
+                  bn: "ওয়ার্ডপ্রেসে ডিজাইন ও তৈরি করা বিজনেস ওয়েবসাইট ও অনলাইন স্টোর।" },
+          about: { en: "A complete business website on WordPress: designed around your brand, fast on mobile, and structured so visitors find your services and contact you in seconds. Online stores add product pages, cart and checkout so you can sell from day one.",
+                   bn: "ওয়ার্ডপ্রেসে একটি সম্পূর্ণ বিজনেস ওয়েবসাইট: আপনার ব্র্যান্ডকে ঘিরে ডিজাইন করা, মোবাইলে দ্রুত, এবং এমনভাবে সাজানো যাতে ভিজিটররা সেকেন্ডের মধ্যে আপনার সার্ভিস খুঁজে পায় ও যোগাযোগ করে। অনলাইন স্টোরে প্রোডাক্ট পেজ, কার্ট ও চেকআউট যুক্ত থাকে, যাতে প্রথম দিন থেকেই বিক্রি করা যায়।" },
+          includes: [
+            { en: "Custom page design in your brand style", bn: "আপনার ব্র্যান্ড স্টাইলে কাস্টম পেজ ডিজাইন" },
+            { en: "Mobile-friendly, fast-loading build", bn: "মোবাইল-বান্ধব, দ্রুত লোড হওয়া বিল্ড" },
+            { en: "Contact and order forms connected to you", bn: "আপনার সাথে সংযুক্ত যোগাযোগ ও অর্ডার ফর্ম" },
+            { en: "Basic SEO setup and update guidance", bn: "বেসিক SEO সেটআপ ও আপডেটের নির্দেশনা" } ],
           service: "WordPress Website Design" }
       ];
 
       var STEPS = [
-        { n: "01", t: "Brief", p: "You describe your business, your goal and what you need — through the order form or a WhatsApp chat." },
-        { n: "02", t: "Quote & Plan", p: "You receive a written quote with price, delivery time and what is included. Work starts once you confirm." },
-        { n: "03", t: "Design", p: "Concepts are created and shared with you as previews, in your brand colors and style." },
-        { n: "04", t: "Revisions", p: "You give feedback and the design is refined until it matches what you had in mind." },
-        { n: "05", t: "Delivery", p: "Final files are delivered in the formats you need — print, web and social media ready." }
+        { n: "01",
+          t: { en: "Brief", bn: "ব্রিফ" },
+          p: { en: "You describe your business, your goal and what you need — through the order form or a WhatsApp chat.",
+               bn: "অর্ডার ফর্ম বা WhatsApp চ্যাটের মাধ্যমে আপনি আপনার ব্যবসা, লক্ষ্য এবং কী প্রয়োজন তা বর্ণনা করেন।" } },
+        { n: "02",
+          t: { en: "Quote & Plan", bn: "মূল্য ও পরিকল্পনা" },
+          p: { en: "You receive a written quote with price, delivery time and what is included. Work starts once you confirm.",
+               bn: "আপনি মূল্য, ডেলিভারির সময় এবং কী কী অন্তর্ভুক্ত তা লেখা একটি লিখিত কোট পান। আপনি নিশ্চিত করলেই কাজ শুরু হয়।" } },
+        { n: "03",
+          t: { en: "Design", bn: "ডিজাইন" },
+          p: { en: "Concepts are created and shared with you as previews, in your brand colors and style.",
+               bn: "আপনার ব্র্যান্ডের রঙ ও স্টাইলে কনসেপ্ট তৈরি করে প্রিভিউ হিসেবে আপনার সাথে শেয়ার করা হয়।" } },
+        { n: "04",
+          t: { en: "Revisions", bn: "সংশোধন" },
+          p: { en: "You give feedback and the design is refined until it matches what you had in mind.",
+               bn: "আপনি মতামত দেন এবং ডিজাইনটি আপনার মনের মতো না হওয়া পর্যন্ত পরিমার্জন করা হয়।" } },
+        { n: "05",
+          t: { en: "Delivery", bn: "ডেলিভারি" },
+          p: { en: "Final files are delivered in the formats you need — print, web and social media ready.",
+               bn: "চূড়ান্ত ফাইলগুলো আপনার প্রয়োজনীয় ফরম্যাটে ডেলিভারি দেওয়া হয় — প্রিন্ট, ওয়েব ও সোশ্যাল মিডিয়ার জন্য প্রস্তুত।" } }
       ];
 
       var FAQS = [
-        { q: "How do I start a project?", a: "Fill in the order form on this site or message me on WhatsApp. Tell me what you need, and you will get a written quote with price and delivery time before any work begins." },
-        { q: "How much does a logo or website cost?", a: "Starting prices are listed on the Pricing page: logo design from ৳1,500, brand identity from ৳5,000, WordPress websites from ৳15,000 and e-commerce websites from ৳30,000. The final price depends on the scope of your project, and every quote is free, confirmed in writing, with no obligation to proceed." },
-        { q: "Can I ask for changes after seeing a design?", a: "Yes. Revision rounds are agreed in the quote before work starts, and designs are refined based on your feedback until they fit your brand." },
-        { q: "What file formats will I receive?", a: "You receive the formats your project needs — for example print-ready files for branding and print work, and web-ready files (PNG, JPG and source formats where agreed) for digital use." },
-        { q: "Do you work with clients outside Jhenaidah?", a: "Yes — everything is handled online through WhatsApp and email, so you can order from anywhere in Bangladesh or abroad." },
-        { q: "Can you manage my social media and ads regularly?", a: "Yes. Social media design and marketing, Facebook and Instagram ads, and Google Ads with SEO can be arranged as ongoing work — ask for a monthly plan in your message." }
+        { q: { en: "How do I start a project?", bn: "কীভাবে একটি প্রজেক্ট শুরু করব?" },
+          a: { en: "Fill in the order form on this site or message me on WhatsApp. Tell me what you need, and you will get a written quote with price and delivery time before any work begins.",
+               bn: "এই সাইটের অর্ডার ফর্মটি পূরণ করুন অথবা WhatsApp-এ আমাকে মেসেজ করুন। আপনার কী প্রয়োজন বলুন, কাজ শুরুর আগেই মূল্য ও ডেলিভারির সময়সহ একটি লিখিত কোট পাবেন।" } },
+        { q: { en: "How much does a logo or website cost?", bn: "একটি লোগো বা ওয়েবসাইটের খরচ কত?" },
+          a: { en: "Starting prices are listed on the Pricing page: logo design from ৳1,500 / $15, brand identity from ৳5,000 / $50, WordPress websites from ৳15,000 / $150 and e-commerce websites from ৳30,000 / $300. The final price depends on the scope of your project, and every quote is free, confirmed in writing, with no obligation to proceed.",
+               bn: "শুরুর মূল্য প্রাইসিং পেজে দেওয়া আছে: লোগো ডিজাইন ৳1,500 / $15 থেকে, ব্র্যান্ড আইডেন্টিটি ৳5,000 / $50 থেকে, ওয়ার্ডপ্রেস ওয়েবসাইট ৳15,000 / $150 থেকে এবং ই-কমার্স ওয়েবসাইট ৳30,000 / $300 থেকে শুরু। চূড়ান্ত মূল্য আপনার প্রজেক্টের পরিধির উপর নির্ভর করে, এবং প্রতিটি কোট বিনামূল্যে, লিখিতভাবে নিশ্চিত করা হয়, এগিয়ে যাওয়ার কোনো বাধ্যবাধকতা ছাড়াই।" } },
+        { q: { en: "Can I ask for changes after seeing a design?", bn: "ডিজাইন দেখার পর কি পরিবর্তন চাইতে পারি?" },
+          a: { en: "Yes. Revision rounds are agreed in the quote before work starts, and designs are refined based on your feedback until they fit your brand.",
+               bn: "হ্যাঁ। কাজ শুরুর আগে কোটে সংশোধন রাউন্ড ঠিক করা থাকে, এবং আপনার মতামতের ভিত্তিতে ডিজাইন আপনার ব্র্যান্ডের সাথে মিলিয়ে পরিমার্জন করা হয়।" } },
+        { q: { en: "What file formats will I receive?", bn: "আমি কোন ফাইল ফরম্যাট পাব?" },
+          a: { en: "You receive the formats your project needs — for example print-ready files for branding and print work, and web-ready files (PNG, JPG and source formats where agreed) for digital use.",
+               bn: "আপনার প্রজেক্টের প্রয়োজন অনুযায়ী ফরম্যাট পাবেন — যেমন ব্র্যান্ডিং ও প্রিন্টের কাজের জন্য প্রিন্ট-প্রস্তুত ফাইল, এবং ডিজিটাল ব্যবহারের জন্য ওয়েব-প্রস্তুত ফাইল (PNG, JPG এবং চুক্তি অনুযায়ী সোর্স ফরম্যাট)।" } },
+        { q: { en: "Do you work with clients outside Jhenaidah?", bn: "আপনি কি ঝিনাইদহের বাইরের ক্লায়েন্টদের সাথে কাজ করেন?" },
+          a: { en: "Yes — everything is handled online through WhatsApp and email, so you can order from anywhere in Bangladesh or abroad.",
+               bn: "হ্যাঁ — সবকিছু WhatsApp ও ইমেইলের মাধ্যমে অনলাইনে সামলানো হয়, তাই আপনি বাংলাদেশের যেকোনো জায়গা বা বিদেশ থেকেও অর্ডার করতে পারেন।" } },
+        { q: { en: "Can you manage my social media and ads regularly?", bn: "আপনি কি নিয়মিত আমার সোশ্যাল মিডিয়া ও বিজ্ঞাপন পরিচালনা করতে পারবেন?" },
+          a: { en: "Yes. Social media design and marketing, Facebook and Instagram ads, and Google Ads with SEO can be arranged as ongoing work — ask for a monthly plan in your message.",
+               bn: "হ্যাঁ। সোশ্যাল মিডিয়া ডিজাইন ও মার্কেটিং, ফেসবুক ও ইনস্টাগ্রাম বিজ্ঞাপন, এবং SEOসহ গুগল বিজ্ঞাপন চলমান কাজ হিসেবে সাজানো যায় — আপনার মেসেজে মাসিক প্ল্যান চান।" } }
       ];
 
       var POSTS = [
-        { id: "logo-mistakes", cat: "Branding", mins: "4 min read",
-          title: "5 logo mistakes that make a business look small",
-          excerpt: "Your logo is often the first thing a customer judges. These five common mistakes quietly make a business look amateur — and every one of them is fixable.",
+        { id: "logo-mistakes",
+          cat: { en: "Branding", bn: "ব্র্যান্ডিং" },
+          mins: { en: "4 min read", bn: "৪ মিনিটে পড়ুন" },
+          title: { en: "5 logo mistakes that make a business look small", bn: "৫টি লোগো ভুল যা একটি ব্যবসাকে ছোট দেখায়" },
+          excerpt: { en: "Your logo is often the first thing a customer judges. These five common mistakes quietly make a business look amateur — and every one of them is fixable.",
+                     bn: "আপনার লোগো প্রায়ই প্রথম জিনিস যা দিয়ে একজন গ্রাহক বিচার করে। এই পাঁচটি সাধারণ ভুল নীরবে একটি ব্যবসাকে অপেশাদার দেখায় — এবং প্রতিটিই ঠিক করা যায়।" },
           body: [
-            { h: "1. Too many ideas in one mark", p: "A logo that tries to show your product, your initials, a slogan and a symbol at once ends up saying nothing. The logos people remember are simple: one clear idea, drawn cleanly. If your logo cannot be recognized at the size of a Facebook profile photo, it is carrying too much." },
-            { h: "2. Colors chosen by taste, not by job", p: "Brand colors are not decoration — they set the feeling of the business before a single word is read. Pick two or three colors with a reason behind them, then use them everywhere: shop sign, page, packaging, invoices. Consistency is what turns colors into a brand." },
-            { h: "3. A font that fights the business", p: "Playful fonts on a serious service, or thin elegant fonts on a bold street-food brand, create confusion customers feel but cannot name. Choose typography that matches the personality you sell, and stick to one or two typefaces across everything." },
-            { h: "4. No usable file versions", p: "A logo that only exists as one JPG on a white background will fail you — on a dark banner, a shop sign or a product label. A proper logo delivery includes vector source files plus versions for light and dark backgrounds, so it works everywhere without being redrawn." },
-            { h: "5. Copying a famous brand's style", p: "Borrowing the look of a big brand might feel safe, but customers spot it, and it makes your business look like a copy instead of a choice. Your logo should be built from your own story — that is what makes it ownable and memorable." },
-            { p: "Fixing even two of these five puts a business ahead of most of its competitors. If you are planning a new logo or a refresh, start with a short brief: what you sell, who buys it, and how you want to be remembered. The design gets much easier from there." }
+            { h: { en: "1. Too many ideas in one mark", bn: "১. একটি মার্কে অনেক বেশি ধারণা" },
+              p: { en: "A logo that tries to show your product, your initials, a slogan and a symbol at once ends up saying nothing. The logos people remember are simple: one clear idea, drawn cleanly. If your logo cannot be recognized at the size of a Facebook profile photo, it is carrying too much.",
+                   bn: "যে লোগো একসাথে আপনার পণ্য, নামের আদ্যক্ষর, স্লোগান ও একটি প্রতীক দেখাতে চায়, তা শেষ পর্যন্ত কিছুই বলে না। মানুষ যেসব লোগো মনে রাখে সেগুলো সরল: একটি স্পষ্ট ধারণা, পরিষ্কারভাবে আঁকা। আপনার লোগোটি ফেসবুক প্রোফাইল ছবির আকারে চেনা না গেলে, এটি অতিরিক্ত ভার বহন করছে।" } },
+            { h: { en: "2. Colors chosen by taste, not by job", bn: "২. রঙ বেছে নেওয়া স্বাদ দিয়ে, কাজ দিয়ে নয়" },
+              p: { en: "Brand colors are not decoration — they set the feeling of the business before a single word is read. Pick two or three colors with a reason behind them, then use them everywhere: shop sign, page, packaging, invoices. Consistency is what turns colors into a brand.",
+                   bn: "ব্র্যান্ডের রঙ সাজসজ্জা নয় — একটি শব্দ পড়ার আগেই এগুলো ব্যবসার অনুভূতি ঠিক করে দেয়। যুক্তিসহ দুই বা তিনটি রঙ বেছে নিন, তারপর সব জায়গায় ব্যবহার করুন: দোকানের সাইন, পেজ, প্যাকেজিং, ইনভয়েস। এই ধারাবাহিকতাই রঙকে ব্র্যান্ডে পরিণত করে।" } },
+            { h: { en: "3. A font that fights the business", bn: "৩. ব্যবসার সাথে লড়াই করা ফন্ট" },
+              p: { en: "Playful fonts on a serious service, or thin elegant fonts on a bold street-food brand, create confusion customers feel but cannot name. Choose typography that matches the personality you sell, and stick to one or two typefaces across everything.",
+                   bn: "গম্ভীর সার্ভিসে খেলাধুলার ফন্ট, কিংবা সাহসী স্ট্রিট-ফুড ব্র্যান্ডে পাতলা মার্জিত ফন্ট — এমন বিভ্রান্তি তৈরি করে যা গ্রাহক অনুভব করে কিন্তু নাম দিতে পারে না। আপনি যে ব্যক্তিত্ব বিক্রি করেন তার সাথে মিলিয়ে টাইপোগ্রাফি বেছে নিন, এবং সবকিছুতে এক বা দুটি টাইপফেসেই থাকুন।" } },
+            { h: { en: "4. No usable file versions", bn: "৪. ব্যবহারযোগ্য ফাইল সংস্করণ না থাকা" },
+              p: { en: "A logo that only exists as one JPG on a white background will fail you — on a dark banner, a shop sign or a product label. A proper logo delivery includes vector source files plus versions for light and dark backgrounds, so it works everywhere without being redrawn.",
+                   bn: "যে লোগো শুধু সাদা ব্যাকগ্রাউন্ডে একটি JPG হিসেবে আছে, তা আপনাকে বিপদে ফেলবে — গাঢ় ব্যানারে, দোকানের সাইনে বা পণ্যের লেবেলে। সঠিক লোগো ডেলিভারিতে ভেক্টর সোর্স ফাইল এবং হালকা ও গাঢ় ব্যাকগ্রাউন্ডের জন্য সংস্করণ থাকে, যাতে এটি নতুন করে আঁকা ছাড়াই সব জায়গায় কাজ করে।" } },
+            { h: { en: "5. Copying a famous brand's style", bn: "৫. বিখ্যাত ব্র্যান্ডের স্টাইল নকল করা" },
+              p: { en: "Borrowing the look of a big brand might feel safe, but customers spot it, and it makes your business look like a copy instead of a choice. Your logo should be built from your own story — that is what makes it ownable and memorable.",
+                   bn: "বড় ব্র্যান্ডের চেহারা ধার করা নিরাপদ মনে হতে পারে, কিন্তু গ্রাহকরা তা ধরে ফেলে, এবং এতে আপনার ব্যবসা একটি পছন্দের বদলে একটি নকল বলে মনে হয়। আপনার লোগো আপনার নিজের গল্প থেকে তৈরি হওয়া উচিত — এটাই এটিকে নিজস্ব ও স্মরণীয় করে।" } },
+            { p: { en: "Fixing even two of these five puts a business ahead of most of its competitors. If you are planning a new logo or a refresh, start with a short brief: what you sell, who buys it, and how you want to be remembered. The design gets much easier from there.",
+                   bn: "এই পাঁচটির মধ্যে মাত্র দুটি ঠিক করলেও একটি ব্যবসা তার বেশিরভাগ প্রতিযোগীর চেয়ে এগিয়ে যায়। আপনি যদি নতুন লোগো বা রিফ্রেশের পরিকল্পনা করেন, একটি সংক্ষিপ্ত ব্রিফ দিয়ে শুরু করুন: আপনি কী বিক্রি করেন, কে কেনে, এবং আপনি কীভাবে মনে থাকতে চান। সেখান থেকে ডিজাইন অনেক সহজ হয়ে যায়।" } }
           ] },
-        { id: "social-design-system", cat: "Social Media", mins: "5 min read",
-          title: "Why your Facebook page needs a design system, not random posts",
-          excerpt: "Posting every day is not a strategy if every post looks different. Here is how a simple design system makes a small page look like a serious brand.",
+        { id: "social-design-system",
+          cat: { en: "Social Media", bn: "সোশ্যাল মিডিয়া" },
+          mins: { en: "5 min read", bn: "৫ মিনিটে পড়ুন" },
+          title: { en: "Why your Facebook page needs a design system, not random posts", bn: "আপনার ফেসবুক পেজের কেন এলোমেলো পোস্ট নয়, একটি ডিজাইন সিস্টেম দরকার" },
+          excerpt: { en: "Posting every day is not a strategy if every post looks different. Here is how a simple design system makes a small page look like a serious brand.",
+                     bn: "প্রতিদিন পোস্ট করা কোনো কৌশল নয় যদি প্রতিটি পোস্ট আলাদা দেখায়। একটি সহজ ডিজাইন সিস্টেম কীভাবে একটি ছোট পেজকে একটি গম্ভীর ব্র্যান্ডের মতো দেখায়, তা এখানে দেওয়া হলো।" },
           body: [
-            { p: "Scroll through the page of any business you trust and you will notice something: the posts look like family. Same colors, same type style, same layout habits. That is not an accident — it is a design system, and it is the cheapest trust-builder a small business can have." },
-            { h: "What a design system actually is", p: "For a Facebook page it is a small set of decisions made once: your brand colors, one or two fonts, a layout pattern for product posts, another for offers, another for announcements. After that, every post is assembled from the system instead of invented from zero." },
-            { h: "Why it works", p: "People decide in seconds whether a page looks professional. When posts share a visual language, the page reads as one business with a plan. When every post uses different colors and fonts, the page reads as improvisation — and customers hesitate to order from improvisation." },
-            { h: "You do not need fifty templates", p: "Three to five well-made templates cover almost everything a small business posts: a product template, an offer template, a testimonial or information template, and a festival or greeting template. Rotate them, keep the colors strict, and your feed will look designed within a week." },
-            { p: "If your page currently mixes styles from different apps and designers, the fix is not more posts — it is one consistent system. Start there, and every future post gets faster and better looking at the same time." }
+            { p: { en: "Scroll through the page of any business you trust and you will notice something: the posts look like family. Same colors, same type style, same layout habits. That is not an accident — it is a design system, and it is the cheapest trust-builder a small business can have.",
+                   bn: "আপনি বিশ্বাস করেন এমন যেকোনো ব্যবসার পেজ স্ক্রল করলেই একটি জিনিস লক্ষ্য করবেন: পোস্টগুলো একই পরিবারের মতো দেখায়। একই রঙ, একই টাইপ স্টাইল, একই লেআউট অভ্যাস। এটি কোনো কাকতালীয় ঘটনা নয় — এটি একটি ডিজাইন সিস্টেম, এবং এটি একটি ছোট ব্যবসার জন্য সবচেয়ে সস্তা বিশ্বাস-নির্মাতা।" } },
+            { h: { en: "What a design system actually is", bn: "ডিজাইন সিস্টেম আসলে কী" },
+              p: { en: "For a Facebook page it is a small set of decisions made once: your brand colors, one or two fonts, a layout pattern for product posts, another for offers, another for announcements. After that, every post is assembled from the system instead of invented from zero.",
+                   bn: "একটি ফেসবুক পেজের জন্য এটি একবার নেওয়া কিছু সিদ্ধান্তের ছোট সেট: আপনার ব্র্যান্ডের রঙ, এক বা দুটি ফন্ট, পণ্যের পোস্টের জন্য একটি লেআউট প্যাটার্ন, অফারের জন্য আরেকটি, ঘোষণার জন্য আরেকটি। এরপর প্রতিটি পোস্ট শূন্য থেকে উদ্ভাবন না করে সিস্টেম থেকে সাজানো হয়।" } },
+            { h: { en: "Why it works", bn: "এটি কেন কাজ করে" },
+              p: { en: "People decide in seconds whether a page looks professional. When posts share a visual language, the page reads as one business with a plan. When every post uses different colors and fonts, the page reads as improvisation — and customers hesitate to order from improvisation.",
+                   bn: "মানুষ সেকেন্ডের মধ্যে সিদ্ধান্ত নেয় একটি পেজ পেশাদার দেখাচ্ছে কিনা। পোস্টগুলো একটি ভিজ্যুয়াল ভাষা ভাগ করলে পেজটি একটি পরিকল্পনাসম্পন্ন ব্যবসা বলে মনে হয়। প্রতিটি পোস্ট আলাদা রঙ ও ফন্ট ব্যবহার করলে পেজটি তাৎক্ষণিক উদ্ভাবন বলে মনে হয় — এবং গ্রাহকরা তাৎক্ষণিক উদ্ভাবন থেকে অর্ডার করতে দ্বিধা করে।" } },
+            { h: { en: "You do not need fifty templates", bn: "আপনার পঞ্চাশটি টেমপ্লেট লাগবে না" },
+              p: { en: "Three to five well-made templates cover almost everything a small business posts: a product template, an offer template, a testimonial or information template, and a festival or greeting template. Rotate them, keep the colors strict, and your feed will look designed within a week.",
+                   bn: "তিন থেকে পাঁচটি ভালোভাবে তৈরি টেমপ্লেট একটি ছোট ব্যবসার প্রায় সব পোস্টই কভার করে: একটি পণ্যের টেমপ্লেট, একটি অফারের টেমপ্লেট, একটি প্রশংসাপত্র বা তথ্যের টেমপ্লেট, এবং একটি উৎসব বা শুভেচ্ছার টেমপ্লেট। এগুলো ঘুরিয়ে ব্যবহার করুন, রঙ কঠোরভাবে ধরে রাখুন, এক সপ্তাহের মধ্যেই আপনার ফিড ডিজাইন করা বলে মনে হবে।" } },
+            { p: { en: "If your page currently mixes styles from different apps and designers, the fix is not more posts — it is one consistent system. Start there, and every future post gets faster and better looking at the same time.",
+                   bn: "আপনার পেজে বর্তমানে বিভিন্ন অ্যাপ ও ডিজাইনারের মিশ্র স্টাইল থাকলে, সমাধান আরও বেশি পোস্ট নয় — একটি সামঞ্জস্যপূর্ণ সিস্টেম। সেখান থেকে শুরু করুন, তাহলেই ভবিষ্যতের প্রতিটি পোস্ট একই সাথে দ্রুত ও আরও সুন্দর হবে।" } }
           ] },
-        { id: "website-before-ads", cat: "Websites", mins: "4 min read",
-          title: "Before you spend on ads, fix these 4 things on your website",
-          excerpt: "Ads send people to a page — if that page is slow, unclear or hard to contact, the budget leaks. Four fixes that pay for themselves.",
+        { id: "website-before-ads",
+          cat: { en: "Websites", bn: "ওয়েবসাইট" },
+          mins: { en: "4 min read", bn: "৪ মিনিটে পড়ুন" },
+          title: { en: "Before you spend on ads, fix these 4 things on your website", bn: "বিজ্ঞাপনে খরচ করার আগে, আপনার ওয়েবসাইটে এই ৪টি জিনিস ঠিক করুন" },
+          excerpt: { en: "Ads send people to a page — if that page is slow, unclear or hard to contact, the budget leaks. Four fixes that pay for themselves.",
+                     bn: "বিজ্ঞাপন মানুষকে একটি পেজে পাঠায় — সেই পেজ ধীর, অস্পষ্ট বা যোগাযোগ করা কঠিন হলে বাজেট ফাঁস হয়ে যায়। চারটি সংশোধন যা নিজের খরচ নিজেই তুলে আনে।" },
           body: [
-            { p: "Running ads to a weak website is like inviting guests to a shop with the lights off. The click is only the beginning; what the visitor finds in the next ten seconds decides whether your money worked. Before increasing any ad budget, check these four things." },
-            { h: "1. The first screen must say what you do", p: "A visitor should understand your offer, who it is for and what to do next — without scrolling. One clear headline, one short supporting line and one obvious contact or order button. If a stranger cannot explain your business after five seconds, the page is not ready for ads." },
-            { h: "2. It has to load fast on a phone", p: "Most of your ad traffic is mobile, often on slow connections. Heavy images and cluttered pages make people leave before they see anything. Compress images, keep the design clean, and test the page on a real phone — not just your computer." },
-            { h: "3. Contact must be one tap away", p: "A WhatsApp button that is always visible converts better than a contact page nobody visits. Make sure the button works, the number is correct, and the message the visitor sends is pre-written so they do not have to think." },
-            { h: "4. The design must match the ad", p: "If the ad promises a premium product and the website looks dated, trust breaks instantly. Your website, your page and your ads should look like one brand — same colors, same logo, same tone. That consistency is what turns a click into a customer." },
-            { p: "None of these need a big budget. They need a page that is designed as carefully as the ads pointing to it. Fix the destination first, then scale the traffic." }
+            { p: { en: "Running ads to a weak website is like inviting guests to a shop with the lights off. The click is only the beginning; what the visitor finds in the next ten seconds decides whether your money worked. Before increasing any ad budget, check these four things.",
+                   bn: "দুর্বল ওয়েবসাইটে বিজ্ঞাপন চালানো মানে আলো নেভানো দোকানে অতিথি ডাকা। ক্লিকটি শুধু শুরু; পরের দশ সেকেন্ডে ভিজিটর যা পায়, তাই ঠিক করে আপনার টাকা কাজ করেছে কিনা। কোনো বিজ্ঞাপন বাজেট বাড়ানোর আগে এই চারটি জিনিস পরীক্ষা করুন।" } },
+            { h: { en: "1. The first screen must say what you do", bn: "১. প্রথম স্ক্রিনেই বলতে হবে আপনি কী করেন" },
+              p: { en: "A visitor should understand your offer, who it is for and what to do next — without scrolling. One clear headline, one short supporting line and one obvious contact or order button. If a stranger cannot explain your business after five seconds, the page is not ready for ads.",
+                   bn: "স্ক্রল না করেই একজন ভিজিটরের আপনার অফার, এটি কাদের জন্য এবং এরপর কী করতে হবে — তা বুঝতে পারা উচিত। একটি স্পষ্ট শিরোনাম, একটি সংক্ষিপ্ত সমর্থনকারী লাইন এবং একটি স্পষ্ট যোগাযোগ বা অর্ডার বোতাম। পাঁচ সেকেন্ড পর একজন অপরিচিত ব্যক্তি আপনার ব্যবসা ব্যাখ্যা করতে না পারলে, পেজটি বিজ্ঞাপনের জন্য প্রস্তুত নয়।" } },
+            { h: { en: "2. It has to load fast on a phone", bn: "২. ফোনে দ্রুত লোড হতে হবে" },
+              p: { en: "Most of your ad traffic is mobile, often on slow connections. Heavy images and cluttered pages make people leave before they see anything. Compress images, keep the design clean, and test the page on a real phone — not just your computer.",
+                   bn: "আপনার বিজ্ঞাপনের বেশিরভাগ ট্রাফিক মোবাইল থেকে আসে, প্রায়ই ধীর সংযোগে। ভারী ছবি ও এলোমেলো পেজ মানুষকে কিছু দেখার আগেই চলে যেতে বাধ্য করে। ছবি কম্প্রেস করুন, ডিজাইন পরিষ্কার রাখুন, এবং আসল ফোনে পেজটি পরীক্ষা করুন — শুধু কম্পিউটারে নয়।" } },
+            { h: { en: "3. Contact must be one tap away", bn: "৩. যোগাযোগ এক ট্যাপ দূরে থাকতে হবে" },
+              p: { en: "A WhatsApp button that is always visible converts better than a contact page nobody visits. Make sure the button works, the number is correct, and the message the visitor sends is pre-written so they do not have to think.",
+                   bn: "সবসময় দৃশ্যমান একটি WhatsApp বোতাম, কেউ খোঁজে না এমন যোগাযোগ পেজের চেয়ে ভালো রূপান্তর আনে। নিশ্চিত করুন বোতামটি কাজ করে, নম্বরটি সঠিক, এবং ভিজিটরের পাঠানো মেসেজটি আগে থেকে লেখা আছে যাতে তাদের ভাবতে না হয়।" } },
+            { h: { en: "4. The design must match the ad", bn: "৪. ডিজাইনকে বিজ্ঞাপনের সাথে মিলতে হবে" },
+              p: { en: "If the ad promises a premium product and the website looks dated, trust breaks instantly. Your website, your page and your ads should look like one brand — same colors, same logo, same tone. That consistency is what turns a click into a customer.",
+                   bn: "বিজ্ঞাপন একটি প্রিমিয়াম পণ্যের প্রতিশ্রুতি দিলে এবং ওয়েবসাইট পুরনো দেখালে, বিশ্বাস মুহূর্তেই ভেঙে যায়। আপনার ওয়েবসাইট, পেজ ও বিজ্ঞাপন একই ব্র্যান্ডের মতো দেখা উচিত — একই রঙ, একই লোগো, একই সুর। এই সামঞ্জস্যই একটি ক্লিককে গ্রাহকে পরিণত করে।" } },
+            { p: { en: "None of these need a big budget. They need a page that is designed as carefully as the ads pointing to it. Fix the destination first, then scale the traffic.",
+                   bn: "এর কোনোটির জন্যই বড় বাজেট লাগে না। লাগে একটি পেজ যা তার দিকে নির্দেশ করা বিজ্ঞাপনের মতোই যত্নে ডিজাইন করা। আগে গন্তব্য ঠিক করুন, তারপর ট্রাফিক বাড়ান।" } }
           ] }
       ];
 
-      /* =============== Rendering =============== */
+      /* =============== Rendering (all dynamic content, language-aware) =============== */
       function pointsList(points) {
-        return '<ul class="check-list">' + points.map(function (p) { return "<li>" + p + "</li>"; }).join("") + "</ul>";
+        return '<ul class="check-list">' + points.map(function (p) { return "<li>" + t(p) + "</li>"; }).join("") + "</ul>";
       }
       function serviceCard(s) {
-        return '<div class="card"><div class="icon">' + icon(s.icon) + "</div><h3>" + s.title + "</h3><p>" + s.text + "</p>" +
+        return '<div class="card"><div class="icon">' + icon(s.icon) + "</div><h3>" + t(s.title) + "</h3><p>" + t(s.text) + "</p>" +
           pointsList(s.points) +
-          '<div class="svc-price">' + s.price + "<small>" + s.priceNote + "</small></div>" +
-          '<button class="card-link" type="button" data-order-service="' + s.title + '">Order this service ' + icon("arrow", 16) + "</button></div>";
+          '<div class="svc-price">' + t(s.price) + "<small>" + t(s.priceNote) + "</small></div>" +
+          '<button class="card-link" type="button" data-order-service="' + s.title.en + '">' + S("js.orderService") + " " + icon("arrow", 16) + "</button></div>";
       }
       function workCard(w, i) {
-        return '<button class="card work-card" type="button" data-work="' + i + '" data-cat="' + w.cat + '">' +
-          '<span class="work-thumb">' + icon(w.icon, 54) + '<span class="wm">AK</span></span>' +
-          '<span class="work-body" style="display:block"><span class="tag">' + w.cat + '</span><h3>' + w.title + "</h3><p>" + w.text + "</p>" +
-          '<span class="card-link" style="pointer-events:none">View details ' + icon("arrow", 16) + "</span></span></button>";
+        return '<button class="card work-card" type="button" data-work="' + i + '" data-cat="' + w.cat.en + '">' +
+          '<span class="work-thumb"><img src="' + w.img + '" alt="' + t(w.alt) + '" loading="lazy" /><span class="wm">AK</span></span>' +
+          '<span class="work-body" style="display:block"><span class="tag">' + t(w.cat) + '</span><h3>' + t(w.title) + "</h3><p>" + t(w.text) + "</p>" +
+          '<span class="card-link" style="pointer-events:none">' + S("js.viewDetails") + " " + icon("arrow", 16) + "</span></span></button>";
       }
       function postCard(post) {
         return '<button class="card post-card" type="button" data-article="' + post.id + '">' +
-          '<span class="pc-meta">' + post.cat + " · " + post.mins + "</span><h3>" + post.title + "</h3><p>" + post.excerpt + "</p>" +
-          '<span class="card-link" style="pointer-events:none">Read article ' + icon("arrow", 16) + "</span></button>";
+          '<span class="pc-meta">' + t(post.cat) + " · " + t(post.mins) + "</span><h3>" + t(post.title) + "</h3><p>" + t(post.excerpt) + "</p>" +
+          '<span class="card-link" style="pointer-events:none">' + S("js.readArticle") + " " + icon("arrow", 16) + "</span></button>";
       }
       function stepCard(s) {
-        return '<div class="step"><div class="num">' + s.n + "</div><h3>" + s.t + "</h3><p>" + s.p + "</p></div>";
+        return '<div class="step"><div class="num">' + s.n + "</div><h3>" + t(s.t) + "</h3><p>" + t(s.p) + "</p></div>";
+      }
+      function serviceOptionsHTML() {
+        return SERVICES.map(function (s) { return '<option value="' + s.title.en + '">' + t(s.title) + "</option>"; }).join("") +
+          '<option value="Something else">' + S("js.somethingElse") + "</option>";
+      }
+      function fillSelect(id) {
+        var sel = document.getElementById(id);
+        var prev = sel.value;
+        sel.innerHTML = serviceOptionsHTML();
+        if (prev) {
+          for (var i = 0; i < sel.options.length; i++) {
+            if (sel.options[i].value === prev) { sel.selectedIndex = i; break; }
+          }
+        }
       }
 
-      document.getElementById("homeServices").innerHTML = [SERVICES[0], SERVICES[2], SERVICES[5]].map(serviceCard).join("");
-      document.getElementById("allServices").innerHTML = SERVICES.map(function (s) {
-        return '<div class="svc-row"><div class="icon">' + icon(s.icon, 26) + '</div><div><h3>' + s.title + "</h3><p>" + s.text + "</p>" +
-          pointsList(s.points) +
-          '<div class="svc-price">' + s.price + "<small>" + s.priceNote + "</small></div>" + '</div><div class="svc-actions">' +
-          '<button class="btn btn-gold btn-sm" type="button" data-order-service="' + s.title + '">Order This Service</button>' +
-          '<a class="btn btn-ghost btn-sm" href="#pricing" data-nav="pricing">See Pricing</a></div></div>';
-      }).join("");
-      document.getElementById("workGrid").innerHTML = WORK.map(workCard).join("");
-      document.getElementById("homeWork").innerHTML = [WORK[0], WORK[1], WORK[5]].map(function (w) { return workCard(w, WORK.indexOf(w)); }).join("");
-      document.getElementById("homeSteps").innerHTML = STEPS.map(stepCard).join("");
-      document.getElementById("processSteps").innerHTML = STEPS.map(stepCard).join("");
-      document.getElementById("blogGrid").innerHTML = POSTS.map(postCard).join("");
-      document.getElementById("homePosts").innerHTML = POSTS.map(postCard).join("");
-      document.getElementById("faqList").innerHTML = FAQS.map(function (f) {
-        return "<details><summary>" + f.q + " " + icon("plus") + '</summary><div class="faq-body">' + f.a + "</div></details>";
-      }).join("");
-      document.getElementById("priceTable").innerHTML =
-        '<div class="trow thead"><span>Service</span><span>What it covers</span><span>Price</span><span class="tbtn"></span></div>' +
-        SERVICES.map(function (s) {
-          return '<div class="trow"><span class="tname">' + s.title + '</span><span class="tdesc">' + s.points.join(" · ") +
-            '</span><span class="tprice">' + s.price + '</span><span class="tbtn"><button class="btn btn-ghost btn-sm" type="button" data-order-service="' + s.title + '">Get Quote</button></span></div>';
+      var currentFilter = "All";
+      function applyFilter() {
+        var btns = document.querySelectorAll("[data-filter]");
+        for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("active", btns[i].getAttribute("data-filter") === currentFilter);
+        var cards = document.querySelectorAll("#workGrid [data-cat]");
+        var visible = 0;
+        for (var j = 0; j < cards.length; j++) {
+          var show = currentFilter === "All" || cards[j].getAttribute("data-cat") === currentFilter;
+          cards[j].style.display = show ? "" : "none";
+          if (show) visible++;
+        }
+        document.getElementById("workEmpty").style.display = visible ? "none" : "block";
+      }
+      function setFilter(cat) { currentFilter = cat; applyFilter(); }
+
+      function renderAll() {
+        document.getElementById("homeServices").innerHTML = [SERVICES[0], SERVICES[2], SERVICES[5]].map(serviceCard).join("");
+        document.getElementById("allServices").innerHTML = SERVICES.map(function (s) {
+          return '<div class="svc-row"><div class="icon">' + icon(s.icon, 26) + '</div><div><h3>' + t(s.title) + "</h3><p>" + t(s.text) + "</p>" +
+            pointsList(s.points) +
+            '<div class="svc-price">' + t(s.price) + "<small>" + t(s.priceNote) + "</small></div>" + '</div><div class="svc-actions">' +
+            '<button class="btn btn-gold btn-sm" type="button" data-order-service="' + s.title.en + '">' + S("js.orderThis") + '</button>' +
+            '<a class="btn btn-ghost btn-sm" href="#pricing" data-nav="pricing">' + S("js.seePricing") + "</a></div></div>";
         }).join("");
+        document.getElementById("workGrid").innerHTML = WORK.map(workCard).join("");
+        document.getElementById("homeWork").innerHTML = [WORK[0], WORK[1], WORK[5]].map(function (w) { return workCard(w, WORK.indexOf(w)); }).join("");
+        document.getElementById("homeSteps").innerHTML = STEPS.map(stepCard).join("");
+        document.getElementById("processSteps").innerHTML = STEPS.map(stepCard).join("");
+        document.getElementById("blogGrid").innerHTML = POSTS.map(postCard).join("");
+        document.getElementById("homePosts").innerHTML = POSTS.map(postCard).join("");
+        document.getElementById("faqList").innerHTML = FAQS.map(function (f) {
+          return "<details><summary>" + t(f.q) + " " + icon("plus") + '</summary><div class="faq-body">' + t(f.a) + "</div></details>";
+        }).join("");
+        document.getElementById("priceTable").innerHTML =
+          '<div class="trow thead"><span>' + S("js.thService") + "</span><span>" + S("js.thCovers") + "</span><span>" + S("js.thPrice") + '</span><span class="tbtn"></span></div>' +
+          SERVICES.map(function (s) {
+            return '<div class="trow"><span class="tname">' + t(s.title) + '</span><span class="tdesc">' +
+              s.points.map(function (p) { return t(p); }).join(" · ") +
+              '</span><span class="tprice">' + t(s.price) + '</span><span class="tbtn"><button class="btn btn-ghost btn-sm" type="button" data-order-service="' + s.title.en + '">' + S("js.getQuote") + "</button></span></div>";
+          }).join("");
+        var filterCats = ["All"].concat(WORK.map(function (w) { return w.cat.en; }));
+        document.getElementById("workFilters").innerHTML = filterCats.map(function (f) {
+          var label = f === "All" ? S("js.all") : t(WORK.filter(function (w) { return w.cat.en === f; })[0].cat);
+          return '<button class="filter-btn" type="button" data-filter="' + f + '">' + label + "</button>";
+        }).join("");
+        applyFilter();
+        fillSelect("cService");
+        fillSelect("oService");
+      }
 
-      var FILTERS = ["All"].concat(WORK.map(function (w) { return w.cat; }));
-      document.getElementById("workFilters").innerHTML = FILTERS.map(function (f, i) {
-        return '<button class="filter-btn' + (i === 0 ? " active" : "") + '" type="button" data-filter="' + f + '">' + f + "</button>";
-      }).join("");
-
-      var serviceOptions = SERVICES.map(function (s) { return '<option value="' + s.title + '">' + s.title + "</option>"; }).join("") +
-        '<option value="Something else">Something else / not sure yet</option>';
-      document.getElementById("cService").innerHTML = serviceOptions;
-      document.getElementById("oService").innerHTML = serviceOptions;
+      /* =============== Static-string application & language switching =============== */
+      function applyStatic() {
+        var els = document.querySelectorAll("[data-i18n]");
+        for (var i = 0; i < els.length; i++) els[i].textContent = S(els[i].getAttribute("data-i18n"));
+        var hels = document.querySelectorAll("[data-i18n-html]");
+        for (var j = 0; j < hels.length; j++) hels[j].innerHTML = S(hels[j].getAttribute("data-i18n-html"));
+        var pels = document.querySelectorAll("[data-i18n-ph]");
+        for (var k = 0; k < pels.length; k++) pels[k].setAttribute("placeholder", S(pels[k].getAttribute("data-i18n-ph")));
+      }
+      var lastWork = null, lastArticle = null;
+      function setLang(l) {
+        if (l !== "en" && l !== "bn") l = "en";
+        lang = l;
+        document.documentElement.setAttribute("lang", l);
+        var btns = document.querySelectorAll("[data-lang-btn]");
+        for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("active", btns[i].getAttribute("data-lang-btn") === l);
+        var mb = document.getElementById("menuBtn");
+        mb.setAttribute("aria-label", document.getElementById("mobileMenu").classList.contains("open") ? S("js.menuClose") : S("js.menuOpen"));
+        applyStatic();
+        renderAll();
+        if (currentPage === "work-detail" && lastWork !== null) renderWorkDetail(lastWork);
+        if (currentPage === "article" && lastArticle) renderArticle(lastArticle);
+      }
 
       /* =============== Page routing (delegated, no dependency on hashchange) =============== */
       var PAGES = ["home", "services", "work", "work-detail", "pricing", "process", "blog", "article", "about", "faq", "contact", "order"];
@@ -1194,7 +1760,7 @@
         document.getElementById("mobileMenu").classList.remove("open");
         var btn = document.getElementById("menuBtn");
         btn.setAttribute("aria-expanded", "false");
-        btn.setAttribute("aria-label", "Open menu");
+        btn.setAttribute("aria-label", S("js.menuOpen"));
       }
       function showPage(name) {
         if (PAGES.indexOf(name) === -1) name = "home";
@@ -1228,32 +1794,41 @@
       });
 
       /* =============== Detail views =============== */
-      function openWork(i) {
+      function renderWorkDetail(i) {
         var w = WORK[i];
         if (!w) return;
         document.getElementById("workDetail").innerHTML =
-          '<div class="detail-grid"><div class="detail-visual">' + icon(w.icon, 110) + '<span class="wm">AK</span></div>' +
-          '<div><span class="tag">' + w.cat + '</span><h2 style="font-size:clamp(1.6rem,3.6vw,2.2rem);font-weight:800;margin-bottom:14px">' + w.title + "</h2>" +
-          '<p style="color:var(--muted);margin-bottom:20px">' + w.about + "</p><h3 style=\"font-size:1.05rem;margin-bottom:6px\">What a project includes</h3>" +
+          '<div class="detail-grid"><div class="detail-visual"><img src="' + w.img + '" alt="' + t(w.alt) + '" loading="lazy" /><span class="wm">AK</span></div>' +
+          '<div><span class="tag">' + t(w.cat) + '</span><h2 style="font-size:clamp(1.6rem,3.6vw,2.2rem);font-weight:800;margin-bottom:14px">' + t(w.title) + "</h2>" +
+          '<p style="color:var(--muted);margin-bottom:20px">' + t(w.about) + '</p><h3 style="font-size:1.05rem;margin-bottom:6px">' + S("js.includes") + "</h3>" +
           pointsList(w.includes) +
-          '<div class="form-actions" style="margin-top:24px"><button class="btn btn-gold" type="button" data-order-service="' + w.service + '">Start a Project Like This</button>' +
-          '<a class="btn btn-ghost" href="#contact" data-nav="contact">Ask for Samples</a></div></div></div>';
+          '<div class="form-actions" style="margin-top:24px"><button class="btn btn-gold" type="button" data-order-service="' + w.service + '">' + S("js.startLike") + '</button>' +
+          '<a class="btn btn-ghost" href="#contact" data-nav="contact">' + S("js.samples") + "</a></div></div></div>";
+      }
+      function openWork(i) {
+        if (!WORK[i]) return;
+        lastWork = i;
+        renderWorkDetail(i);
         showPage("work-detail");
       }
-      function openArticle(id) {
+      function renderArticle(id) {
         var post = null;
         for (var i = 0; i < POSTS.length; i++) if (POSTS[i].id === id) post = POSTS[i];
         if (!post) return;
         var body = post.body.map(function (b) {
           var out = "";
-          if (b.h) out += "<h3>" + b.h + "</h3>";
-          if (b.p) out += "<p>" + b.p + "</p>";
+          if (b.h) out += "<h3>" + t(b.h) + "</h3>";
+          if (b.p) out += "<p>" + t(b.p) + "</p>";
           return out;
         }).join("");
         document.getElementById("articleView").innerHTML =
-          '<div class="article-body"><span class="tag">' + post.cat + '</span>' +
-          '<h2 style="font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;margin-bottom:12px">' + post.title + "</h2>" +
-          '<p style="color:var(--muted);margin-bottom:26px">By Md. Abdul Kader · AK Premium IT · ' + post.mins + "</p>" + body + "</div>";
+          '<div class="article-body"><span class="tag">' + t(post.cat) + '</span>' +
+          '<h2 style="font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;margin-bottom:12px">' + t(post.title) + "</h2>" +
+          '<p style="color:var(--muted);margin-bottom:26px">' + S("js.byline") + t(post.mins) + "</p>" + body + "</div>";
+      }
+      function openArticle(id) {
+        lastArticle = id;
+        renderArticle(id);
         showPage("article");
       }
       function goOrder(service) {
@@ -1265,23 +1840,14 @@
         }
         showPage("order");
       }
-      function setFilter(cat) {
-        var btns = document.querySelectorAll("[data-filter]");
-        for (var i = 0; i < btns.length; i++) btns[i].classList.toggle("active", btns[i].getAttribute("data-filter") === cat);
-        var cards = document.querySelectorAll("#workGrid [data-cat]");
-        var visible = 0;
-        for (var j = 0; j < cards.length; j++) {
-          var show = cat === "All" || cards[j].getAttribute("data-cat") === cat;
-          cards[j].style.display = show ? "" : "none";
-          if (show) visible++;
-        }
-        document.getElementById("workEmpty").style.display = visible ? "none" : "block";
-      }
 
       /* =============== Global click delegation — every control works from one place =============== */
       document.addEventListener("click", function (e) {
-        var t = e.target;
-        function closest(sel) { return t && t.closest ? t.closest(sel) : null; }
+        var tEl = e.target;
+        function closest(sel) { return tEl && tEl.closest ? tEl.closest(sel) : null; }
+
+        var langBtn = closest("[data-lang-btn]");
+        if (langBtn) { e.preventDefault(); setLang(langBtn.getAttribute("data-lang-btn")); return; }
 
         var orderBtn = closest("[data-order-service]");
         if (orderBtn) { e.preventDefault(); goOrder(orderBtn.getAttribute("data-order-service")); return; }
@@ -1303,20 +1869,20 @@
         var m = document.getElementById("mobileMenu");
         var open = m.classList.toggle("open");
         this.setAttribute("aria-expanded", open ? "true" : "false");
-        this.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        this.setAttribute("aria-label", open ? S("js.menuClose") : S("js.menuOpen"));
       });
 
       /* =============== Copy email =============== */
       document.getElementById("copyEmailBtn").addEventListener("click", function () {
         var email = "infoarafat87@gmail.com";
         var note = document.getElementById("copyNote");
-        function done() { note.textContent = "Email address copied: " + email; }
+        function done() { note.textContent = S("js.copyDone") + email; }
         function fallback() {
           var ta = document.createElement("textarea");
           ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
           document.body.appendChild(ta); ta.select();
           try { document.execCommand("copy"); done(); }
-          catch (err) { note.textContent = "Email: " + email; }
+          catch (err) { note.textContent = S("js.copyEmail") + email; }
           document.body.removeChild(ta);
         }
         if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1395,6 +1961,8 @@
       });
 
       /* =============== Init =============== */
+      applyStatic();
+      renderAll();
       showPage(pageFromHash());
     </script>
   </body>
